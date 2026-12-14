@@ -1,0 +1,13 @@
+[
+ {"from":"/home-page-two/","to":"/","why":"Theme sample homepage"},
+ {"from":"/crypto/","to":"/","why":"Copy of the homepage under a wrong name"},
+ {"from":"/our-team/","to":"/about-us/","why":"Theme sample team (invented people)"},
+ {"from":"/pricing-packages/","to":"/pro-services/","why":"Theme sample price plans"},
+ {"from":"/service-classic/","to":"/pro-services/","why":"Theme sample service text"},
+ {"from":"/service-default/","to":"/pro-services/","why":"Theme sample service list"},
+ {"from":"/wishlist/","to":"/","why":"Empty shop wishlist page"},
+ {"from":"/wishlist-2/","to":"/","why":"Empty shop wishlist page"},
+ {"from":"/my-account/","to":"/","why":"Shop account page (shop is off)"},
+ {"from":"/latest-news/","to":"/blog/","why":"Empty page with the same purpose as /blog/"},
+ {"from":"/elementor-hf/header/","to":"/","why":"Page-builder template; already redirects on the old site"}
+]

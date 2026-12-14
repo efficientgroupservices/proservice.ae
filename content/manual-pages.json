@@ -1,0 +1,422 @@
+{
+ "/trade-license-issuance/": {
+  "summary": "A trade licence is the permit a company needs before it can operate in Dubai. ProService.ae prepares the application, collects the approvals and follows it up for you.",
+  "sections": [
+   {
+    "heading": "Steps to get a mainland trade licence",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The UAE Government lists these steps for starting a business on the mainland:"
+     },
+     {
+      "t": "ol",
+      "items": [
+       "Identify your business activity. The activity decides the legal form and the licence type.",
+       "Select the legal form of the company.",
+       "Apply for the trade licence that matches the activity.",
+       "Register the trade name with the economic department.",
+       "Get the initial approval.",
+       "Prepare the Memorandum of Association and, where the legal form needs one, the local service agent agreement.",
+       "Choose a business location that meets the emirate's rules.",
+       "Get any additional government approvals your activity needs.",
+       "Submit the documents and pay the government fees."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What the initial approval means",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The initial approval means the government has no objection to the business being set up. It lets you continue with the next steps."
+     },
+     {
+      "t": "p",
+      "html": "It does not allow you to start trading. You can only operate after the licence itself is issued."
+     }
+    ]
+   },
+   {
+    "heading": "Documents needed to issue the licence",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Initial approval receipt and the documents submitted earlier",
+       "Lease contract for the business premises. In Dubai it must be registered with <a href=\"/ejari/\">Ejari</a>",
+       "Attested Memorandum of Association",
+       "Approvals from other government entities, if the activity needs them",
+       "Attested service agent contract, where the legal form requires one"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Office address and Ejari",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Every business in the UAE must have a physical address. You need to provide a rental agreement for the office or warehouse."
+     },
+     {
+      "t": "p",
+      "html": "In Dubai, the rental agreement must be registered with Ejari. See our <a href=\"/ejari/\">Ejari</a> and <a href=\"/office-for-rent/\">Office for Rent</a> pages."
+     }
+    ]
+   },
+   {
+    "heading": "Activities that need extra approvals",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Some activities need approval from another authority before the licence is issued. Examples from the government list:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Travel agencies that issue tickets: General Civil Aviation Authority",
+       "Money exchange and insurance: Central Bank of the UAE",
+       "Manpower supply and recruitment: Ministry of Human Resources and Emiratisation",
+       "Telecommunications: Telecommunications and Digital Government Regulatory Authority"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "How ProService.ae helps",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "We check which licence type fits your activity",
+       "We prepare and submit the application and documents",
+       "We follow up on approvals and collect the licence",
+       "After issue, we handle <a href=\"/trade-license-renewal/\">renewal</a> and <a href=\"/amendment-of-trade-license/\">amendments</a>"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "/license-work/": {
+  "summary": "ProService.ae handles trade licence work in Dubai from the first application to renewal, amendment and cancellation.",
+  "sections": [
+   {
+    "heading": "Licence types in Dubai",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The UAE Government portal lists eight licence types for Dubai:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Commercial",
+       "Professional",
+       "Industrial",
+       "eTrader",
+       "Dual",
+       "Instant",
+       "SME",
+       "Intelaq"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Your business activity decides which licence type you need."
+     }
+    ]
+   },
+   {
+    "heading": "The three main stages",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Dubai's Department of Economy and Tourism describes mainland licensing in three stages:"
+     },
+     {
+      "t": "ol",
+      "items": [
+       "Initial approval: define the business activities and partners",
+       "Reserve a trade name that matches the business activity",
+       "Receive the business licence"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Licence services we handle",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "<a href=\"/trade-license-issuance/\">Trade Licence Issuance</a>",
+       "<a href=\"/trade-license-renewal/\">Trade Licence Renewal</a>",
+       "<a href=\"/amendment-of-trade-license/\">Amendment of Trade Licence</a>",
+       "<a href=\"/instant-license/\">Instant Licence</a>",
+       "<a href=\"/e-trader-license/\">E-Trader Licence</a>",
+       "<a href=\"/freezing-of-license/\">Freezing of Licence</a>",
+       "<a href=\"/trade-license-liquidation-cancellation/\">Liquidation and Cancellation</a>"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What to send us",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Tell us your planned activity and whether the company is new or existing. We will reply with the documents required for your case."
+     }
+    ]
+   }
+  ]
+ },
+ "/pro-package/": {
+  "summary": "A PRO package gives your company one team for its government paperwork. PRO means Public Relations Officer: the person who deals with government offices on a company's behalf.",
+  "sections": [
+   {
+    "heading": "Work our PRO team handles",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Approvals from government organisations",
+       "Trade name approval",
+       "Paperwork related to immigration and the economic department",
+       "Immigration card renewal",
+       "Labour card renewal",
+       "Visa amendment",
+       "Attestation of certificates",
+       "Contract clearance"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Who it suits",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Companies that have regular licence, visa and labour paperwork and do not want to employ a full-time PRO."
+     }
+    ]
+   },
+   {
+    "heading": "How to get a quote",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Tell us how many staff visas you manage and which services you need. We will send a package that fits. See also our <a href=\"/pro-services/\">PRO Services</a> page."
+     }
+    ]
+   }
+  ]
+ },
+ "/who-we-are/": {
+  "summary": "ProService.ae is a Dubai-based document processing company, established in 2010.",
+  "sections": [
+   {
+    "heading": "What we do",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "PRO services such as trade licence renewal, visa applications and labour department procedures",
+       "Company establishment and business setup",
+       "Legal translation of documents",
+       "Travel visa applications for 50 countries"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Where we work",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Our office is in Arzo Building, Al Qusais 2, Dubai. We serve customers in Dubai, Abu Dhabi, Sharjah and Al Ain."
+     }
+    ]
+   },
+   {
+    "heading": "More about us",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "<a href=\"/about-us/\">About Us</a>",
+       "<a href=\"/mission-vision/\">Mission and Vision</a>",
+       "<a href=\"/contact/\">Contact</a>"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "/jobs/": {
+  "summary": "Open positions at ProService.ae are listed on this page when we are hiring.",
+  "sections": [
+   {
+    "heading": "Current openings",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "There are no open positions listed at the moment."
+     }
+    ]
+   },
+   {
+    "heading": "Ask about work",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "To ask about future openings, email <a href=\"mailto:info@proservice.ae\">info@proservice.ae</a>."
+     }
+    ]
+   }
+  ]
+ },
+ "/faqs/": {
+  "summary": "Answers to the questions customers ask us most often.",
+  "sections": [
+   {
+    "heading": "What does ProService.ae do?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "We are a Dubai document processing company. We handle PRO services, business setup and trade licences, UAE visas, and travel visa applications for other countries."
+     }
+    ]
+   },
+   {
+    "heading": "What does PRO mean?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "PRO stands for Public Relations Officer. A PRO handles a company's paperwork with government offices, such as licence renewals, visa applications and labour department procedures."
+     }
+    ]
+   },
+   {
+    "heading": "Where is your office?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Arzo Building, Al Qusais 2, Dubai. Office hours are Monday to Saturday, 9:00 am to 5:00 pm."
+     }
+    ]
+   },
+   {
+    "heading": "How do I contact you?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Send a WhatsApp message or call +971 52 908 6662 or +971 55 158 8869. You can also email info@proservice.ae."
+     }
+    ]
+   },
+   {
+    "heading": "Which areas do you serve?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Dubai, Abu Dhabi, Sharjah and Al Ain."
+     }
+    ]
+   },
+   {
+    "heading": "Do you collect and deliver documents?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Yes. For travel visa applications we offer a pick-up and delivery service. An extra charge applies outside Dubai."
+     }
+    ]
+   },
+   {
+    "heading": "Which countries can you help with visas for?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "We prepare visa applications for 50 countries. See the full list on our <a href=\"/international-visa-services/\">visas for other countries</a> page."
+     }
+    ]
+   },
+   {
+    "heading": "Can you guarantee my visa?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "No. All visas are issued at the sole discretion of the government concerned, and we cannot guarantee that a visa will be issued. We are not affiliated with any government agency."
+     }
+    ]
+   },
+   {
+    "heading": "Do I need a UAE residence visa to apply for a travel visa through you?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Requirements differ by country. Each country page lists the documents needed, including the rules for UAE residents."
+     }
+    ]
+   },
+   {
+    "heading": "Which trade licence services do you offer?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Issuance, renewal, amendment, freezing, and liquidation or cancellation of trade licences, plus instant and E-Trader licences. See <a href=\"/license-work/\">Licence Work</a>."
+     }
+    ]
+   }
+  ]
+ },
+ "/ceo-message/": {
+  "summary": "A message from M Kashif, Chief Executive Officer of ProService.ae.",
+  "sections": [
+   {
+    "heading": "Welcome to ProService.ae",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Thank you for visiting ProService.ae. Since 2010 our work has been simple to describe: we take government paperwork off our customers' desks so they can focus on their business and their families."
+     },
+     {
+      "t": "p",
+      "html": "Starting a company, renewing a licence or applying for a visa should not be confusing. Our job is to explain each step in plain words, prepare the documents correctly, and follow the application until it is done."
+     }
+    ]
+   },
+   {
+    "heading": "What we stand for",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "An efficient approach, because your needs are our priority",
+       "Solutions made for each customer, not one answer for everyone",
+       "Long-lasting relationships built on trust",
+       "Honest advice: we tell you what is required before you pay for anything"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Our promise",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "We want every entrepreneur who comes to us to feel guided at every step, from the first question to the finished document. If we can serve you better, I want to hear about it."
+     },
+     {
+      "t": "p",
+      "html": "<strong>M Kashif</strong><br/>Chief Executive Officer, ProService.ae"
+     }
+    ]
+   }
+  ]
+ }
+}

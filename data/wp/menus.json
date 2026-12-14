@@ -1,0 +1,830 @@
+[
+ {
+  "name": "Main Menu Left",
+  "slug": "main-menu-left",
+  "items": [
+   {
+    "id": 9009,
+    "parent": 0,
+    "order": 1,
+    "label": "Demos",
+    "url": "#",
+    "type": "custom"
+   },
+   {
+    "id": 9007,
+    "parent": 0,
+    "order": 2,
+    "label": "Pages",
+    "url": "#",
+    "type": "custom"
+   },
+   {
+    "id": 9061,
+    "parent": 9007,
+    "order": 9,
+    "label": "Single Service",
+    "url": "/service/business-consulting/",
+    "type": "post_type"
+   },
+   {
+    "id": 9010,
+    "parent": 9007,
+    "order": 26,
+    "label": "User Pages",
+    "url": "#",
+    "type": "custom"
+   },
+   {
+    "id": 9008,
+    "parent": 9007,
+    "order": 29,
+    "label": "Error 404",
+    "url": "https://demo.casethemes.net/consultio-marketing-agency/404-page/",
+    "type": "custom"
+   },
+   {
+    "id": 9087,
+    "parent": 9060,
+    "order": 32,
+    "label": "Product Details",
+    "url": "/product/black-suit/",
+    "type": "post_type"
+   },
+   {
+    "id": 9011,
+    "parent": 0,
+    "order": 35,
+    "label": "Elements",
+    "url": "#",
+    "type": "custom"
+   }
+  ]
+ },
+ {
+  "name": "Main Menu One Page",
+  "slug": "main-menu-one-page",
+  "items": [
+   {
+    "id": 9017,
+    "parent": 0,
+    "order": 1,
+    "label": "Home",
+    "url": "#section-home",
+    "type": "custom"
+   },
+   {
+    "id": 9019,
+    "parent": 0,
+    "order": 2,
+    "label": "About Us",
+    "url": "#section-about",
+    "type": "custom"
+   },
+   {
+    "id": 9018,
+    "parent": 0,
+    "order": 3,
+    "label": "Process",
+    "url": "#section-process",
+    "type": "custom"
+   },
+   {
+    "id": 9022,
+    "parent": 0,
+    "order": 4,
+    "label": "Pricing",
+    "url": "#section-pricing",
+    "type": "custom"
+   },
+   {
+    "id": 9020,
+    "parent": 0,
+    "order": 5,
+    "label": "Contact Us",
+    "url": "#section-contact",
+    "type": "custom"
+   },
+   {
+    "id": 9021,
+    "parent": 0,
+    "order": 6,
+    "label": "Blog",
+    "url": "#section-blog",
+    "type": "custom"
+   }
+  ]
+ },
+ {
+  "name": "Main Menu Right",
+  "slug": "main-menu-right",
+  "items": [
+   {
+    "id": 9101,
+    "parent": 9102,
+    "order": 8,
+    "label": "Portfolio Details",
+    "url": "/portfolio/business-management/",
+    "type": "post_type"
+   }
+  ]
+ },
+ {
+  "name": "Menu Courses",
+  "slug": "menu-courses",
+  "items": []
+ },
+ {
+  "name": "Menu Footer Links",
+  "slug": "menu-footer-links",
+  "items": []
+ },
+ {
+  "name": "Menu Secondary",
+  "slug": "menu-secondary",
+  "items": [
+   {
+    "id": 8998,
+    "parent": 0,
+    "order": 1,
+    "label": "Dhaka branch",
+    "url": "#",
+    "type": "custom"
+   },
+   {
+    "id": 8999,
+    "parent": 8998,
+    "order": 2,
+    "label": "London branch",
+    "url": "#",
+    "type": "custom"
+   },
+   {
+    "id": 9000,
+    "parent": 8998,
+    "order": 3,
+    "label": "New York branch",
+    "url": "#",
+    "type": "custom"
+   },
+   {
+    "id": 9001,
+    "parent": 8998,
+    "order": 4,
+    "label": "Los Angeles branch",
+    "url": "#",
+    "type": "custom"
+   }
+  ]
+ },
+ {
+  "name": "Menu Services",
+  "slug": "menu-services",
+  "items": [
+   {
+    "id": 9030,
+    "parent": 0,
+    "order": 1,
+    "label": "Tax Consulting",
+    "url": "/service/tax-consulting/",
+    "type": "post_type"
+   },
+   {
+    "id": 9023,
+    "parent": 0,
+    "order": 2,
+    "label": "Media Promotion",
+    "url": "/service/media-promotion/",
+    "type": "post_type"
+   },
+   {
+    "id": 9024,
+    "parent": 0,
+    "order": 3,
+    "label": "Penalty Recovery",
+    "url": "/service/penalty-recovery/",
+    "type": "post_type"
+   },
+   {
+    "id": 9025,
+    "parent": 0,
+    "order": 4,
+    "label": "Insurance Services",
+    "url": "/service/insurance-services/",
+    "type": "post_type"
+   },
+   {
+    "id": 9031,
+    "parent": 0,
+    "order": 5,
+    "label": "Content Marketing",
+    "url": "/service/content-marketing/",
+    "type": "post_type"
+   }
+  ]
+ },
+ {
+  "name": "Menu Support",
+  "slug": "menu-support",
+  "items": [
+   {
+    "id": 9002,
+    "parent": 0,
+    "order": 2,
+    "label": "Submit a Ticket",
+    "url": "https://casethemes.ticksy.com/",
+    "type": "custom"
+   },
+   {
+    "id": 9003,
+    "parent": 0,
+    "order": 3,
+    "label": "Visit Knowledge Base",
+    "url": "#",
+    "type": "custom"
+   },
+   {
+    "id": 9004,
+    "parent": 0,
+    "order": 4,
+    "label": "Support System",
+    "url": "https://casethemes.ticksy.com/",
+    "type": "custom"
+   },
+   {
+    "id": 9005,
+    "parent": 0,
+    "order": 5,
+    "label": "Refund Policy",
+    "url": "#",
+    "type": "custom"
+   },
+   {
+    "id": 9006,
+    "parent": 0,
+    "order": 6,
+    "label": "Professional Services",
+    "url": "#",
+    "type": "custom"
+   }
+  ]
+ },
+ {
+  "name": "New Main Menu",
+  "slug": "new-main-menu",
+  "items": [
+   {
+    "id": 9349,
+    "parent": 0,
+    "order": 1,
+    "label": "Biz Solutions",
+    "url": "/biz-solutions/",
+    "type": "post_type"
+   },
+   {
+    "id": 9354,
+    "parent": 9349,
+    "order": 2,
+    "label": "Ejari",
+    "url": "/ejari/",
+    "type": "post_type"
+   },
+   {
+    "id": 9351,
+    "parent": 9349,
+    "order": 3,
+    "label": "Vat Services",
+    "url": "/vat-services/",
+    "type": "post_type"
+   },
+   {
+    "id": 9360,
+    "parent": 9349,
+    "order": 4,
+    "label": "Office for Rent",
+    "url": "/office-for-rent/",
+    "type": "post_type"
+   },
+   {
+    "id": 9361,
+    "parent": 9349,
+    "order": 5,
+    "label": "Property Owner Visa",
+    "url": "/property-owner-visa/",
+    "type": "post_type"
+   },
+   {
+    "id": 9350,
+    "parent": 0,
+    "order": 6,
+    "label": "Business Setup",
+    "url": "/business-setup/",
+    "type": "post_type"
+   },
+   {
+    "id": 9352,
+    "parent": 9350,
+    "order": 7,
+    "label": "Amendment of Trade License",
+    "url": "/amendment-of-trade-license/",
+    "type": "post_type"
+   },
+   {
+    "id": 9353,
+    "parent": 9350,
+    "order": 8,
+    "label": "E-Trader License",
+    "url": "/e-trader-license/",
+    "type": "post_type"
+   },
+   {
+    "id": 9355,
+    "parent": 9350,
+    "order": 9,
+    "label": "Freezing of License",
+    "url": "/freezing-of-license/",
+    "type": "post_type"
+   },
+   {
+    "id": 9356,
+    "parent": 9350,
+    "order": 10,
+    "label": "Instant License",
+    "url": "/instant-license/",
+    "type": "post_type"
+   },
+   {
+    "id": 9359,
+    "parent": 9350,
+    "order": 11,
+    "label": "License Work",
+    "url": "/license-work/",
+    "type": "post_type"
+   },
+   {
+    "id": 9357,
+    "parent": 9350,
+    "order": 12,
+    "label": "Insurance Services",
+    "url": "/insurance-services/",
+    "type": "post_type"
+   },
+   {
+    "id": 9362,
+    "parent": 9350,
+    "order": 13,
+    "label": "Trade License Issuance",
+    "url": "/trade-license-issuance/",
+    "type": "post_type"
+   },
+   {
+    "id": 9363,
+    "parent": 9350,
+    "order": 14,
+    "label": "Trade License Liquidation/ Cancellation",
+    "url": "/trade-license-liquidation-cancellation/",
+    "type": "post_type"
+   },
+   {
+    "id": 9364,
+    "parent": 9350,
+    "order": 15,
+    "label": "Trade License Reduction of Payment Voucher New",
+    "url": "/trade-license-reduction-of-payment-voucher-new/",
+    "type": "post_type"
+   },
+   {
+    "id": 9365,
+    "parent": 9350,
+    "order": 16,
+    "label": "Trade License Renewal",
+    "url": "/trade-license-renewal/",
+    "type": "post_type"
+   },
+   {
+    "id": 9407,
+    "parent": 0,
+    "order": 17,
+    "label": "UAE Visa",
+    "url": "#",
+    "type": "custom"
+   },
+   {
+    "id": 9420,
+    "parent": 9407,
+    "order": 18,
+    "label": "Toursit Visa",
+    "url": "/toursit-visa/",
+    "type": "post_type"
+   },
+   {
+    "id": 9408,
+    "parent": 9407,
+    "order": 19,
+    "label": "Employment Visa",
+    "url": "/employment-visa/",
+    "type": "post_type"
+   },
+   {
+    "id": 9409,
+    "parent": 9407,
+    "order": 20,
+    "label": "Family / Dependents Visa",
+    "url": "/family-dependents-visa/",
+    "type": "post_type"
+   },
+   {
+    "id": 9411,
+    "parent": 9407,
+    "order": 21,
+    "label": "Golden Visa",
+    "url": "/golden-visa/",
+    "type": "post_type"
+   },
+   {
+    "id": 9412,
+    "parent": 9407,
+    "order": 22,
+    "label": "GREEN VISA",
+    "url": "/green-visa/",
+    "type": "post_type"
+   },
+   {
+    "id": 9413,
+    "parent": 9407,
+    "order": 23,
+    "label": "Housemaid Visa",
+    "url": "/housemaid-visa/",
+    "type": "post_type"
+   },
+   {
+    "id": 9414,
+    "parent": 9407,
+    "order": 24,
+    "label": "Job Seeker Visa",
+    "url": "/job-seeker-visa/",
+    "type": "post_type"
+   },
+   {
+    "id": 9415,
+    "parent": 9407,
+    "order": 25,
+    "label": "Multiple Visa",
+    "url": "/multiple-visa-2/",
+    "type": "post_type"
+   },
+   {
+    "id": 9416,
+    "parent": 9407,
+    "order": 26,
+    "label": "Partners Visa / Investor Visa",
+    "url": "/partners-visa-investor-visa/",
+    "type": "post_type"
+   },
+   {
+    "id": 9417,
+    "parent": 9407,
+    "order": 27,
+    "label": "Property Owner Visa",
+    "url": "/property-owner-visa/",
+    "type": "post_type"
+   },
+   {
+    "id": 9418,
+    "parent": 9407,
+    "order": 28,
+    "label": "SAUDI ARABIA",
+    "url": "/saudi-arabia/",
+    "type": "post_type"
+   },
+   {
+    "id": 9419,
+    "parent": 9407,
+    "order": 29,
+    "label": "Saudi Multiple Entry Visa",
+    "url": "/saudi-multiple-entry-visa/",
+    "type": "post_type"
+   },
+   {
+    "id": 9358,
+    "parent": 0,
+    "order": 30,
+    "label": "Intl Visa",
+    "url": "/international-visa-services/",
+    "type": "post_type"
+   },
+   {
+    "id": 9369,
+    "parent": 9358,
+    "order": 31,
+    "label": "America",
+    "url": "#",
+    "type": "custom"
+   },
+   {
+    "id": 9375,
+    "parent": 9369,
+    "order": 32,
+    "label": "CANADA",
+    "url": "/canada/",
+    "type": "post_type"
+   },
+   {
+    "id": 9373,
+    "parent": 9369,
+    "order": 33,
+    "label": "BRAZIL",
+    "url": "/brazil/",
+    "type": "post_type"
+   },
+   {
+    "id": 9374,
+    "parent": 9369,
+    "order": 34,
+    "label": "CAMBODIA",
+    "url": "/cambodia/",
+    "type": "post_type"
+   },
+   {
+    "id": 9370,
+    "parent": 9369,
+    "order": 35,
+    "label": "MEXICO",
+    "url": "/mexico/",
+    "type": "post_type"
+   },
+   {
+    "id": 9371,
+    "parent": 9369,
+    "order": 36,
+    "label": "USA",
+    "url": "/usa/",
+    "type": "post_type"
+   },
+   {
+    "id": 9372,
+    "parent": 9369,
+    "order": 37,
+    "label": "VENEZUELA",
+    "url": "/venezuela/",
+    "type": "post_type"
+   },
+   {
+    "id": 9376,
+    "parent": 9358,
+    "order": 38,
+    "label": "Asia",
+    "url": "#",
+    "type": "custom"
+   },
+   {
+    "id": 9377,
+    "parent": 9376,
+    "order": 39,
+    "label": "AUSTRALIA",
+    "url": "/australia/",
+    "type": "post_type"
+   },
+   {
+    "id": 9378,
+    "parent": 9376,
+    "order": 40,
+    "label": "BAHRAIN",
+    "url": "/bahrain/",
+    "type": "post_type"
+   },
+   {
+    "id": 9379,
+    "parent": 9376,
+    "order": 41,
+    "label": "CAMBODIA",
+    "url": "/cambodia/",
+    "type": "post_type"
+   },
+   {
+    "id": 9380,
+    "parent": 9376,
+    "order": 42,
+    "label": "China",
+    "url": "/china/",
+    "type": "post_type"
+   },
+   {
+    "id": 9381,
+    "parent": 9376,
+    "order": 43,
+    "label": "HONG KONG",
+    "url": "/hong-kong/",
+    "type": "post_type"
+   },
+   {
+    "id": 9382,
+    "parent": 9376,
+    "order": 44,
+    "label": "India",
+    "url": "/india/",
+    "type": "post_type"
+   },
+   {
+    "id": 9383,
+    "parent": 9376,
+    "order": 45,
+    "label": "Indonesia",
+    "url": "/indonesia/",
+    "type": "post_type"
+   },
+   {
+    "id": 9384,
+    "parent": 9376,
+    "order": 46,
+    "label": "JAPAN",
+    "url": "/japan/",
+    "type": "post_type"
+   },
+   {
+    "id": 9385,
+    "parent": 9376,
+    "order": 47,
+    "label": "JORDAN",
+    "url": "/jordan/",
+    "type": "post_type"
+   },
+   {
+    "id": 9386,
+    "parent": 9376,
+    "order": 48,
+    "label": "LEBANON",
+    "url": "/lebanon/",
+    "type": "post_type"
+   },
+   {
+    "id": 9387,
+    "parent": 9376,
+    "order": 49,
+    "label": "Malaysia",
+    "url": "/malaysia/",
+    "type": "post_type"
+   },
+   {
+    "id": 9388,
+    "parent": 9358,
+    "order": 50,
+    "label": "Africa",
+    "url": "#",
+    "type": "custom"
+   },
+   {
+    "id": 9393,
+    "parent": 9388,
+    "order": 51,
+    "label": "ALGERIA",
+    "url": "/algeria/",
+    "type": "post_type"
+   },
+   {
+    "id": 9394,
+    "parent": 9388,
+    "order": 52,
+    "label": "EGYPT",
+    "url": "/egypt/",
+    "type": "post_type"
+   },
+   {
+    "id": 9395,
+    "parent": 9388,
+    "order": 53,
+    "label": "GHANA",
+    "url": "/ghana/",
+    "type": "post_type"
+   },
+   {
+    "id": 9396,
+    "parent": 9388,
+    "order": 54,
+    "label": "KENYA",
+    "url": "/kenya/",
+    "type": "post_type"
+   },
+   {
+    "id": 9389,
+    "parent": 9388,
+    "order": 55,
+    "label": "MOROCCO",
+    "url": "/morocco/",
+    "type": "post_type"
+   },
+   {
+    "id": 9390,
+    "parent": 9388,
+    "order": 56,
+    "label": "SCHENGEN",
+    "url": "/schengen/",
+    "type": "post_type"
+   },
+   {
+    "id": 9391,
+    "parent": 9388,
+    "order": 57,
+    "label": "SOUTH AFRICA",
+    "url": "/south-africa/",
+    "type": "post_type"
+   },
+   {
+    "id": 9392,
+    "parent": 9388,
+    "order": 58,
+    "label": "TANZANIA S",
+    "url": "/tanzania/",
+    "type": "post_type"
+   },
+   {
+    "id": 9397,
+    "parent": 9388,
+    "order": 59,
+    "label": "TUNISIA",
+    "url": "/tunisia/",
+    "type": "post_type"
+   },
+   {
+    "id": 9398,
+    "parent": 9358,
+    "order": 60,
+    "label": "Europe",
+    "url": "#",
+    "type": "custom"
+   },
+   {
+    "id": 9399,
+    "parent": 9398,
+    "order": 61,
+    "label": "Ireland",
+    "url": "/ireland/",
+    "type": "post_type"
+   },
+   {
+    "id": 9402,
+    "parent": 9398,
+    "order": 62,
+    "label": "ROMANIA",
+    "url": "/romania/",
+    "type": "post_type"
+   },
+   {
+    "id": 9403,
+    "parent": 9398,
+    "order": 63,
+    "label": "RUSSIA",
+    "url": "/russia/",
+    "type": "post_type"
+   },
+   {
+    "id": 9404,
+    "parent": 9398,
+    "order": 64,
+    "label": "SCHENGEN",
+    "url": "/schengen/",
+    "type": "post_type"
+   },
+   {
+    "id": 9405,
+    "parent": 9398,
+    "order": 65,
+    "label": "Turkey",
+    "url": "/turkey/",
+    "type": "post_type"
+   },
+   {
+    "id": 9400,
+    "parent": 9398,
+    "order": 66,
+    "label": "Kazakhstan",
+    "url": "/kazakhstan/",
+    "type": "post_type"
+   },
+   {
+    "id": 9401,
+    "parent": 9398,
+    "order": 67,
+    "label": "KYRGYZSTAN",
+    "url": "/kyrgyzstan/",
+    "type": "post_type"
+   },
+   {
+    "id": 9406,
+    "parent": 9398,
+    "order": 68,
+    "label": "UK",
+    "url": "/uk/",
+    "type": "post_type"
+   },
+   {
+    "id": 9440,
+    "parent": 0,
+    "order": 69,
+    "label": "Latest News",
+    "url": "/blog/",
+    "type": "post_type"
+   }
+  ]
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "term_id": 1,
+  "name": "Business",
+  "slug": "business",
+  "taxonomy": "category",
+  "description": "",
+  "count": 12,
+  "path": "/category/business/"
+ },
+ {
+  "term_id": 2,
+  "name": "Creative",
+  "slug": "creative",
+  "taxonomy": "category",
+  "description": "",
+  "count": 0,
+  "path": "/category/creative/"
+ },
+ {
+  "term_id": 3,
+  "name": "Strategy",
+  "slug": "strategy",
+  "taxonomy": "category",
+  "description": "",
+  "count": 0,
+  "path": "/category/strategy/"
+ },
+ {
+  "term_id": 57,
+  "name": "Visa",
+  "slug": "visa",
+  "taxonomy": "category",
+  "description": "",
+  "count": 2,
+  "path": "/category/visa/"
+ },
+ {
+  "term_id": 4,
+  "name": "Builder",
+  "slug": "builder",
+  "taxonomy": "post_tag",
+  "description": "",
+  "count": 0,
+  "path": "/tag/builder/"
+ },
+ {
+  "term_id": 5,
+  "name": "Cloud",
+  "slug": "cloud",
+  "taxonomy": "post_tag",
+  "description": "",
+  "count": 0,
+  "path": "/tag/cloud/"
+ },
+ {
+  "term_id": 60,
+  "name": "Everything You Need to Know About the UAE Freelance Visa",
+  "slug": "everything-you-need-to-know-about-the-uae-freelance-visa",
+  "taxonomy": "post_tag",
+  "description": "",
+  "count": 0,
+  "path": "/tag/everything-you-need-to-know-about-the-uae-freelance-visa/"
+ },
+ {
+  "term_id": 61,
+  "name": "Freelance Visa",
+  "slug": "freelance-visa",
+  "taxonomy": "post_tag",
+  "description": "",
+  "count": 1,
+  "path": "/tag/freelance-visa/"
+ },
+ {
+  "term_id": 6,
+  "name": "Map",
+  "slug": "map",
+  "taxonomy": "post_tag",
+  "description": "",
+  "count": 0,
+  "path": "/tag/map/"
+ },
+ {
+  "term_id": 54,
+  "name": "proservice",
+  "slug": "proservice",
+  "taxonomy": "post_tag",
+  "description": "",
+  "count": 1,
+  "path": "/tag/proservice/"
+ },
+ {
+  "term_id": 7,
+  "name": "Tower",
+  "slug": "tower",
+  "taxonomy": "post_tag",
+  "description": "",
+  "count": 0,
+  "path": "/tag/tower/"
+ },
+ {
+  "term_id": 8,
+  "name": "Truck",
+  "slug": "truck",
+  "taxonomy": "post_tag",
+  "description": "",
+  "count": 0,
+  "path": "/tag/truck/"
+ },
+ {
+  "term_id": 56,
+  "name": "UAE Golden Visa",
+  "slug": "uae-golden-visa",
+  "taxonomy": "post_tag",
+  "description": "",
+  "count": 1,
+  "path": "/tag/uae-golden-visa/"
+ },
+ {
+  "term_id": 59,
+  "name": "UAE Labour Card",
+  "slug": "uae-labour-card",
+  "taxonomy": "post_tag",
+  "description": "",
+  "count": 1,
+  "path": "/tag/uae-labour-card/"
+ },
+ {
+  "term_id": 55,
+  "name": "UAE Visit Visa",
+  "slug": "uae-visit-visa",
+  "taxonomy": "post_tag",
+  "description": "",
+  "count": 1,
+  "path": "/tag/uae-visit-visa/"
+ },
+ {
+  "term_id": 58,
+  "name": "Visit Visa Update",
+  "slug": "visit-visa-update",
+  "taxonomy": "post_tag",
+  "description": "",
+  "count": 1,
+  "path": "/tag/visit-visa-update/"
+ }
+]

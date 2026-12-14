@@ -1,0 +1,38 @@
+# Clean-up notes
+
+- biz-solutions: removed theme sample box "Pro Packages"
+- biz-solutions: removed theme sample box "Earlybird"
+- biz-solutions: removed theme sample box "platinum"
+- biz-solutions: removed theme sample box "regular"
+- blog: page has no real content yet (placeholder summary only)
+- ejari: removed theme sample box "Pro Packages"
+- ejari: removed theme sample box "Earlybird"
+- ejari: removed theme sample box "platinum"
+- ejari: removed theme sample box "regular"
+- insurance-services: removed theme sample box "Pro Packages"
+- insurance-services: removed theme sample box "Earlybird"
+- insurance-services: removed theme sample box "platinum"
+- insurance-services: removed theme sample box "regular"
+- international-visa-services: page has no real content yet (placeholder summary only)
+- multiple-visa: page has no real content yet (placeholder summary only)
+- new-zealand: old page said "Starting from 0 AED" - price hidden
+- office-for-rent: removed theme sample box "Pro Packages"
+- office-for-rent: removed theme sample box "Earlybird"
+- office-for-rent: removed theme sample box "platinum"
+- office-for-rent: removed theme sample box "regular"
+- our-partners: page has no real content yet (placeholder summary only)
+- pakistan: old page said "Starting from 0 AED" - price hidden
+- pro-services: removed theme sample box "Pro Packages"
+- pro-services: removed theme sample box "Earlybird"
+- pro-services: removed theme sample box "platinum"
+- pro-services: removed theme sample box "regular"
+- south-korea: old page said "Starting from 0 AED" - price hidden
+- uae-visa-service: removed theme sample box "Pro Packages"
+- uae-visa-service: removed theme sample box "Earlybird"
+- uae-visa-service: removed theme sample box "platinum"
+- uae-visa-service: removed theme sample box "regular"
+- vat-services: removed theme sample box "Pro Packages"
+- vat-services: removed theme sample box "Earlybird"
+- vat-services: removed theme sample box "platinum"
+- vat-services: removed theme sample box "regular"
+- venezuela: old page said "Starting from 0 AED" - price hidden
