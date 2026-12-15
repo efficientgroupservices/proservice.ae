@@ -12,11 +12,14 @@ export const site = {
   ],
   whatsapp: "971529086662",
   email: "info@proservice.ae",
-  address: { building: "Arzo Building", area: "Al Qusais 2", city: "Dubai", country: "United Arab Emirates" },
-  hours: "Monday to Saturday, 9:00 am to 5:00 pm",
+  address: { building: "Sharjah Islamic Building", office: "Office No. 209", area: "Al Qusais 2", landmark: "Near Al Tawar Center", city: "Dubai", country: "United Arab Emirates" },
+  hours: "Monday to Saturday, 9:00 am to 6:00 pm",
+  opens: "09:00",
+  closes: "18:00",
 };
 
-export const addressLine = `${site.address.building}, ${site.address.area}, ${site.address.city}, UAE`;
+export const streetAddress = `${site.address.building}, ${site.address.office}, ${site.address.area}, ${site.address.landmark}`;
+export const addressLine = `${streetAddress}, ${site.address.city}, UAE`;
 
 export function waLink(message: string) {
   return `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message)}`;

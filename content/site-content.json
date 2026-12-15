@@ -1677,7 +1677,7 @@
    "name": "Contact",
    "h1": "Contact",
    "title": "Contact - Pro Services in Dubai",
-   "description": "Error: Contact form not found. Contact Info to Reach Our Expert Team Send a message through given form, If your enquiry is time sensitive please use below contact details. Office Address Coastal Building, Office No.301 Floor No. 3 Al Qusais 2, Near Al Tawar Center, P.O.Box 20835, Dubai, UAE General Enquires Phone: +971529086662 Email: info@proservice.ae",
+   "description": "Contact ProService.ae: Sharjah Islamic Building, Office No. 209, Al Qusais 2, near Al Tawar Center, Dubai. Call or WhatsApp +971 52 908 6662, Monday to Saturday, 9 am to 6 pm.",
    "canonical": "/contact/",
    "summary": "Send a message through given form, If your enquiry is time sensitive",
    "price": null,
@@ -2364,7 +2364,7 @@
      "blocks": [
       {
        "t": "p",
-       "html": "Arzo Building, Al Qusais 2, Dubai. Office hours are Monday to Saturday, 9:00 am to 5:00 pm."
+       "html": "Sharjah Islamic Building, Office No. 209, Al Qusais 2, near Al Tawar Center, Dubai. Office hours are Monday to Saturday, 9:00 am to 6:00 pm."
       }
      ]
     },
@@ -8965,7 +8965,7 @@
      "blocks": [
       {
        "t": "p",
-       "html": "Our office is in Arzo Building, Al Qusais 2, Dubai. We serve customers in Dubai, Abu Dhabi, Sharjah and Al Ain."
+       "html": "Our office is in Sharjah Islamic Building, Office No. 209, Al Qusais 2, near Al Tawar Center, Dubai. We serve customers in Dubai, Abu Dhabi, Sharjah and Al Ain."
       }
      ]
     },
