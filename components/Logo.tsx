@@ -1,15 +1,12 @@
 import { site } from "@/lib/site";
 
-// Colour logo for light backgrounds; the grey version sits on a white plate in the dark footer.
-export function Logo({ variant = "colour" }: { variant?: "colour" | "grey" }) {
-  if (variant === "grey") {
-    return (
-      <span className="inline-block rounded-xl bg-white px-4 py-3">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/logo-gray.png" alt={`${site.name} Document Clearing Services`} width={760} height={236} className="h-14 w-auto" />
-      </span>
-    );
+// "colour" for light backgrounds (header). "light" is the transparent metallic logo, lightened for the dark footer.
+export function Logo({ variant = "colour" }: { variant?: "colour" | "light" }) {
+  const alt = `${site.name} Document Clearing Services`;
+  if (variant === "light") {
+    // eslint-disable-next-line @next/next/no-img-element
+    return <img src="/logo-light.webp" alt={alt} width={520} height={125} className="h-14 w-auto" />;
   }
   // eslint-disable-next-line @next/next/no-img-element
-  return <img src="/logo.png" alt={`${site.name} Document Clearing Services`} width={760} height={236} className="h-14 w-auto sm:h-[60px]" />;
+  return <img src="/logo.webp" alt={alt} width={520} height={171} className="h-14 w-auto sm:h-[60px]" />;
 }

@@ -14,7 +14,7 @@ export const metadata: Metadata = { title: home.title, description: home.descrip
 
 const Eyebrow = ({ children }: { children: React.ReactNode }) => <p className="text-xs font-bold uppercase tracking-widest text-brand">{children}</p>;
 const tones = ["from-[#0a2540] to-[#1463d8]", "from-[#123a63] to-[#3b82f6]", "from-[#0f4fb0] to-[#0a2540]", "from-[#1e3a8a] to-[#f58220]", "from-[#0a2540] to-[#475569]"];
-const destinations = ["/schengen/", "/uk/", "/usa/", "/canada/", "/turkey/"].map((p) => pageByPath.get(p)!);
+const destinations = ["/schengen/", "/uk/", "/usa/", "/canada/", "/turkey/"].map((p) => ({ ...pageByPath.get(p)!, photo: `/photos/dest-${p.replace(/\//g, "")}.webp` }));
 const featured = [
   { path: "/business-setup/", tag: "Most asked", text: "Trade name, licence, approvals and company documents handled for you." },
   { path: "/golden-visa/", tag: "Long-term", text: "Long-term UAE residency for eligible investors, professionals and talents." },
@@ -39,7 +39,7 @@ export default function Home() {
     <>
       <section className="relative isolate overflow-hidden bg-gradient-to-br from-[#061a30] via-navy to-[#12508f] text-white">
         <Skyline className="absolute inset-x-0 bottom-0 -z-10 h-[78%] w-full text-[#6fb1ff]/30" />
-        <div className="absolute inset-0 -z-10 bg-cover bg-center" style={{ backgroundImage: "url(/photos/dubai-skyline-hero.jpg)" }} />
+        <div className="absolute inset-0 -z-10 bg-cover bg-center" style={{ backgroundImage: "url(/photos/dubai-skyline-hero.webp)" }} />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#061a30]/95 via-[#061a30]/70 to-[#061a30]/25" />
         <div className="container-x pb-10 pt-16 lg:pb-12 lg:pt-24">
           <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-semibold"><Icon name="shield" className="h-4 w-4 text-accent" />Serving Dubai since {site.foundingYear}</p>
@@ -90,10 +90,12 @@ export default function Home() {
         </div>
         <div className="mt-7 grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-5">
           {destinations.map((d, i) => (
-            <Link key={d.path} href={d.path} className={`group relative flex h-40 flex-col justify-end overflow-hidden rounded-xl bg-gradient-to-br ${tones[i]} p-4 text-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg`}>
-              <Icon name="globe" className="absolute -right-4 -top-4 h-24 w-24 text-white/10" />
+            <Link key={d.path} href={d.path} className={`group relative isolate flex h-44 flex-col justify-end overflow-hidden rounded-xl bg-gradient-to-br ${tones[i]} p-4 text-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg`}>
+              <Icon name="globe" className="absolute -right-4 -top-4 -z-10 h-24 w-24 text-white/10" />
+              <span className="absolute inset-0 -z-10 bg-cover bg-center transition duration-300 group-hover:scale-105" style={{ backgroundImage: `url(${d.photo})` }} />
+              <span className="absolute inset-0 -z-10 bg-gradient-to-t from-[#061a30]/90 via-[#061a30]/35 to-transparent" />
               <span className="text-lg font-bold leading-tight">{d.h1}</span>
-              <span className="mt-1 text-xs text-white/80">{d.price ? `From ${d.price.toLocaleString("en")} AED` : "Ask for a quote"}</span>
+              <span className="mt-1 text-xs text-white/85">{d.price ? `From ${d.price.toLocaleString("en")} AED` : "Ask for a quote"}</span>
             </Link>
           ))}
         </div>
@@ -134,7 +136,7 @@ export default function Home() {
       <section className="container-x">
         <div className="relative isolate overflow-hidden rounded-2xl bg-gradient-to-r from-navy to-[#b4530a] px-7 py-10 text-white sm:px-12">
           <Skyline className="absolute inset-y-0 right-0 -z-10 h-full w-2/3 text-white/15" />
-          <div className="absolute inset-0 -z-10 bg-cover bg-[center_65%]" style={{ backgroundImage: "url(/photos/dubai-skyline-hero.jpg)" }} />
+          <div className="absolute inset-0 -z-10 bg-cover bg-[center_65%]" style={{ backgroundImage: "url(/photos/dubai-skyline-hero.webp)" }} />
           <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy via-navy/80 to-[#b4530a]/30" />
           <h2 className="text-3xl font-extrabold tracking-tight">Start your business in Dubai</h2>
           <p className="mt-2 text-white/85">Trade licence • Approvals • Visas • Office and Ejari</p>
