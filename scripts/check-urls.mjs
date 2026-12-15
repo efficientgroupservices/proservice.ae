@@ -1,6 +1,7 @@
 // Opens every old URL on the new build and reports: identical / changed on purpose / redirected / problem.
-// Usage:  npm run build && npm start   (in one terminal)
-//         npm run check-urls            (in another)   — must end with "0 problems".
+// Usage:  npm run build && npx serve@latest out -l 3000   (in one terminal)
+//         npm run check-urls                               (in another)
+// The 11 redirects and /feed/ need rules at the host (see README); a plain file server reports them as problems.
 // Optional: BASE=http://localhost:3000 node scripts/check-urls.mjs
 import fs from "node:fs";
 const BASE = (process.env.BASE || "http://localhost:3000").replace(/\/$/, "");
