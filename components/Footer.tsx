@@ -15,7 +15,7 @@ export function Footer() {
     <footer className="bg-navy text-white/80">
       <div className="container-x grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr_1fr]">
         <div>
-          <Logo variant="grey" />
+          <Logo variant="light" />
           <p className="mt-4 max-w-xs text-sm leading-relaxed">PRO services, business setup and visa services in Dubai since {site.foundingYear}.</p>
           <ul className="mt-5 space-y-2.5 text-sm">
             <li className="flex gap-2"><Icon name="pin" className="mt-0.5 h-4 w-4 shrink-0 text-accent" />{addressLine}</li>

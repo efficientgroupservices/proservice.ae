@@ -87,7 +87,7 @@ function ServicePage({ page }: { page: Page }) {
           </div>
           <div className="relative flex min-h-[300px] items-end justify-center overflow-hidden rounded-2xl bg-gradient-to-b from-[#1b63b8] to-[#0b2f57] p-5 sm:justify-end">
             <Skyline className="absolute inset-0 h-full w-full text-[#a9d1ff]/35" />
-            <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url(/photos/dubai-skyline-dusk.jpg)" }} />
+            <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url(/photos/dubai-skyline-dusk.webp)" }} />
             <div className="relative"><ContactCard page={page} /></div>
           </div>
         </div>
