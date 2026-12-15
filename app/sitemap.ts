@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 import { archives, pages, posts } from "@/lib/content";
 import { site } from "@/lib/site";
 
+export const dynamic = "force-static"; // needed for the static export: written once at build time
+
 // Same addresses as the old WordPress sitemaps, minus the redirected sample pages.
 export default function sitemap(): MetadataRoute.Sitemap {
   const newest = posts.map((p) => p.modified).sort().at(-1);

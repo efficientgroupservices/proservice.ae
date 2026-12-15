@@ -13,12 +13,17 @@ npm run dev          # open http://localhost:3000
 ## Check that no old URL is broken (run after every change)
 
 ```
-npm run build
-npm start            # leave this running
-npm run check-urls   # in a second terminal; must end with "0 problems"
+npm run build                   # writes the finished site, as plain files, to the out folder
+npx serve@latest out -l 3000    # leave this running
+npm run check-urls              # in a second terminal
 ```
 
 The result is saved in `reports/url-check.md`.
+
+The site is built as plain files (a static export), so no program has to keep running on the host.
+A plain file host does not send the 11 permanent redirects in `data/redirects.json`, and the RSS feed
+is written as a file named `feed`, so `/feed/` (with the slash) does not open by itself. Both need
+rules at the host; until those exist, the check lists them as problems.
 
 ## Where things are
 
