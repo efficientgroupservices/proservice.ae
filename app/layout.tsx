@@ -3,7 +3,7 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
-import { site, addressLine } from "@/lib/site";
+import { site, addressLine, streetAddress } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -24,9 +24,9 @@ const organization = {
   description: site.tagline,
   telephone: site.phones.map((p) => p.tel),
   email: site.email,
-  address: { "@type": "PostalAddress", streetAddress: `${site.address.building}, ${site.address.area}`, addressLocality: site.address.city, addressCountry: "AE" },
+  address: { "@type": "PostalAddress", streetAddress, addressLocality: site.address.city, addressCountry: "AE" },
   areaServed: ["Dubai", "Abu Dhabi", "Sharjah", "Al Ain"],
-  openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], opens: "09:00", closes: "17:00" }],
+  openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], opens: site.opens, closes: site.closes }],
   contactPoint: site.phones.map((p) => ({ "@type": "ContactPoint", telephone: p.tel, contactType: "customer service", areaServed: "AE", availableLanguage: ["en", "ar"] })),
 };
 

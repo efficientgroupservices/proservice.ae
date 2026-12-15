@@ -183,8 +183,10 @@ def seo_for(path,wp_title,kind,h1,summary):
     elif od.startswith('['): why='Old description was a broken shortcode'
     elif re.search(r'2013|Duabi',od): why='Wrong fact or spelling in old description'
     elif re.search(r'Pro Services in Dubai Freelance',od): why='Old description repeated the page title'
+    elif re.search(r'Contact form not found|Coastal Building',od): why='Old description showed a form error and an old office address'
     if why:
-        if kind=='country': nd=f'Apply for your {h1} from Dubai with {COMPANY}. We check your documents, submit the application and offer pick-up and delivery for UAE residents in Dubai, Abu Dhabi, Sharjah and Al Ain.'
+        if path=='/contact/': nd=f'Contact {COMPANY}: Sharjah Islamic Building, Office No. 209, Al Qusais 2, near Al Tawar Center, Dubai. Call or WhatsApp +971 52 908 6662, Monday to Saturday, 9 am to 6 pm.'
+        elif kind=='country': nd=f'Apply for your {h1} from Dubai with {COMPANY}. We check your documents, submit the application and offer pick-up and delivery for UAE residents in Dubai, Abu Dhabi, Sharjah and Al Ain.'
         else:
             s=html.unescape(re.sub(r'<[^>]+>','',summary or '')).strip()
             nd=(s[:157].rsplit(' ',1)[0]+'…') if len(s)>160 else s
