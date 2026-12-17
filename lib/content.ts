@@ -20,8 +20,14 @@ export type Archive = { path: string; type: string; name: string; title: string;
 
 const data = raw as unknown as { pages: Page[]; posts: Post[]; archives: Archive[] };
 export const pages = data.pages;
-export const posts = data.posts;
-export const archives = data.archives;
+// Scheduled posts: a post goes live on its date (Dubai time). Each build includes only posts
+// dated today or earlier, so a post with a future date stays hidden until a build on or after
+// that date (see .github/workflows/publish-scheduled.yml). PUBLISH_DATE=YYYY-MM-DD overrides "today".
+const today = process.env.PUBLISH_DATE || new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Dubai" }).format(new Date());
+export const scheduledPosts = data.posts.filter((p) => p.date.slice(0, 10) > today);
+export const posts = data.posts.filter((p) => p.date.slice(0, 10) <= today);
+const livePostPaths = new Set(posts.map((p) => p.path));
+export const archives = data.archives.map((a) => ({ ...a, posts: a.posts.filter((p) => livePostPaths.has(p)) }));
 export const pageByPath = new Map(pages.map((p) => [p.path, p]));
 export const postByPath = new Map(posts.map((p) => [p.path, p]));
 export const archiveByPath = new Map(archives.map((a) => [a.path, a]));

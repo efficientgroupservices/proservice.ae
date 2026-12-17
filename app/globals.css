@@ -27,3 +27,7 @@ body { background: #fff; color: var(--color-ink); font-family: var(--font-sans);
 .prose-post a, .rich a { color: var(--color-brand); text-decoration: underline; text-underline-offset: 2px; }
 
 .prose-post em { color: var(--color-muted); }
+.prose-post table { display: block; overflow-x: auto; width: 100%; border-collapse: collapse; margin: 0 0 1.25rem; font-size: .95rem; }
+.prose-post th, .prose-post td { border: 1px solid var(--color-line); padding: .6rem .75rem; text-align: left; vertical-align: top; color: #2b3648; }
+.prose-post thead th { background: var(--color-mist); color: var(--color-navy); font-weight: 700; }
+.prose-post tbody tr:nth-child(even) td { background: #fafbfd; }

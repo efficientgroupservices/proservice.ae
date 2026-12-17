@@ -24,3 +24,64 @@ https://www.dubaidet.gov.ae/en/licences-and-permits/business-licensing
 - /pro-package/, /who-we-are/, /faqs/: built from text already on the old site (About Us, PRO Services, country pages) and the contact details you gave me.
 - /jobs/: says "no open positions listed at the moment". Tell me if that is wrong.
 - /ceo-message/ and /our-partners/: still placeholders. They need a real message and the partner names or logos from you.
+
+
+## New guides, 17 December 2026
+
+| # | Page | Rule stated | Source |
+|---|---|---|---|
+| 1 | /2026/12/17/ecommerce-trade-license-dubai-mainland/ | Selling online on the mainland needs a commercial licence with an e-commerce activity from the emirate's economic department | u.ae e-commerce (updated 28 Sep 2026) |
+| 2 | /2026/12/17/ecommerce-trade-license-dubai-mainland/ | All e-commerce licences need TDRA approval (NOC for digital activity) | u.ae e-commerce |
+| 3 | /2026/12/17/ecommerce-trade-license-dubai-mainland/ | Federal Decree-Law 14 of 2023 covers online trade; seller duties: permitted goods, accurate information, no misleading practices, data rules, digital invoice, cybersecurity | u.ae e-commerce |
+| 4 | /2026/12/17/ecommerce-trade-license-dubai-mainland/ | eTrader licence: UAE and GCC nationals residing in Dubai; one owner, no shop, no visas | u.ae eTrader |
+| 5 | /2026/12/17/ecommerce-trade-license-dubai-mainland/ | Normal licence needs MoA and site lease; issued within 10 minutes; instant licence includes virtual site for first year | Invest in Dubai, issue a trade licence |
+| 6 | /2026/12/17/ecommerce-trade-license-dubai-mainland/ | Free zone companies selling directly on the mainland may need a local distributor or extra approvals | u.ae e-commerce |
+| 7 | /2026/12/17/convert-free-zone-company-to-mainland-dubai/ | Resolution 11 of 2025: free zone companies may operate in Dubai outside the free zone with a DET licence or permit; DIFC financial institutions excluded | Dubai Media Office, 17 Mar 2025 |
+| 8 | /2026/12/17/convert-free-zone-company-to-mainland-dubai/ | Free Zone Mainland Operating Permit launched 8 Oct 2025; over 10,000 companies eligible | DET press release |
+| 9 | /2026/12/17/convert-free-zone-company-to-mainland-dubai/ | Permit valid six months, renewable; DUL holders apply via Invest in Dubai; first phase non-regulated activities; separate financial records | SECONDARY: Afridi & Angell, Khaleej Times (stated as reports in the article) |
+| 10 | /2026/12/17/convert-free-zone-company-to-mainland-dubai/ | Mainland income of free zone companies may face 9% corporate tax | SECONDARY: tax advisers quoted in Khaleej Times (stated as such) |
+| 11 | /2026/12/17/add-new-business-activity-to-dubai-trade-license/ | Licence amendments (partners, location, manager, activities, capital, trade name) done at service centres, completed within 10 minutes; auditor report for capital reduction | Invest in Dubai, amend trade licence |
+| 12 | /2026/12/17/add-new-business-activity-to-dubai-trade-license/ | Activities needing other approvals: GCAA, Central Bank, MOHRE, TDRA, media regulator | u.ae mainland steps |
+| 13 | /2026/12/17/company-liquidation-license-cancellation-dubai/ | Commercial company liquidation in two phases; notice in two Arabic papers for one day; 45 days for creditor claims; documents per phase | Invest in Dubai, cancellation of trade licence |
+| 14 | /2026/12/17/company-liquidation-license-cancellation-dubai/ | Sole proprietorship: MOHRE labour card cancellation; civil company: also notarised partnership termination contract | Invest in Dubai, cancellation |
+| 15 | /2026/12/17/company-liquidation-license-cancellation-dubai/ | Branch documents (foreign, local, free zone); licences expired over 2 years: 15-day notice and partner undertaking | Invest in Dubai, cancellation |
+| 16 | /2026/12/17/company-liquidation-license-cancellation-dubai/ | Closing a business requires ending the service agent contract; cancelling avoids non-renewal fines | u.ae closing a business (updated 6 Apr 2026) |
+| 17 | /2026/12/17/low-cost-consultancy-license-meydan-free-zone/ | Meydan: 100% digital, flexi-desk included, up to 3 activity groups, 2,500+ activities, licence within a day / Fawri under 60 minutes, visas priced separately, establishment card one-time fee | meydanfz.ae (read 17 Dec 2026) |
+| 18 | /2026/12/17/ifza-company-setup-with-2-visas-cost/ | IFZA HQ in Dubai Silicon Oasis; commercial and professional licences; no prices on its site; sells through Professional Partners | ifza.com (read 17 Dec 2026) |
+| 19 | /2026/12/17/ifza-company-setup-with-2-visas-cost/ | Health insurance required for residence visa holders in Dubai | General Dubai rule (DHA mandatory health insurance) - NOT re-checked this session; please confirm |
+| 20 | /2026/12/17/local-service-agent-agreement-dubai-mainland/ | MoA and local service agent agreement where the legal form needs one; attested service agent contract where required | u.ae mainland steps |
+| 21 | /2026/12/17/local-service-agent-agreement-dubai-mainland/ | Branches of foreign companies do not need a UAE national agent | MoET FAQ |
+| 22 | /2026/12/17/local-service-agent-agreement-dubai-mainland/ | LSA usually needed for professional sole establishments / civil companies owned by non-GCC nationals | SECONDARY sources; article says "usually" and that we confirm with DET |
+| 23 | /2026/12/17/branch-office-registration-dubai-foreign-company/ | MoET initial approval valid four months, no business during that period; no commercial agent in the agencies register; attested documents list | MoET initial approval service |
+| 24 | /2026/12/17/branch-office-registration-dubai-foreign-company/ | Register with MoET within one month of the licence, AED 100,000 fine if late; auditor appointment letter (not rep offices); single registration number for all branches | MoET branch registration service (from search snippet; page did not fully load in the browser) |
+| 25 | /2026/12/17/add-new-business-activity-to-dubai-trade-license/ | DET's list of business activities (name and code) can be searched through Invest in Dubai; other emirates keep their own lists | Invest in Dubai platform - general statement, please confirm |
+
+No fees or fine amounts are stated in these guides. Where a guide talks about cost, it lists what the cost is made of and asks the reader for a quote.
+
+## SEO updates and scheduled guides, 17 December 2026
+
+| Page | Rule stated | Source |
+|---|---|---|
+| /2024/10/17/uae-golden-visa/ (update) | Golden Visa: 5 or 10 years by category; categories listed; no sponsor needed; can sponsor spouse and children; can stay outside UAE beyond six months; apply via ICP or GDRFA | u.ae Golden visa (updated 28 Jul 2026) |
+| /2024/10/17/uae-visit-visa-... and /2024/12/02/visit-visa-update-... (updates) | Single-entry or multi-entry visit visas for tourism, visiting relatives/friends, mission, exploring business or jobs, treatment, study and training, transit | u.ae visit visas |
+| /2024/12/07/...-uae-freelance-visa/ (update) | Green Visa: 5 years, renewable, self-sponsored; freelancers need a MOHRE freelance/self-employment permit; ICP lists education and income/solvency requirements (no amounts stated) | ICP Green Residency; ADRO; u.ae Green visa |
+| /2024/12/07/...-uae-labour-card/ (update) | Labour card = MOHRE work permit (free zones issue their own); employer applies and pays; electronic; check via MOHRE enquiry service, MOHRE app or Tasheel | MOHRE services directory and MOHRE app listing; "Print Electronic Work Permit" step from several secondary guides |
+| /2024/10/16/nol-card-balance-check/ (update) | Balance check via rta.ae with tag ID, nol Pay app (NFC), RTA Dubai app, ticket vending machines; nol Pay lets you apply/renew personal cards and register anonymous cards | RTA; nol Pay app listing by RTA; Gulf News for the rta.ae steps |
+| /2026/12/21/technical-services-license-dubai/ | Technical services = DET mainland license with chosen activities; some activities need outside approvals (checked per case); normal license needs Ejari lease; instant license virtual site only for activities without outside approval | DET / Invest in Dubai; activity names from DET activity search as listed by several consultants |
+| /2026/12/23/offshore-company-setup-uae/ | Offshore registries JAFZA Offshore and RAK ICC (and Ajman); registration through approved registered agents; JAFZA via Dubai Trade portal; UAE-incorporated companies generally resident for corporate tax | JAFZA guide; Federal Decree-Law 47 of 2022 (corporate tax); registries named by several secondary sources |
+| /2026/12/26/check-dubai-trade-license-online/ | Check Dubai licenses on Invest in Dubai / DET e-services by license no., trade name or DUL; free zones on own register; National Economic Register | u.ae verify business licences; DET; Gulf News for DUL search with UAE Pass |
+| /2026/12/28/trade-license-cost-dubai/ | Cost made of trade name, initial approval, DET fee, Ejari, approvals, MoA, LSA, establishment card, visas; renewal cost depends on license type and activities (no amounts) | Invest in Dubai; DET via Gulf News for renewal |
+| /2026/12/30/business-setup-sharjah/ | SEDD issues mainland licenses; Instant Licence (June 2025): one working day, office activities without outside approvals, max three employees, no lease or MoA for first year; Eitimad licence for home/social media businesses, age 18+ | WAM 29 Jun 2025; u.ae Eitimad page |
+| /2027/01/02/establishment-card-dubai/ | Electronic establishment card holds trade name, license no., partners, activity; ICP amend service covers trade name, ownership, partners; free zone card cancelled electronically 48 hours after accepted request; MOHRE establishment file separate | ICP service pages; MOHRE services directory; GDRFA role from secondary source |
+
+No fees or amounts are stated in these updates or guides.
+
+## Word-count expansion, 17 December 2026
+
+| Page | Rule stated | Source |
+|---|---|---|
+| Expanded guides (all 14) | Content expanded to 2,000+ words with examples, checklists, glossaries and FAQs; new rules stated are listed below | — |
+| /2026/12/21/technical-services-license-dubai/ | MOHRE announces a midday break for outdoor work in summer each year | MOHRE yearly announcement (general knowledge, not re-checked this session) |
+| /2026/12/28/trade-license-cost-dubai/ | DET receipts include knowledge and innovation fee lines; DET offers a license exemption request for reduced fees in some cases | DET business licensing page (exemption request); fee lines from DET receipts (general knowledge) |
+| /2026/12/26/check-dubai-trade-license-online/ | DET has an automatic renewal reminder service; renewals can be done online on Invest in Dubai; FTA offers TRN verification | Gulf News citing DET; FTA services (general knowledge) |
+| /2026/12/23/offshore-company-setup-uae/ | UAE rules require companies to keep beneficial owner records | UAE beneficial owner rules (general knowledge; agent to confirm per registry) |
