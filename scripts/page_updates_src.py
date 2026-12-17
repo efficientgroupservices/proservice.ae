@@ -489,3 +489,103 @@ for path, (q, a) in ADDQ.items():
             s["blocks"].append(P(f"<strong>{q}</strong> {a}"))
 json.dump(D, open(os.path.join(R, "content/page-updates.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("added FAQs")
+
+# ---------------- Quick wins from Search Console data (17 Dec 2026) ----------------
+QW = {
+"/ghana/": [
+  S("Ghana visa requirements for UAE residents",
+    P("Most UAE residents need a visa before they travel to Ghana. Applications from the UAE are handled by the <strong>Embassy of Ghana in Abu Dhabi</strong> and the <strong>Consulate General of Ghana in Dubai</strong>."),
+    UL("Passport valid for at least six months, with blank pages",
+       "UAE residence visa or Emirates ID",
+       "Recent passport-size photos with a white background",
+       "Completed visa application form",
+       "Hotel booking, or an invitation letter from your host in Ghana",
+       "Invitation letter from a Ghanaian company, for a business visa",
+       "Flight booking and recent bank statement",
+       "<strong>Yellow fever vaccination certificate</strong> (see below)")),
+  S("Yellow fever certificate: do not travel without it",
+    P("Ghana asks all travellers to show a valid yellow fever vaccination certificate, except infants under one year. Without it you can be refused boarding or entry. Get the vaccine at an approved clinic in the UAE well before you travel and keep the certificate with your passport.")),
+  S("How the application works",
+    OL("Send us your passport, residence visa and photos on WhatsApp.",
+       "We check the documents and tell you what is missing.",
+       "We complete the form and prepare your file.",
+       "The file is submitted to the Ghana mission in the UAE.",
+       "We collect your passport and deliver it to you.")),
+  faq(("Do UAE residents need a visa for Ghana?", "Yes, most nationalities living in the UAE need a visa. Some ECOWAS passport holders do not; tell us your nationality and we will check."),
+      ("Is the yellow fever certificate really required?", "Yes. Ghana requires it from all travellers except infants under one year."),
+      ("Where do I apply from Dubai?", "Through the Consulate General of Ghana in Dubai or the Embassy in Abu Dhabi. We prepare and submit the file for you.")),
+  S("Official sources",
+    P('<a href="https://abudhabi.mfa.gov.gh/VisaApplicationInfo.aspx" rel="noopener">Embassy of Ghana in Abu Dhabi: visa information</a> · <a href="https://www.mofa.gov.ae/en/Missions/Accra/UAE-Relationships/Visit--Country" rel="noopener">UAE Ministry of Foreign Affairs: visiting Ghana</a>. Checked on 17 December 2026.')),
+],
+"/oman/": [
+  S("Oman visa for UAE residents: the options",
+    TB(("Option", "Who it is for", "Where"),
+       ("GCC resident eVisa (unsponsored)", "UAE residents whose profession is on Oman's approved list", "Royal Oman Police eVisa portal"),
+       ("Visa on arrival", "UAE residents with an approved profession, where offered; check before you travel", "Oman airports and land borders"),
+       ("Standard tourist eVisa", "Residents whose profession is not on the list", "Royal Oman Police eVisa portal"),
+       ("Sponsored visit visa", "Visitors with a hotel, company or family sponsor in Oman", "Through the sponsor")),
+    P("Your profession is the one printed on your Emirates ID. If it is not on Oman's approved list, you cannot use the unsponsored GCC resident visa, but you can still apply for a standard tourist eVisa or a sponsored visa.")),
+  S("Documents usually needed",
+    UL("Passport valid for at least six months",
+       "Emirates ID and UAE residence visa",
+       "Recent photo with a white background",
+       "Hotel booking or address in Oman",
+       "For road trips: car registration and Oman car insurance")),
+  S("How we apply for your Oman eVisa",
+    OL("Send us your passport, Emirates ID and photo on WhatsApp.",
+       "We check your profession against the approved list and choose the right visa type.",
+       "We submit the application on the Royal Oman Police eVisa portal.",
+       "You receive the approved eVisa by email; print it or keep it on your phone."),
+    P("Processing usually takes a few working days. Apply at least a week before you travel, especially before long weekends and holidays.")),
+  faq(("Can I get an Oman visa at the border?", "Some UAE residents with an approved profession can get a visa on arrival, but the rules change. Applying for the eVisa before you travel is the safer choice."),
+      ("My profession is not on the list. Can I still go?", "Yes, with a standard tourist eVisa or a sponsored visa. We can apply for you."),
+      ("Can my family travel on my visa?", "Each traveller needs their own visa. We can apply for the whole family together.")),
+  S("Official sources",
+    P('<a href="https://evisa.rop.gov.om" rel="noopener">Royal Oman Police eVisa portal</a>. Checked on 17 December 2026.')),
+],
+"/job-seeker-visa/": [
+  S("Job seeker visa in short",
+    P("The UAE job seeker visa is a visit visa that lets you come to the UAE to look for work without a sponsor or host. It is issued for 60, 90 or 120 days for a single trip.")),
+  S("Who can apply",
+    UL("Professionals in the first, second or third skill level of MOHRE's classification of jobs",
+       "Graduates of the world's top 500 universities who graduated within the last two years",
+       "Applicants with a bachelor's degree or equivalent",
+       "Applicants who can provide the financial guarantee required by the authorities")),
+  S("Documents usually needed",
+    UL("Passport valid for at least six months",
+       "Recent photo with a white background",
+       "Attested degree certificate",
+       "CV",
+       "Proof for your skill level or university ranking, if asked")),
+  S("Steps",
+    OL("Check your eligibility with us.",
+       "We prepare the application and submit it to ICP or GDRFA Dubai.",
+       "You receive the visa and travel to the UAE.",
+       "When you get a job offer, your employer applies for a work permit and residence visa. We check whether a change of status is possible in your case so you do not have to leave the UAE.")),
+  S("Tips to make the most of your visa",
+    UL("Prepare a UAE-style CV and update your LinkedIn profile before you arrive",
+       "Get your degree attested early, because employers need it for the work permit",
+       "Choose the 90 or 120-day option if your field usually has long hiring times",
+       "Keep track of your visa expiry date and do not overstay")),
+  faq(("Can I work on a job seeker visa?", "No. It lets you look for work and attend interviews. You can start working only after your employer's work permit is issued."),
+      ("Do I need a sponsor?", "No. The job seeker visa does not need a host or sponsor in the UAE."),
+      ("Can I extend it?", "Ask us before it expires. Rules on extensions change, so we check the current options for your case.")),
+  S("Official sources",
+    P('<a href="https://u.ae/en/information-and-services/visa-and-emirates-id/visit-visas" rel="noopener">UAE government portal: visit visas</a> · <a href="https://icp.gov.ae" rel="noopener">ICP</a> · <a href="https://www.gdrfad.gov.ae" rel="noopener">GDRFA Dubai</a>. Checked on 17 December 2026.')),
+],
+}
+for path, secs in QW.items():
+    D.setdefault(path, {})
+    D[path]["sections"] = D[path].get("sections", []) + secs
+    D[path]["modified"] = "2026-12-17"
+D["/job-seeker-visa/"]["description"] = "UAE job seeker visa for 60, 90 or 120 days: who can apply, documents and steps, handled by ProService.ae in Dubai. Check your eligibility on WhatsApp."
+D["/ghana/"]["description"] = "Ghana visa requirements for UAE residents: documents, yellow fever certificate and application through the Ghana mission. ProService.ae applies for you."
+D["/oman/"]["description"] = "Oman visa for UAE residents: GCC resident eVisa, visa on arrival and approved professions. ProService.ae checks your case and applies for you online."
+# DAFZA and other free zones on the PRO services page
+for s in D["/pro-services/"]["sections"]:
+    pass
+i = next(k for k, s in enumerate(D["/pro-services/"]["sections"]) if s["heading"] == "Frequently asked questions")
+D["/pro-services/"]["sections"].insert(i, S("PRO services for free zone companies",
+  P("We also handle PRO work for companies in Dubai's free zones, including DAFZA (Dubai Airport Freezone), IFZA, Meydan, JAFZA, DMCC (JLT) and Dubai South. In a free zone, most applications go through the free zone's own portal instead of DET and MOHRE: license renewals, employee visas, establishment cards and amendments. We follow each free zone's own checklist and deadlines.")))
+json.dump(D, open(os.path.join(R, "content/page-updates.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print("quick wins added")

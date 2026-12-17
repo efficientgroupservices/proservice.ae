@@ -111,3 +111,12 @@ Fee amounts removed from: UAE freelance visa post (AED 3,000–7,000), UAE labou
 | /employment-visa/ | Employee should not start before the MOHRE work permit; mainland salaries through WPS; grace period after cancellation | MOHRE (general knowledge, not re-checked this session) |
 | /business-setup/ | Corporate tax registration with the FTA by its deadline; full foreign ownership for most commercial activities | FTA; DET (general knowledge) |
 | /trade-license-renewal/ | Trade license renewed every year; late renewal can bring fines and stops visa renewals | DET (general knowledge) |
+
+## Quick wins from Search Console, 17 December 2026
+
+| Page | Rule stated | Source |
+|---|---|---|
+| /ghana/ | Visa needed for most UAE residents; apply via the Ghana Embassy in Abu Dhabi or Consulate in Dubai; yellow fever certificate required for all travellers except infants under one year | Embassy of Ghana Abu Dhabi visa page; UAE MOFA "Visit country" page (17 Dec 2026) |
+| /oman/ | GCC resident unsponsored eVisa only for approved professions (as on Emirates ID); others use standard tourist eVisa or a sponsor; apply on evisa.rop.gov.om | ROP eVisa portal as reported by Gulf News (17 Dec 2026) |
+| /job-seeker-visa/ | 60/90/120-day single-trip visa without sponsor; skill levels 1-3 or top-500 university graduates within 2 years; bachelor's degree; financial guarantee | u.ae visit visa page (existing page text, not re-fetched: u.ae returned an error) |
+| /2024/10/16/nol-card-balance-check/ | nol card types (Red, Silver, Gold, Blue); Blue is personal; top-up channels | RTA (general knowledge, not re-checked this session) |
