@@ -271,6 +271,33 @@ for p in posts:
     out['posts'].append({'path':path,'slug':p['slug'],'name':html.unescape(p['title']),'title':t,'description':d,'date':str(p['date'])[:10],'modified':str(p['modified'])[:10],
       'excerpt':(first[:170].rsplit(' ',1)[0]+'…') if len(first)>175 else first,'html':body,'categories':p['categories'],'tags':p['tags'],
       'image':('/wp-content/uploads/'+p['featured_image']['file']) if p.get('featured_image') and p['featured_image'].get('file') else None})
+# SEO updates to old posts: keep the original article (and its URL and title), add an
+# answer-first summary at the top, extra sections at the end and a written description.
+up_file=os.path.join(R,'content/post-updates.json')
+if os.path.exists(up_file):
+    ups=json.load(open(up_file,encoding='utf-8'))
+    for q in out['posts']:
+        u=ups.get(q['slug'])
+        if not u: continue
+        if u.get('intro'): q['html']=u['intro'].strip()+'\n'+q['html']
+        if u.get('outro'): q['html']=q['html']+'\n'+u['outro'].strip()
+        if u.get('description'):
+            changes[:]=[c for c in changes if not (c[0]==q['path'] and c[1]=='description')]
+            changes.append((q['path'],'description',seo.get(q['path'],{}).get('description',''),u['description'],'Written description replaces the automatic one (Dec 2026 SEO update)'))
+            q['description']=u['description']
+        if u.get('modified'): q['modified']=u['modified']
+# New articles written for the site (not in the old WordPress database)
+np_file=os.path.join(R,'content/new-posts.json')
+if os.path.exists(np_file):
+    for n in json.load(open(np_file,encoding='utf-8')):
+        y,m,dd=n['date'].split('-'); path=f'/{y}/{m}/{dd}/{n["slug"]}/'
+        body=open(os.path.join(R,'content/posts',n['slug']+'.html'),encoding='utf-8').read().strip()
+        first=html.unescape(re.sub(r'<[^>]+>','',re.search(r'<p>(.*?)</p>',body,re.S).group(1)))
+        first=re.sub(r'^Updated \d+ \w+ \d{4}\.\s*','',first)
+        out['posts'].append({'path':path,'slug':n['slug'],'name':n['name'],'title':n['title'],'description':n['description'],
+          'date':n['date'],'modified':n.get('modified',n['date']),'excerpt':(first[:170].rsplit(' ',1)[0]+'…') if len(first)>175 else first,
+          'html':body,'categories':[{'name':'Business','slug':'business'}],'tags':[],'image':None,'isNew':True})
+    out['posts'].sort(key=lambda x:x['date'],reverse=True)
 for t in tax:
     if not t['count']: continue
     key='categories' if t['taxonomy']=='category' else 'tags'

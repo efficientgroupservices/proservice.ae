@@ -1,7 +1,7 @@
 // Opens every old URL on the new build and reports: identical / changed on purpose / redirected / problem.
 // Usage:  npm run build && npx serve@latest out -l 3000   (in one terminal)
 //         npm run check-urls                               (in another)
-// The 11 redirects and /feed/ need rules at the host (see README); a plain file server reports them as problems.
+// The 11 redirects are served as instant meta-refresh pages (scripts/postbuild-static.mjs) unless the host adds 301 rules.
 // Optional: BASE=http://localhost:3000 node scripts/check-urls.mjs
 import fs from "node:fs";
 const BASE = (process.env.BASE || "http://localhost:3000").replace(/\/$/, "");
@@ -28,7 +28,10 @@ for (const o of old) {
     if (redirects[p]) {
       const loc = (res.headers.get("location") || "").replace(BASE, "");
       const t = await fetch(BASE + redirects[p], { redirect: "manual" });
+      const body = res.status === 200 ? await res.text() : "";
+      const meta = body.includes(`http-equiv="refresh" content="0; url=${redirects[p]}"`) && body.includes(`rel="canonical" href="https://proservice.ae${redirects[p]}"`);
       if (res.status === 301 && loc === redirects[p] && t.status === 200) { r.status = "redirected"; r.note = "301 -> " + redirects[p]; }
+      else if (meta && t.status === 200) { r.status = "redirected"; r.note = "instant meta refresh + canonical -> " + redirects[p]; }
       else { r.status = "problem"; r.note = `expected 301 to ${redirects[p]}, got ${res.status} ${loc} (target ${t.status})`; }
     } else if (res.status !== 200) { r.status = "problem"; r.note = "HTTP " + res.status + " " + (res.headers.get("location") || ""); }
     else {
@@ -57,7 +60,8 @@ for (const o of old) {
 }
 const extra = [];
 for (const [p, type] of [["/sitemap.xml", "xml"], ["/robots.txt", "text/plain"], ["/llms.txt", "text/plain"], ["/feed/", "rss"], ["/this-page-does-not-exist/", "404"]]) {
-  const res = await fetch(BASE + p, { redirect: "manual" }); const ok = type === "404" ? res.status === 404 : res.status === 200 && (res.headers.get("content-type") || "").includes(type);
+  const res = await fetch(BASE + p, { redirect: "manual" }); const ct = res.headers.get("content-type") || ""; const txt = type === "rss" && res.status === 200 ? await res.text() : "";
+  const ok = type === "404" ? res.status === 404 : res.status === 200 && (ct.includes(type) || (type === "rss" && txt.startsWith("<?xml") && txt.includes("<rss")));
   extra.push({ path: p, status: ok ? "ok" : "problem", note: `HTTP ${res.status} ${res.headers.get("content-type") || ""}` });
 }
 const count = (s) => results.filter((r) => r.status === s).length;

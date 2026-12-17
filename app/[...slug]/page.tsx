@@ -75,6 +75,7 @@ function ServicePage({ page }: { page: Page }) {
   const isCountry = page.kind === "country";
   const parent = isCountry ? { name: "Visas for other countries", href: "/international-visa-services/" } : group.href !== page.path && group.paths.includes(page.path) ? { name: group.title, href: group.href } : null;
   const summaryText = page.summary?.replace(/<[^>]+>/g, "") ?? "";
+  const guides = posts.filter((p) => p.html.includes(`href="${page.path}"`)).slice(0, 3);
   return (
     <>
       <section className="relative isolate overflow-hidden bg-gradient-to-br from-[#061a30] via-navy to-[#12508f] text-white">
@@ -106,6 +107,14 @@ function ServicePage({ page }: { page: Page }) {
         </section>
       )}
 
+      {guides.length > 0 && (
+        <section className="container-x pt-14">
+          <h2 className="text-2xl font-extrabold tracking-tight text-navy">Guides on this topic</h2>
+          <ul className="mt-5 grid gap-4 md:grid-cols-3">
+            {guides.map((g) => <li key={g.path}><Link href={g.path} className="block h-full rounded-xl border border-line bg-white p-5 shadow-sm transition hover:border-brand"><span className="block font-semibold text-navy">{g.name}</span><span className="mt-2 block text-sm text-muted">{g.excerpt}</span></Link></li>)}
+          </ul>
+        </section>
+      )}
       {related.length > 0 && (
         <section className="container-x py-14">
           <div className="flex items-end justify-between gap-4"><h2 className="text-2xl font-extrabold tracking-tight text-navy">Related services</h2><Link href={group.href} className="flex items-center gap-1 text-sm font-semibold text-brand">View all <Icon name="arrow" className="h-4 w-4" /></Link></div>
@@ -171,8 +180,8 @@ function PostPage({ post }: { post: Post }) {
   return (
     <>
       <PlainHero title={post.name} crumbs={[{ name: "Blog", href: "/blog/" }, { name: post.name }]} />
-      <article className="container-x grid gap-10 py-12 lg:grid-cols-[1fr_320px]">
-        <div>
+      <article className="container-x grid gap-10 py-12 lg:grid-cols-[minmax(0,1fr)_320px]">
+        <div className="min-w-0">
           <p className="mb-6 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted"><span className="flex items-center gap-1.5"><Icon name="clock" className="h-4 w-4" />Published <time dateTime={post.date}>{formatDate(post.date)}</time></span>{post.modified !== post.date && <span>Updated <time dateTime={post.modified}>{formatDate(post.modified)}</time></span>}{post.categories.map((c) => <Link key={c.slug} href={`/category/${c.slug}/`} className="rounded-full bg-mist px-2.5 py-0.5 text-xs font-semibold text-brand">{c.name}</Link>)}</p>
           <div className="prose-post max-w-3xl" dangerouslySetInnerHTML={{ __html: post.html }} />
           {post.tags.length > 0 && <p className="mt-8 flex flex-wrap gap-2 text-sm">{post.tags.map((t) => <Link key={t.slug} href={`/tag/${t.slug}/`} className="rounded-full border border-line px-3 py-1 text-muted hover:border-brand hover:text-brand">#{t.name}</Link>)}</p>}
