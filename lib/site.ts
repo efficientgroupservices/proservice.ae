@@ -16,6 +16,8 @@ export const site = {
   hours: "Monday to Saturday, 9:00 am to 6:00 pm",
   opens: "09:00",
   closes: "18:00",
+  // Google Analytics 4 measurement ID (property "proservice.ae", account "Pro Services in Dubai").
+  gaId: "G-0J92GLBZKP",
 };
 
 // Default picture shown when a page is shared on WhatsApp, Facebook or LinkedIn (public/og-default.jpg, 1200x630).

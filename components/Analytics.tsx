@@ -2,10 +2,11 @@
 import Script from "next/script";
 import { useEffect } from "react";
 import { track } from "@/lib/track";
+import { site } from "@/lib/site";
 
-// Google Analytics 4. Turned on by setting NEXT_PUBLIC_GA_ID (for example G-XXXXXXX) in DigitalOcean before the build.
+// Google Analytics 4. The ID is in lib/site.ts; NEXT_PUBLIC_GA_ID in DigitalOcean can override it.
 // Counts WhatsApp and call clicks as events so enquiries can be measured.
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID || site.gaId;
 
 export function Analytics() {
   useEffect(() => {
