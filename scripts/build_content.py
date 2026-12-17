@@ -279,6 +279,10 @@ if os.path.exists(up_file):
     for q in out['posts']:
         u=ups.get(q['slug'])
         if not u: continue
+        for a,b in u.get('replace',[]):
+            assert a in q['html'], ('replace text not found', q['slug'], a[:60])
+            q['html']=q['html'].replace(a,b)
+            changes.append((q['path'],'body',a,b,'Fee amount removed or outdated figure corrected (Dec 2026)'))
         if u.get('intro'): q['html']=u['intro'].strip()+'\n'+q['html']
         if u.get('outro'): q['html']=q['html']+'\n'+u['outro'].strip()
         if u.get('description'):
