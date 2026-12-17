@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { site } from "@/lib/site";
 import { Icon } from "./Icons";
+import { track } from "@/lib/track";
 
 type Opt = { group: string; items: string[] };
 // The search-style bar in the hero: pick a service, then send the enquiry on WhatsApp.
@@ -11,7 +12,7 @@ export function QuickEnquiry({ options }: { options: Opt[] }) {
   const [item, setItem] = useState(items[0]);
   const [when, setWhen] = useState("As soon as possible");
   const sel = "w-full appearance-none bg-transparent text-sm text-muted outline-none";
-  const go = () => window.open(`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(`Hello ${site.name}, I need help with: ${item} (${group}). Timing: ${when}.`)}`, "_blank", "noopener");
+  const go = () => { track("whatsapp_click", { link: "hero_search", service: item }); window.open(`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(`Hello ${site.name}, I need help with: ${item} (${group}). Timing: ${when}.`)}`, "_blank", "noopener"); };
   const cell = "flex items-center gap-3 px-4 py-3 lg:border-r lg:border-line";
   return (
     <div className="grid gap-1 rounded-2xl bg-white p-2 shadow-2xl lg:grid-cols-[1fr_1.2fr_1fr_auto] lg:items-center">

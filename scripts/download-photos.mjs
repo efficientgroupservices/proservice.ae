@@ -6,6 +6,7 @@ const root = new URL("..", import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "
 const u = (id, w, q = 70) => `https://images.unsplash.com/${id}?fm=webp&q=${q}&w=${w}&fit=crop`;
 const photos = [
   { file: "dubai-skyline-hero.webp", url: u("photo-1512453979798-5ea266f8880c", 1920) },
+  { file: "dubai-skyline-hero-800.webp", url: u("photo-1512453979798-5ea266f8880c", 800, 65) },
   { file: "dubai-skyline-dusk.webp", url: u("photo-1634007626524-f47fa37810a7", 1000) },
   { file: "dest-schengen.webp", url: u("photo-1502602898657-3e91760cbb34", 640) },
   { file: "dest-uk.webp", url: u("photo-1486299267070-83823f5448dd", 640) },

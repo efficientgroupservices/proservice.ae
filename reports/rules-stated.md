@@ -101,3 +101,13 @@ Fee amounts removed from: UAE freelance visa post (AED 3,000–7,000), UAE labou
 | pro-services-in-dubai-laying-the-groundwork-for-new-businesses | Companies must keep a beneficial owner register and file it with the registrar | UAE beneficial owner rules (general knowledge) |
 | pro-services-in-dubai-laying-the-groundwork-for-new-businesses | Most commercial activities allow full foreign ownership of an LLC; some professional forms need a local service agent | DET / Commercial Companies Law (general knowledge) |
 | /uae-golden-visa/ | Investor Golden Visa minimum capital AED 2 million (replaces the old article's outdated AED 10 million) | u.ae Golden Visa page, read 17 Dec 2026 |
+
+## Service page expansion (audit F-05), 18 December 2026
+
+| Page | Rule stated | Source |
+|---|---|---|
+| /golden-visa/ | Golden Visa categories and durations (investors 10 y public / 5 y real estate; entrepreneurs 5 y; exceptional talent 10 y; students 5 or 10 y; humanitarian and frontline 10 y); holders can sponsor family and stay outside the UAE over six months | u.ae Golden Visa page, read 16-17 Dec 2026 |
+| /freelance-visa/, /golden-visa/ | Green Visa for freelancers: MOHRE freelance or self-employment permit, bachelor's degree or specialised diploma, income condition; 5 years; can sponsor first-degree family | ICP Green Residence; GDRFA Dubai "Issuance of a green visa" (Dec 2026) |
+| /employment-visa/ | Employee should not start before the MOHRE work permit; mainland salaries through WPS; grace period after cancellation | MOHRE (general knowledge, not re-checked this session) |
+| /business-setup/ | Corporate tax registration with the FTA by its deadline; full foreign ownership for most commercial activities | FTA; DET (general knowledge) |
+| /trade-license-renewal/ | Trade license renewed every year; late renewal can bring fines and stops visa renewals | DET (general knowledge) |

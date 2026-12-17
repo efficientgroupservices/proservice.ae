@@ -7,10 +7,10 @@ import { EnquirySection } from "@/components/EnquirySection";
 import { PostCard } from "@/components/PostCard";
 import { JsonLd } from "@/components/JsonLd";
 import { countries, groups, label, pageByPath, posts } from "@/lib/content";
-import { site } from "@/lib/site";
+import { site, shareImage } from "@/lib/site";
 
 const home = pageByPath.get("/")!;
-export const metadata: Metadata = { title: home.title, description: home.description, alternates: { canonical: "/" }, openGraph: { title: home.title, description: home.description, url: "/" } };
+export const metadata: Metadata = { title: home.title, description: home.description, alternates: { canonical: "/" }, openGraph: { title: home.title, description: home.description, url: "/", images: [shareImage] } };
 
 const Eyebrow = ({ children }: { children: React.ReactNode }) => <p className="text-xs font-bold uppercase tracking-widest text-brand">{children}</p>;
 const tones = ["from-[#0a2540] to-[#1463d8]", "from-[#123a63] to-[#3b82f6]", "from-[#0f4fb0] to-[#0a2540]", "from-[#1e3a8a] to-[#f58220]", "from-[#0a2540] to-[#475569]"];
@@ -39,7 +39,8 @@ export default function Home() {
     <>
       <section className="relative isolate overflow-hidden bg-gradient-to-br from-[#061a30] via-navy to-[#12508f] text-white">
         <Skyline className="absolute inset-x-0 bottom-0 -z-10 h-[78%] w-full text-[#6fb1ff]/30" />
-        <div className="absolute inset-0 -z-10 bg-cover bg-center" style={{ backgroundImage: "url(/photos/dubai-skyline-hero.webp)" }} />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/photos/dubai-skyline-hero.webp" srcSet="/photos/dubai-skyline-hero-800.webp 800w, /photos/dubai-skyline-hero.webp 1920w" sizes="100vw" alt="" fetchPriority="high" decoding="async" className="absolute inset-0 -z-10 h-full w-full object-cover" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#061a30]/95 via-[#061a30]/70 to-[#061a30]/25" />
         <div className="container-x pb-10 pt-16 lg:pb-12 lg:pt-24">
           <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-semibold"><Icon name="shield" className="h-4 w-4 text-accent" />Serving Dubai since {site.foundingYear}</p>
