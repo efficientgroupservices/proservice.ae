@@ -85,3 +85,19 @@ No fees or amounts are stated in these updates or guides.
 | /2026/12/28/trade-license-cost-dubai/ | DET receipts include knowledge and innovation fee lines; DET offers a license exemption request for reduced fees in some cases | DET business licensing page (exemption request); fee lines from DET receipts (general knowledge) |
 | /2026/12/26/check-dubai-trade-license-online/ | DET has an automatic renewal reminder service; renewals can be done online on Invest in Dubai; FTA offers TRN verification | Gulf News citing DET; FTA services (general knowledge) |
 | /2026/12/23/offshore-company-setup-uae/ | UAE rules require companies to keep beneficial owner records | UAE beneficial owner rules (general knowledge; agent to confirm per registry) |
+
+## PRO posts expansion and fee clean-up, 17 December 2026
+
+Fee amounts removed from: UAE freelance visa post (AED 3,000–7,000), UAE labour card post (AED 100–500), UAE visit visa post (visa and extension fees). Each now tells the reader to check the current fee with the authority.
+
+| Page | Rule stated | Source |
+|---|---|---|
+| 3 PRO services posts (/2025/08/12-13/pro-services-in-dubai-*/) | An employee should not start work before MOHRE issues the work permit | MOHRE work permit rules (general knowledge, not re-checked this session) |
+| pro-services-in-dubai-streamlining-business-operations | Companies registered with MOHRE pay salaries through WPS; late or missing payments can lead MOHRE to stop new work permits | MOHRE Wage Protection System (general knowledge) |
+| pro-services-in-dubai-streamlining-business-operations | Residence visas are now usually linked to the Emirates ID record, without a passport sticker | ICP (general knowledge) |
+| pro-services-in-dubai-streamlining-business-operations | Documents issued abroad are attested in the issuing country, then the UAE embassy there, then MOFA in the UAE | UAE MOFA attestation process (general knowledge) |
+| pro-services-in-dubai-accelerating-your-business-setup | Companies, including free zone companies, must register for corporate tax with the FTA by a deadline linked to the license date; late registration has a penalty | FTA corporate tax registration guidance (general knowledge) |
+| pro-services-in-dubai-accelerating-your-business-setup | VAT registration is mandatory when taxable sales pass the FTA threshold (no amount stated) | FTA VAT registration (general knowledge) |
+| pro-services-in-dubai-laying-the-groundwork-for-new-businesses | Companies must keep a beneficial owner register and file it with the registrar | UAE beneficial owner rules (general knowledge) |
+| pro-services-in-dubai-laying-the-groundwork-for-new-businesses | Most commercial activities allow full foreign ownership of an LLC; some professional forms need a local service agent | DET / Commercial Companies Law (general knowledge) |
+| /uae-golden-visa/ | Investor Golden Visa minimum capital AED 2 million (replaces the old article's outdated AED 10 million) | u.ae Golden Visa page, read 17 Dec 2026 |
