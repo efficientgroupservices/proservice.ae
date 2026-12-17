@@ -8,7 +8,7 @@ import { EnquirySection } from "@/components/EnquirySection";
 import { PostCard, formatDate } from "@/components/PostCard";
 import { JsonLd } from "@/components/JsonLd";
 import { archiveByPath, archives, groupOf, label, pageByPath, pages, postByPath, posts, regions, type Archive, type Page, type Post } from "@/lib/content";
-import { site, waLink, addressLine } from "@/lib/site";
+import { site, waLink, addressLine, shareImage } from "@/lib/site";
 
 export const dynamicParams = false; // only the addresses listed below exist; anything else is a 404
 type Props = { params: Promise<{ slug: string[] }> };
@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const isPost = postByPath.has(path);
   return {
     title: x.title, description: x.description || undefined, alternates: { canonical },
-    openGraph: { title: x.title, description: x.description || undefined, url: canonical, type: isPost ? "article" : "website" },
+    openGraph: { title: x.title, description: x.description || undefined, url: canonical, type: isPost ? "article" : "website", images: [shareImage] },
   };
 }
 
@@ -125,7 +125,7 @@ function ServicePage({ page }: { page: Page }) {
       )}
       <EnquirySection topic={page.h1} />
       {page.path === "/faqs/" && <JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: page.sections.map((s) => ({ "@type": "Question", name: s.heading, acceptedAnswer: { "@type": "Answer", text: s.blocks.map((b) => (b.t === "p" ? b.html.replace(/<[^>]+>/g, "") : "")).join(" ").trim() } })) }} />}
-      {page.path !== "/faqs/" && <JsonLd data={{ "@context": "https://schema.org", "@type": "Service", name: page.h1, description: page.description || summaryText, url: site.url + page.path, provider: { "@id": site.url + "/#organization" }, areaServed: { "@type": "Country", name: "United Arab Emirates" }, ...(page.price ? { offers: { "@type": "Offer", priceCurrency: "AED", price: page.price } } : {}) }} />}
+      {page.path !== "/faqs/" && <JsonLd data={{ "@context": "https://schema.org", "@type": "Service", name: page.h1, description: page.description || summaryText, url: site.url + page.path, provider: { "@id": site.url + "/#organization" }, areaServed: { "@type": "Country", name: "United Arab Emirates" }, ...(page.price ? { offers: { "@type": "Offer", priceCurrency: "AED", priceSpecification: { "@type": "PriceSpecification", minPrice: page.price, priceCurrency: "AED" } } } : {}) }} />}
     </>
   );
 }

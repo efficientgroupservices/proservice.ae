@@ -18,6 +18,9 @@ export const site = {
   closes: "18:00",
 };
 
+// Default picture shown when a page is shared on WhatsApp, Facebook or LinkedIn (public/og-default.jpg, 1200x630).
+export const shareImage = { url: "/og-default.jpg", width: 1200, height: 630, alt: "ProService.ae - PRO services, business setup and visas in Dubai since 2010" };
+
 export const streetAddress = `${site.address.building}, ${site.address.office}, ${site.address.area}, ${site.address.landmark}`;
 export const addressLine = `${streetAddress}, ${site.address.city}, UAE`;
 

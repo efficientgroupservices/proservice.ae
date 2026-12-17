@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { site } from "@/lib/site";
+import { track } from "@/lib/track";
 
 const SERVICES = ["PRO services", "Business setup / trade licence", "UAE visa", "Visa for another country", "Ejari / VAT / insurance", "Something else"];
 
@@ -13,6 +14,7 @@ export function EnquiryForm({ topic, compact = false }: { topic?: string; compac
   function send(e: React.FormEvent) {
     e.preventDefault();
     const text = `Hello ${site.name},\nMy name is ${name || "-"}.\nI need help with: ${service}.\n${msg ? "Details: " + msg : ""}`.trim();
+    track("whatsapp_click", { link: "enquiry_form", service });
     window.open(`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
   }
   const field = "w-full rounded-lg border border-line bg-white px-3.5 py-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/20";

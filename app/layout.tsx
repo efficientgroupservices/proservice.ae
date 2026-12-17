@@ -3,14 +3,16 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
-import { site, addressLine, streetAddress } from "@/lib/site";
+import { Analytics } from "@/components/Analytics";
+import { site, addressLine, streetAddress, shareImage } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: "Pro Services in Dubai" + site.titleSuffix,
   description: site.tagline,
   alternates: { types: { "application/rss+xml": "/feed/" } },
-  openGraph: { siteName: site.name, type: "website", locale: "en_AE" },
+  openGraph: { siteName: site.name, type: "website", locale: "en_AE", images: [shareImage] },
+  twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true, "max-image-preview": "large" },
 };
 
@@ -39,6 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <JsonLd data={organization} />
         <span hidden>{addressLine}</span>
+        <Analytics />
       </body>
     </html>
   );

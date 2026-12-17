@@ -1,0 +1,1447 @@
+{
+ "/": {
+  "description": "PRO services, business setup, trade licenses and UAE visas in Dubai since 2010. ProService.ae prepares your documents and follows them up. Ask on WhatsApp."
+ },
+ "/ejari/": {
+  "description": "Ejari registration in Dubai for your office or home lease: documents, steps and renewal handled by ProService.ae, so your trade license and visas stay valid."
+ },
+ "/family-dependents-visa/": {
+  "description": "Family visa in Dubai for your spouse, children or parents: sponsor requirements, documents and application handled by ProService.ae. Ask us on WhatsApp."
+ },
+ "/partners-visa-investor-visa/": {
+  "description": "Partner and investor visa in Dubai for company owners: documents, steps and Emirates ID handled by ProService.ae once your license is ready. Ask on WhatsApp."
+ },
+ "/vat-services/": {
+  "description": "VAT services in the UAE: help with FTA registration and the documents your company needs, from ProService.ae in Dubai. Ask us on WhatsApp today."
+ },
+ "/instant-license/": {
+  "description": "Instant license in Dubai: start a mainland business online with the right activities and documents. ProService.ae prepares the application. Ask on WhatsApp."
+ },
+ "/toursit-visa/": {
+  "description": "UAE tourist visa from Dubai: single entry, multiple entry and the 5-year visa, with documents checked by ProService.ae before you apply. Ask on WhatsApp."
+ },
+ "/freelance-visa/": {
+  "description": "Freelance visa and freelance permit in Dubai: who can apply, which documents you need and how ProService.ae handles the application for you. Ask on WhatsApp.",
+  "modified": "2026-12-18",
+  "sections": [
+   {
+    "heading": "Freelance visa in short",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "A freelance visa lets you live in the UAE and work for several clients without an employer sponsoring you. It is not one single visa. You first get a <strong>freelance permit or license</strong> that allows you to work, and then a <strong>residence visa</strong> linked to it."
+     },
+     {
+      "t": "p",
+      "html": "There are two common routes: a freelance permit or license from a free zone, which comes with a residence visa sponsored by that free zone, or the federal <strong>Green Visa</strong> for freelancers, a five-year self-sponsored residence visa based on a freelance or self-employment permit from the Ministry of Human Resources and Emiratisation (MOHRE)."
+     }
+    ]
+   },
+   {
+    "heading": "Which route fits you",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Route",
+        "Good for",
+        "Main conditions"
+       ],
+       [
+        "Free zone freelance permit",
+        "Most freelancers starting out: designers, writers, consultants, trainers, IT and media professionals",
+        "Your activity must be on the free zone's list; the free zone sponsors the residence visa"
+       ],
+       [
+        "Green Visa for freelancers",
+        "Experienced freelancers with a steady self-employment income",
+        "MOHRE freelance or self-employment permit, a bachelor's degree or specialised diploma, and the income condition set by the authorities"
+       ],
+       [
+        "Company license instead",
+        "People who will hire staff or sign large contracts",
+        "A trade license (mainland or free zone) and an investor visa"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "If you are not sure, tell us what work you do and who your clients are. We will tell you which route suits you before you pay anything."
+     }
+    ]
+   },
+   {
+    "heading": "Who can apply",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Residents already in the UAE, including people leaving a job and changing status",
+       "People outside the UAE who want to move here to work independently",
+       "Professionals whose activity is on the approved list of the free zone or MOHRE",
+       "Applicants with a passport valid for at least six months"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Documents usually needed",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Passport copy with at least six months' validity",
+       "Passport-size photo with a white background",
+       "Current UAE visa and Emirates ID, if you live here",
+       "CV or portfolio showing your field of work",
+       "Degree or diploma (attested) for the Green Visa route, and for some free zone activities",
+       "No objection letter from your current employer, if a free zone asks for it",
+       "Bank statements or proof of income, where the route requires it"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Each authority keeps its own list, so we confirm the exact documents for your route before you apply."
+     }
+    ]
+   },
+   {
+    "heading": "Steps from application to Emirates ID",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "Choose the route and the activity that matches your work.",
+       "Apply for the freelance permit or license, or for the MOHRE self-employment permit.",
+       "Apply for an entry permit, or a change of status if you are already in the UAE.",
+       "Do the medical fitness test at an approved centre.",
+       "Give fingerprints for your Emirates ID.",
+       "Receive the residence visa, linked to your Emirates ID."
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Most delays come from documents: a degree that is not attested, a name spelled differently on two documents, or an activity that does not match the work described."
+     }
+    ]
+   },
+   {
+    "heading": "What ProService.ae does for you",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Explains the routes in plain words and helps you choose",
+       "Checks your documents before anything is submitted",
+       "Prepares and submits the applications and follows them up",
+       "Books the medical test and Emirates ID appointment",
+       "Reminds you before your permit and visa expire"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Examples of freelance activities",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Media and content: writer, editor, photographer, videographer, translator",
+       "Design: graphic designer, interior designer, fashion designer",
+       "Technology: software developer, web designer, IT consultant",
+       "Education and training: trainer, tutor, coach",
+       "Business services: marketing consultant, management consultant, recruiter"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The exact list depends on the free zone or on MOHRE. If your work covers two fields, we check whether both can go on one permit."
+     }
+    ]
+   },
+   {
+    "heading": "Checklist before you apply",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Your passport has at least six months left, ideally more than a year",
+       "Your name is spelled the same way on your passport, degree and current visa",
+       "Your degree is attested, if your route needs it",
+       "You know where you will live, because family visas need a tenancy contract",
+       "You have a plan for health insurance",
+       "If you are employed now, you know your notice period and when your current visa will be cancelled"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Working as a freelancer after the visa",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Use written contracts or clear email agreements with each client",
+       "Send invoices in your own name, matching your permitted activity",
+       "Keep a record of income and expenses from the first invoice",
+       "Check whether corporate tax registration applies to your business income; the Federal Tax Authority sets the turnover level at which individuals must register",
+       "Renew your permit and visa before they expire, and keep your Emirates ID up to date"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Freelance permit, Green Visa or company license?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Many freelancers start with a free zone permit because it is simpler. After two years of steady income, some move to the Green Visa, which is issued for five years and does not depend on a free zone package. If you start hiring people or signing large contracts, a company license with an investor visa may suit you better. We can plan this with you from the start so you do not pay for a route you will soon leave."
+     }
+    ]
+   },
+   {
+    "heading": "Frequently asked questions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<strong>Can I sponsor my family on a freelance visa?</strong> Often yes. Green Visa holders can sponsor first-degree family members, and many free zone visas allow family sponsorship. The sponsor conditions, such as income and housing, are checked for each case."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can I work for mainland companies?</strong> Usually yes for services, as long as the work matches your permitted activity. Selling goods into the UAE market is different and may need a company license."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Is a freelance permit the same as a trade license?</strong> No. A freelance permit is for one person working in their own name. A trade license is for a company that can hire staff."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can I keep my job and freelance on the side?</strong> Some employees can get a part-time or freelance permit with their employer's approval. Ask us about your case."
+     },
+     {
+      "t": "p",
+      "html": "<strong>What happens if I stop freelancing?</strong> The permit and visa must be cancelled properly before you leave or change to another visa."
+     }
+    ]
+   },
+   {
+    "heading": "Official sources",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<a href=\"https://icp.gov.ae/en/uae-green-residency\" rel=\"noopener\">ICP: Green Residence</a> · <a href=\"https://www.gdrfad.gov.ae/en/node/13904\" rel=\"noopener\">GDRFA Dubai: Issuance of a green visa</a> · <a href=\"https://www.mohre.gov.ae\" rel=\"noopener\">MOHRE</a>. Rules checked on 18 December 2026; they can change, so we confirm them again for each application."
+     }
+    ]
+   }
+  ]
+ },
+ "/golden-visa/": {
+  "description": "UAE Golden Visa help in Dubai: check which category fits you, prepare the right documents and follow the application with ProService.ae. Ask on WhatsApp.",
+  "modified": "2026-12-18",
+  "sections": [
+   {
+    "heading": "Golden Visa in short",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The UAE Golden Visa is a long-term residence visa that you sponsor yourself. Depending on the category it is issued for <strong>5 or 10 years</strong>, it lets you sponsor your family, and you can stay outside the UAE for longer than the usual six-month limit without the visa becoming invalid."
+     }
+    ]
+   },
+   {
+    "heading": "Golden Visa categories",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Category",
+        "Duration",
+        "Main condition"
+       ],
+       [
+        "Investors in public investments",
+        "10 years",
+        "Minimum capital set by the government, in an investment fund or a company"
+       ],
+       [
+        "Real estate investors",
+        "5 years",
+        "Property value at or above the government threshold"
+       ],
+       [
+        "Entrepreneurs",
+        "5 years",
+        "An innovative or technical project with supporting documents and a letter from an incubator or authority"
+       ],
+       [
+        "Exceptional talent and specialists",
+        "10 years",
+        "Doctors, scientists, inventors, creatives, executives, athletes, PhD holders and engineers in priority fields, with the documents for each group"
+       ],
+       [
+        "Outstanding students",
+        "5 or 10 years",
+        "Top school or university results with certificates and recommendation letters"
+       ],
+       [
+        "Humanitarian pioneers and frontline heroes",
+        "10 years",
+        "Certificates of appreciation or documented service"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Each group has its own detailed conditions. We check your case against the current rules on the UAE government portal before you apply."
+     }
+    ]
+   },
+   {
+    "heading": "Documents usually needed",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Passport copy and a recent photo",
+       "Current visa and Emirates ID, if you live in the UAE",
+       "Proof for your category: title deed, investment documents, attested degree, salary certificate, recommendation letters or awards",
+       "Health insurance valid in the UAE",
+       "Attested certificates translated into Arabic where required"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Steps",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "Check which category you qualify for.",
+       "Get a nomination or approval where your category needs one.",
+       "Submit the Golden Visa application with your documents.",
+       "Do the medical fitness test and Emirates ID biometrics.",
+       "Receive the residence visa, then add your family if you wish."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Common mistakes",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Applying under a category without all of its documents",
+       "Degree certificates that are not attested",
+       "Property or investment documents in a different name from the passport",
+       "Cancelling the current visa before the Golden Visa is approved"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What ProService.ae does for you",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Checks your eligibility and the best category for you",
+       "Prepares and translates the documents",
+       "Submits the application and follows it up",
+       "Handles family visas once your Golden Visa is issued"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Golden Visa or Green Visa?",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "",
+        "Golden Visa",
+        "Green Visa"
+       ],
+       [
+        "Duration",
+        "5 or 10 years",
+        "5 years"
+       ],
+       [
+        "Who it is for",
+        "Investors, entrepreneurs, exceptional talent, top students, humanitarian pioneers",
+        "Skilled employees, freelancers and self-employed people, investors and partners"
+       ],
+       [
+        "Sponsor",
+        "Yourself",
+        "Yourself"
+       ],
+       [
+        "Family",
+        "Can sponsor family members",
+        "Can sponsor first-degree family members"
+       ],
+       [
+        "Main test",
+        "Investment value, talent or achievement",
+        "Degree, skill level and income or permit"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "If you do not yet meet a Golden Visa category, the Green Visa may be the right step first."
+     }
+    ]
+   },
+   {
+    "heading": "For property owners: what to check first",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "The title deed is in your name, or the joint owners' shares are clear",
+       "The property value meets the current government threshold",
+       "Any mortgage is with an approved bank and the bank letter is ready",
+       "The documents from the Dubai Land Department match your passport details"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "For professionals and specialists: what to check first",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Your profession is one of the listed specialist groups",
+       "Your degree is attested and, where needed, an equivalency certificate is issued",
+       "Your salary certificate and employment contract are recent and match MOHRE records",
+       "Recommendation or nomination letters come from the right authority for your field"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Family members on a Golden Visa",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Once your Golden Visa is issued, you can sponsor family members, including your spouse and children. Each family member needs a passport, photo, medical test where required, Emirates ID biometrics and health insurance. Marriage and birth certificates issued abroad usually need attestation and an Arabic translation, so it is worth starting them while your own application is in progress."
+     }
+    ]
+   },
+   {
+    "heading": "Renewal and keeping the visa valid",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Keep the condition you qualified under, such as owning the property, during the visa period",
+       "Renew your Emirates ID with the visa",
+       "Update your file if your passport is renewed",
+       "Start the renewal well before expiry so your family visas stay linked"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "How long the process usually takes",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Once all documents are ready, the application itself moves quickly in most categories. The time that varies is the preparation: attesting degrees, getting a nomination letter, valuing a property or collecting investment documents. We give you a document list on day one, so you can start the slowest items first."
+     }
+    ]
+   },
+   {
+    "heading": "Frequently asked questions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<strong>Can I apply from outside the UAE?</strong> Many categories can start from outside the UAE with an entry permit. You will need to be here for the medical test and Emirates ID."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can I sponsor my family?</strong> Yes, Golden Visa holders can sponsor family members, including spouses and children."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Does the visa end if I stay abroad for more than six months?</strong> No. The Golden Visa stays valid even if you are outside the UAE for longer than six months."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Do I need an employer?</strong> No. You sponsor yourself."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can I switch to a Golden Visa from my employment visa?</strong> Yes, if you qualify for a category. Your current visa stays valid until the Golden Visa is issued, and then your employer's visa is cancelled. We plan the order so you are never without a valid visa."
+     }
+    ]
+   },
+   {
+    "heading": "Official sources",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<a href=\"https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa\" rel=\"noopener\">UAE government portal: Golden Visa</a> · <a href=\"https://icp.gov.ae\" rel=\"noopener\">ICP</a> · <a href=\"https://www.gdrfad.gov.ae\" rel=\"noopener\">GDRFA Dubai</a>. Checked on 18 December 2026."
+     }
+    ]
+   }
+  ]
+ },
+ "/pro-services/": {
+  "description": "PRO services in Dubai for companies: visas, work permits, Emirates ID, trade license renewals and amendments, handled by one team. Ask ProService.ae today.",
+  "modified": "2026-12-18",
+  "sections": [
+   {
+    "heading": "What a PRO does",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "A PRO (Public Relations Officer) handles a company's paperwork with government departments in the UAE. In Dubai that means the Department of Economy and Tourism (DET) for trade licenses, the Ministry of Human Resources and Emiratisation (MOHRE) for work permits, GDRFA Dubai and ICP for visas and Emirates ID, and the Dubai Land Department for Ejari. Many companies call this <strong>document clearing services</strong>."
+     }
+    ]
+   },
+   {
+    "heading": "PRO services we provide",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Service",
+        "Authority"
+       ],
+       [
+        "Trade license issuance, renewal and amendments",
+        "DET"
+       ],
+       [
+        "Establishment card (immigration file)",
+        "GDRFA Dubai / ICP"
+       ],
+       [
+        "Work permits and labour contracts",
+        "MOHRE"
+       ],
+       [
+        "Employment, investor and family visas",
+        "GDRFA Dubai / ICP"
+       ],
+       [
+        "Emirates ID applications and renewals",
+        "ICP"
+       ],
+       [
+        "Ejari registration",
+        "Dubai Land Department"
+       ],
+       [
+        "Visa and work permit cancellations",
+        "MOHRE and GDRFA Dubai"
+       ],
+       [
+        "Document attestation and legal translation",
+        "MOFA and approved translators"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "How we work with your company",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "We list every company document and staff visa with its expiry date.",
+       "We agree how you send documents and approve applications.",
+       "We start each renewal early and tell you what we need.",
+       "We submit, follow up and send you the approved documents.",
+       "You get one contact person for all government work."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Who uses PRO services",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "New companies that need a license, establishment card and first visas",
+       "Small and medium companies without an in-house PRO",
+       "Larger companies during busy periods or for extra visits",
+       "Foreign owners who do not live in the UAE"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Why outsource your PRO work",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "No salary, visa or leave cover for an in-house PRO",
+       "Fewer rejected applications, because documents are checked first",
+       "Renewals done on time, so you avoid late fines",
+       "One team that knows the latest rule changes"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "A yearly PRO calendar for a typical company",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Task",
+        "How often"
+       ],
+       [
+        "Trade license renewal",
+        "Every year"
+       ],
+       [
+        "Ejari renewal",
+        "With the office lease"
+       ],
+       [
+        "Establishment card",
+        "When it expires or the license changes"
+       ],
+       [
+        "Employee visas and Emirates IDs",
+        "On each employee's own dates"
+       ],
+       [
+        "Work permits and contracts",
+        "Each hire, renewal and exit"
+       ],
+       [
+        "Salary payments through WPS",
+        "Every month"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Most problems come from these dates being spread across the year. We put them in one list and start each item early."
+     }
+    ]
+   },
+   {
+    "heading": "Example: a company with 15 employees",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "A contracting company in Al Qusais has 15 staff who joined at different times. Before working with a PRO, renewals were done when someone noticed an expiry. With one list of dates, the license and Ejari are renewed together, visa renewals are grouped into fewer visits, and staff who leave are cancelled properly, so their visa places can be used for new hires."
+     }
+    ]
+   },
+   {
+    "heading": "Documents a company should keep ready",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Trade license, Memorandum of Association and Ejari",
+       "Establishment card and the signatory's Emirates ID",
+       "Passport, visa and Emirates ID copies of every employee",
+       "Signed offer letters and labour contracts",
+       "Logins for Invest in Dubai, MOHRE and GDRFA Dubai, held by the company"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Signs your company needs PRO help",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "You paid a late renewal fine in the last year",
+       "Nobody knows all the expiry dates",
+       "Applications are often returned for corrections",
+       "The owner spends working days in government centres",
+       "You plan to hire several people soon"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "In-house PRO or outside PRO service",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "",
+        "In-house PRO",
+        "ProService.ae"
+       ],
+       [
+        "Cost type",
+        "Salary, visa and benefits",
+        "Per task or yearly package"
+       ],
+       [
+        "Leave and sickness",
+        "Needs a backup",
+        "Covered by our team"
+       ],
+       [
+        "Rule changes",
+        "Depends on one person",
+        "Shared across our team"
+       ],
+       [
+        "Best for",
+        "Large companies with daily government work",
+        "Small and medium companies"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What we need from you to start",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "A copy of the trade license and establishment card",
+       "A list of employees with their visa and Emirates ID expiry dates, or permission to collect them",
+       "The name of the person who approves applications in your company",
+       "Access to your company's online accounts, or a plan for who logs in"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "With this, we prepare a list of every upcoming renewal and send it to you within the first week."
+     }
+    ]
+   },
+   {
+    "heading": "Frequently asked questions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<strong>Do I need a PRO if I can apply online?</strong> Many steps are online, but someone still has to prepare the documents, track the dates and attend in person when needed. That is what a PRO does."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can you handle companies outside Dubai?</strong> We work mainly in Dubai and also help companies in Sharjah, Abu Dhabi and Al Ain."
+     },
+     {
+      "t": "p",
+      "html": "<strong>How do you charge?</strong> Per task or as a yearly package. Tell us what your company needs and we will send a written quote."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Do you keep our documents?</strong> We keep working copies while a task is open. Your company should always keep its own copies and online logins."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can you start in the middle of the year?</strong> Yes. We first list every document and expiry date your company has, fix anything that is already late, and then follow the normal calendar from there."
+     }
+    ]
+   },
+   {
+    "heading": "Official sources",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<a href=\"https://www.dubaidet.gov.ae\" rel=\"noopener\">DET</a> · <a href=\"https://www.mohre.gov.ae\" rel=\"noopener\">MOHRE</a> · <a href=\"https://www.gdrfad.gov.ae\" rel=\"noopener\">GDRFA Dubai</a> · <a href=\"https://icp.gov.ae\" rel=\"noopener\">ICP</a> · <a href=\"https://dubailand.gov.ae\" rel=\"noopener\">Dubai Land Department</a>."
+     }
+    ]
+   }
+  ]
+ },
+ "/employment-visa/": {
+  "description": "Employment visa in Dubai for your staff: work permit, entry permit, medical, Emirates ID and residence visa handled by ProService.ae. Ask us on WhatsApp.",
+  "modified": "2026-12-18",
+  "sections": [
+   {
+    "heading": "Employment visa in short",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "An employment visa lets a company in the UAE hire and sponsor a foreign employee. For a mainland company the work permit comes from MOHRE, and the residence visa from GDRFA Dubai or ICP. Free zone companies follow a similar process through their free zone."
+     }
+    ]
+   },
+   {
+    "heading": "Steps for a mainland company",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "Offer letter entered with MOHRE and signed by the employee.",
+       "Work permit issued by MOHRE. The employee should not start work before it is issued.",
+       "Entry permit, or a change of status if the employee is already in the UAE.",
+       "Medical fitness test at an approved centre.",
+       "Emirates ID biometrics.",
+       "Residence visa issued and linked to the Emirates ID.",
+       "Labour contract signed, matching the offer.",
+       "Employee added to the company's Wage Protection System (WPS) payroll."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Documents usually needed",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Employee's passport copy and photo",
+       "Current visa and Emirates ID, if the employee is in the UAE",
+       "Attested degree or certificate, if the job title requires one",
+       "Company trade license and establishment card",
+       "Signed offer letter"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Common reasons for delays",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Job title on the offer does not match the certificate",
+       "Names spelled differently on the passport and other documents",
+       "Company establishment card or license close to expiry",
+       "Medical or biometrics appointment missed"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What ProService.ae does for you",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Prepares the offer letter and work permit application",
+       "Handles the entry permit or change of status",
+       "Books the medical test and Emirates ID appointment",
+       "Tracks visa and work permit expiry dates for every employee",
+       "Cancels visas properly when staff leave"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "When the employee is already in the UAE",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "If the new employee is in the UAE on another visa, the company can usually apply for a <strong>change of status</strong> instead of an entry permit, so the employee does not have to leave the country. The previous visa must be cancelled first, and the change of status must be done within the grace period that follows the cancellation. We plan the dates so the employee is never left without a valid visa."
+     }
+    ]
+   },
+   {
+    "heading": "Free zone employment visas",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "In a free zone, the free zone authority issues the employment approval instead of MOHRE, and its portal handles the entry permit, medical and Emirates ID steps. The number of visas depends on the company's package or office size. The rest of the process, including the medical test and biometrics, is similar to the mainland."
+     }
+    ]
+   },
+   {
+    "heading": "Employer checklist after the visa is issued",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Add the employee to the WPS payroll before the first salary",
+       "Keep a signed copy of the labour contract",
+       "Record the visa, work permit, Emirates ID and passport expiry dates",
+       "Arrange health insurance as required",
+       "Update the job title with MOHRE if the role changes"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Cancelling an employment visa",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "Agree the last working day and prepare the final settlement.",
+       "Cancel the work permit with MOHRE, with the employee's signature where required.",
+       "Pay the final settlement, including any end-of-service gratuity, through WPS.",
+       "Cancel the residence visa with GDRFA Dubai or ICP.",
+       "Tell the employee how long they have to leave or change status."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Example: hiring two staff in one month",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "A trading company hires a sales manager who lives in Sharjah on a family visa and an accountant who is in Pakistan. For the sales manager, the PRO applies for a work permit and a change of sponsorship, so he does not need to leave the UAE. For the accountant, the PRO applies for a work permit and an entry permit, then books her medical test and Emirates ID appointment in the week she arrives. Both are added to the WPS payroll before the first salary date."
+     }
+    ]
+   },
+   {
+    "heading": "Mainland or free zone: who issues what",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Step",
+        "Mainland company",
+        "Free zone company"
+       ],
+       [
+        "Work approval",
+        "MOHRE work permit",
+        "Free zone employment approval"
+       ],
+       [
+        "Entry permit or change of status",
+        "GDRFA Dubai / ICP",
+        "Through the free zone portal"
+       ],
+       [
+        "Medical test and Emirates ID",
+        "Approved centre and ICP",
+        "Approved centre and ICP"
+       ],
+       [
+        "Salary payments",
+        "WPS through MOHRE",
+        "As required by the free zone"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The employee goes through the same medical test and biometrics either way. The difference is who approves the job and where the application is filed."
+     }
+    ]
+   },
+   {
+    "heading": "Frequently asked questions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<strong>Can an employee start work on a visit visa?</strong> No. Working before the work permit is issued can lead to fines for the company."
+     },
+     {
+      "t": "p",
+      "html": "<strong>How do salaries need to be paid?</strong> Companies registered with MOHRE pay salaries through the Wage Protection System."
+     },
+     {
+      "t": "p",
+      "html": "<strong>What happens when an employee leaves?</strong> The work permit and the residence visa are cancelled, and the final settlement is paid. The employee then has a grace period to leave or change status."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Do you handle free zone employment visas?</strong> Yes. Tell us your free zone and we will follow its process."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can a company hire someone who is on a family visa?</strong> Yes, through a work permit. Depending on the case, the person either keeps the family visa with a work permit or moves to the company's sponsorship. We check which applies before you make the offer."
+     }
+    ]
+   },
+   {
+    "heading": "Official sources",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<a href=\"https://www.mohre.gov.ae\" rel=\"noopener\">MOHRE: work permits and WPS</a> · <a href=\"https://www.gdrfad.gov.ae\" rel=\"noopener\">GDRFA Dubai</a> · <a href=\"https://icp.gov.ae\" rel=\"noopener\">ICP</a>. Checked on 18 December 2026."
+     }
+    ]
+   }
+  ]
+ },
+ "/business-setup/": {
+  "description": "Business setup in Dubai: mainland, free zone or offshore, the right activities, trade license and first visas. ProService.ae guides you step by step since 2010.",
+  "modified": "2026-12-18",
+  "sections": [
+   {
+    "heading": "Business setup in short",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "To start a business in Dubai you choose where the company is registered (mainland, free zone or offshore), choose your activities and legal form, reserve a trade name, get approvals, sign an office lease and receive your trade license. Then you register the company for immigration and apply for visas."
+     }
+    ]
+   },
+   {
+    "heading": "Mainland, free zone or offshore",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "",
+        "Mainland",
+        "Free zone",
+        "Offshore"
+       ],
+       [
+        "Where you can trade",
+        "Anywhere in the UAE and abroad",
+        "In the free zone and abroad",
+        "Abroad only"
+       ],
+       [
+        "Office",
+        "Lease registered with Ejari",
+        "Office or flexi-desk in the free zone",
+        "Registered agent address"
+       ],
+       [
+        "Visas",
+        "Yes, linked to office size",
+        "Yes, linked to the package",
+        "No residence visas"
+       ],
+       [
+        "Typical users",
+        "Shops, contractors, service firms",
+        "Consultants, online and international businesses",
+        "Holding companies"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Start from your customers: if they are on the UAE mainland and need a local invoice, a mainland license is usually the right choice."
+     }
+    ]
+   },
+   {
+    "heading": "Steps for a mainland company",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "Choose activities and legal form.",
+       "Reserve the trade name and get initial approval from DET.",
+       "Get approvals from other authorities if your activity needs them.",
+       "Sign the Memorandum of Association, if required for your legal form.",
+       "Sign the office lease and register it with Ejari.",
+       "Receive the trade license.",
+       "Get the establishment card and apply for visas.",
+       "Open the bank account and register for corporate tax."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Documents usually needed",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Passport copies of all owners and the manager",
+       "UAE visa and Emirates ID copies, for residents",
+       "Three trade name options",
+       "Attested company documents, if an owner is a company",
+       "Approvals or qualifications for regulated activities"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "After the license",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Corporate tax registration with the Federal Tax Authority by its deadline",
+       "VAT registration when the company must or chooses to register",
+       "A beneficial owner register kept up to date",
+       "Accounting records from the first invoice",
+       "A calendar with every license, Ejari and visa expiry date"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What ProService.ae does for you",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Helps you choose mainland, free zone or offshore",
+       "Selects the activities that match your business",
+       "Prepares and submits every application",
+       "Handles the establishment card and first visas",
+       "Stays with you for renewals after setup"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Choosing your activities",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Describe your business in plain words first, then find matching activities",
+       "Check whether any activity needs another authority's approval, such as food, health, education or financial services",
+       "Group related activities on one license instead of adding unrelated ones",
+       "Think about the next year, because adding an activity later needs an amendment"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Choosing a legal form",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Legal form",
+        "Who it suits"
+       ],
+       [
+        "Limited Liability Company (LLC)",
+        "Most commercial and service businesses, one owner or several"
+       ],
+       [
+        "Sole establishment",
+        "One owner in a professional activity"
+       ],
+       [
+        "Civil company",
+        "Partners in the same profession"
+       ],
+       [
+        "Branch of a foreign or UAE company",
+        "An existing company opening in Dubai"
+       ],
+       [
+        "Free zone company",
+        "Businesses that suit a free zone"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Trade name tips",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Prepare three options, in order of preference",
+       "Avoid offensive, religious or political words and the names of government bodies",
+       "Do not use a well-known brand or a family name that is not yours",
+       "Make the name fit the activity",
+       "Check how it reads in Arabic, because the license shows both"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Office space and visa numbers",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The number of visas a company can sponsor usually depends on its office. A flexi-desk may allow only a few visas, while a larger office allows more. Write down how many visas you need in the first two years before you sign a lease, and ask how many the office will support."
+     }
+    ]
+   },
+   {
+    "heading": "Example: a kitchen equipment trader",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Omar wants to import kitchen equipment and sell it to restaurants across the UAE, with two sales staff in the first year. His customers need mainland invoices, so he chooses a mainland LLC with trading and installation activities. He rents a small office that supports three visas, reserves a trade name that fits trading, and opens a bank account once the license and his investor visa are issued."
+     }
+    ]
+   },
+   {
+    "heading": "What to prepare before the first meeting",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Bring a short description of what you will sell or do, who your customers are, how many people you plan to hire in the first two years, and the passport copies of all owners. With this we can recommend the location, activities and legal form in one meeting."
+     }
+    ]
+   },
+   {
+    "heading": "Frequently asked questions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<strong>Can a foreigner own 100% of a mainland company?</strong> For most commercial activities, yes. A few activities still have conditions; we check yours before you apply."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can I set up from outside the UAE?</strong> Many steps can be done remotely with a power of attorney. You need to be in the UAE for the medical test and Emirates ID if you want a residence visa."
+     },
+     {
+      "t": "p",
+      "html": "<strong>How long does setup take?</strong> It depends on the activity and approvals. Simple licenses can be quick; regulated activities take longer."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Do you help after the license is issued?</strong> Yes. We handle renewals, visas and amendments through our PRO services."
+     }
+    ]
+   },
+   {
+    "heading": "Official sources",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<a href=\"https://www.dubaidet.gov.ae\" rel=\"noopener\">DET</a> · <a href=\"https://investindubai.gov.ae\" rel=\"noopener\">Invest in Dubai</a> · <a href=\"https://tax.gov.ae\" rel=\"noopener\">Federal Tax Authority</a>. Checked on 18 December 2026."
+     }
+    ]
+   }
+  ]
+ },
+ "/trade-license-renewal/": {
+  "description": "Renew your Dubai trade license on time: we check your Ejari and approvals, prepare the renewal and avoid late fines. Ask ProService.ae on WhatsApp today.",
+  "modified": "2026-12-18",
+  "sections": [
+   {
+    "heading": "Trade license renewal in short",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "A Dubai trade license is renewed every year. For a mainland company the renewal is done with the Department of Economy and Tourism (DET), usually online through Invest in Dubai. Renewing late can lead to fines and stops the company from renewing visas or issuing new ones."
+     }
+    ]
+   },
+   {
+    "heading": "Before you renew, check",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Your Ejari is valid for the coming year",
+       "Approvals from other authorities are still valid, for regulated activities",
+       "Owner and manager details are up to date",
+       "Any changes you want, such as a new activity, are made at the same time"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Renewal steps",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "Check the license, Ejari and approvals.",
+       "Apply for renewal on Invest in Dubai or through DET.",
+       "Pay the renewal fees shown on the system.",
+       "Download the renewed license.",
+       "Update the establishment card if anything changed."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Documents usually needed",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Current trade license",
+       "Valid Ejari certificate",
+       "Valid approvals from other authorities, if any",
+       "Passport and Emirates ID of the manager or owner",
+       "Memorandum of Association, if owners or shares changed"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What happens if you renew late",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Late fines can be charged",
+       "Visas and work permits cannot be renewed under an expired license",
+       "The establishment card may become inactive",
+       "Banks may ask questions about an expired license"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What ProService.ae does for you",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Reminds you before the renewal date",
+       "Checks Ejari and approvals first",
+       "Handles the renewal and any amendments together",
+       "Sends you the renewed license and updates your records"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Renewal checklist",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Item",
+        "Where",
+        "When"
+       ],
+       [
+        "Ejari valid for the next year",
+        "Dubai Land Department",
+        "Before applying"
+       ],
+       [
+        "External approvals valid",
+        "The approving authority",
+        "Before applying"
+       ],
+       [
+        "Owner and manager details correct",
+        "DET records",
+        "Before applying"
+       ],
+       [
+        "Renewal application",
+        "Invest in Dubai / DET",
+        "Around 30 days before expiry"
+       ],
+       [
+        "Establishment card updated",
+        "GDRFA Dubai / ICP",
+        "After renewal, if anything changed"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Renewing with changes",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Renewal is a good time to make changes, because the license is being processed anyway. Common changes are adding or removing an activity, changing the manager, adding a partner or moving to a new office. Some changes need new approvals or an amended Memorandum of Association, so tell us about them early and we will plan them with the renewal."
+     }
+    ]
+   },
+   {
+    "heading": "Renewing a free zone license",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Free zone licenses are renewed through the free zone's own portal, usually together with the office or flexi-desk agreement. The free zone may ask for an updated shareholder register, valid passports and a valid lease. The steps differ between free zones, so we follow the checklist of yours."
+     }
+    ]
+   },
+   {
+    "heading": "After the renewal",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Download and save the renewed license",
+       "Update the license with your bank, if the bank asks for it",
+       "Check the establishment card and update it if needed",
+       "Continue with any staff visa renewals that were waiting for the license",
+       "Put the next renewal date in your calendar"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Example: a renewal with a new activity",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "A cleaning company wants to add pest control at renewal. Pest control needs approval from another authority, so the PRO applies for the approval first, then renews the license with the new activity in one application. The company avoids a second amendment later and its visas continue without a break."
+     }
+    ]
+   },
+   {
+    "heading": "Why renewals get delayed",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "The Ejari expired or is in another company name",
+       "An approval from another authority expired",
+       "The manager's or owner's passport or visa expired",
+       "Unpaid fines are linked to the company",
+       "The company address on the license does not match the lease"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Most of these can be fixed in a few days, but only if they are found before the license expires. That is why we check them about a month before the renewal date."
+     }
+    ]
+   },
+   {
+    "heading": "Renewal for companies with owners outside the UAE",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "If the owner or manager lives abroad, the renewal can usually still be done online or by your PRO with a power of attorney. Make sure the passport copies on file are valid and that someone in the UAE can receive messages from DET and the bank. If a change of manager is needed at the same time, plan it early, because it may need signatures and attestation abroad."
+     }
+    ]
+   },
+   {
+    "heading": "Frequently asked questions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<strong>When should I start the renewal?</strong> We suggest about 30 days before expiry, so there is time to fix an Ejari or approval problem."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can I renew if my company has fines?</strong> Fines usually need to be settled first. We check this before applying."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can I check my license status online?</strong> Yes. You can check a Dubai trade license on the Invest in Dubai platform or the DET website."
+     },
+     {
+      "t": "p",
+      "html": "<strong>What if my Ejari ends before the license?</strong> Renew or replace the lease first, then renew the license. A license is not renewed with an expired Ejari, so check the lease dates well before the license expiry."
+     }
+    ]
+   },
+   {
+    "heading": "Official sources",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<a href=\"https://www.dubaidet.gov.ae\" rel=\"noopener\">Department of Economy and Tourism</a> · <a href=\"https://investindubai.gov.ae\" rel=\"noopener\">Invest in Dubai</a>. Checked on 18 December 2026."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -308,6 +308,28 @@ for t in tax:
     ps=[x['path'] for x in out['posts'] if any(c['slug']==t['slug'] for c in x[key])]
     tt,d=seo_for(t['path'],t['name'],'archive',t['name'],f'Articles about {t["name"]} from {COMPANY}: guides and news for residents and businesses in the UAE.')
     out['archives'].append({'path':t['path'],'type':t['taxonomy'],'name':nice_title(t['name']) if t['name']!='proservice' else 'ProService','title':tt,'description':d,'posts':ps})
+# content/page-updates.json: written descriptions and extra sections for service pages (Dec 2026 audit fixes).
+# Same URL, same title; only the description and added sections change. Every change is logged.
+PU=os.path.join(R,'content/page-updates.json')
+if os.path.exists(PU):
+    pu=json.load(open(PU,encoding='utf-8'))
+    for q in out['pages']:
+        u=pu.get(q['path'])
+        if not u: continue
+        if u.get('description'):
+            old_d=seo.get(q['path'],{}).get('description',q['description'])
+            changes[:]=[c for c in changes if not (c[0]==q['path'] and c[1]=='description')]
+            changes.append((q['path'],'description',old_d,u['description'],'Written description replaces leftover theme text (audit F-04, Dec 2026)'))
+            q['description']=u['description']
+        if u.get('sections'):
+            q['sections']=q['sections']+u['sections']
+            changes.append((q['path'],'body','',f"{len(u['sections'])} sections added",'Page expanded with eligibility, documents, steps and FAQs (audit F-05, Dec 2026)'))
+        if u.get('modified'): q['modified']=u['modified']
+# Tag and category pages: their own titles, so they do not copy the service page titles (audit F-08).
+for a in out['archives']:
+    nt=f"{a['name']} Articles{SUFFIX}"
+    if a['title']!=nt:
+        changes.append((a['path'],'title',a['title'],nt,'Archive title no longer copies the service page title (audit F-08, Dec 2026)')); a['title']=nt
 json.dump(out,open(os.path.join(R,'content/site-content.json'),'w',encoding='utf-8'),ensure_ascii=False,indent=1)
 w=csv.writer(open(os.path.join(R,'reports/seo-changes.csv'),'w',newline='',encoding='utf-8')); w.writerow(['path','field','old_value','new_value','why']); w.writerows(changes)
 w=csv.writer(open(os.path.join(R,'reports/price-notes.csv'),'w',newline='',encoding='utf-8')); w.writerow(['path','price_shown_on_new_page','all_amounts_found_on_old_page']); w.writerows(prices)
