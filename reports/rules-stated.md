@@ -120,3 +120,12 @@ Fee amounts removed from: UAE freelance visa post (AED 3,000–7,000), UAE labou
 | /oman/ | GCC resident unsponsored eVisa only for approved professions (as on Emirates ID); others use standard tourist eVisa or a sponsor; apply on evisa.rop.gov.om | ROP eVisa portal as reported by Gulf News (17 Dec 2026) |
 | /job-seeker-visa/ | 60/90/120-day single-trip visa without sponsor; skill levels 1-3 or top-500 university graduates within 2 years; bachelor's degree; financial guarantee | u.ae visit visa page (existing page text, not re-fetched: u.ae returned an error) |
 | /2024/10/16/nol-card-balance-check/ | nol card types (Red, Silver, Gold, Blue); Blue is personal; top-up channels | RTA (general knowledge, not re-checked this session) |
+
+## New post 18 December 2026: PRO Services in Abu Dhabi
+
+| Page | Rule stated | Source |
+|---|---|---|
+| /2026/12/18/pro-services-abu-dhabi/ | ADRA (launched by ADDED Jan 2025) registers mainland and non-financial free zone businesses; applications through TAMM | ADDED press release; Gulf News/Binderr (Dec 2026) |
+| /2026/12/18/pro-services-abu-dhabi/ | Businesses without premises can get an online licence via TAMM; Tajer Abu Dhabi covers 1,200+ activities without premises for the first three years | ADDED establish-your-business page; ADRA press release via Zawya |
+| /2026/12/18/pro-services-abu-dhabi/ | Tawtheeq is managed by DMT; registration usually by landlord; registered lease needed for licence and visa services | Property Finder, Bayut, Khaleej Times citing DMT (Dec 2026) |
+| /2026/12/18/pro-services-abu-dhabi/ | Abu Dhabi residence visas via ICP; work permits via MOHRE; health insurance required for Abu Dhabi residents | ICP, MOHRE (general knowledge) |
