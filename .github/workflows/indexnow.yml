@@ -1,0 +1,20 @@
+# After each push to main, waits for DigitalOcean to finish deploying, then tells Bing, Yandex and
+# the other IndexNow search engines about every URL in the live sitemap. Google does not use IndexNow.
+# Can also be run by hand: GitHub > Actions > IndexNow > Run workflow.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  submit:
+    # Only the company repo deploys the live site, so only it submits.
+    if: github.repository == 'efficientgroupservices/proservice.ae'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for the deploy to finish
+        if: github.event_name == 'push'
+        run: sleep 600
+      - name: Submit the sitemap URLs
+        run: python3 scripts/indexnow.py
