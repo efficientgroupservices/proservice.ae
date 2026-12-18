@@ -129,3 +129,21 @@ Fee amounts removed from: UAE freelance visa post (AED 3,000–7,000), UAE labou
 | /2026/12/18/pro-services-abu-dhabi/ | Businesses without premises can get an online licence via TAMM; Tajer Abu Dhabi covers 1,200+ activities without premises for the first three years | ADDED establish-your-business page; ADRA press release via Zawya |
 | /2026/12/18/pro-services-abu-dhabi/ | Tawtheeq is managed by DMT; registration usually by landlord; registered lease needed for licence and visa services | Property Finder, Bayut, Khaleej Times citing DMT (Dec 2026) |
 | /2026/12/18/pro-services-abu-dhabi/ | Abu Dhabi residence visas via ICP; work permits via MOHRE; health insurance required for Abu Dhabi residents | ICP, MOHRE (general knowledge) |
+
+
+## 18 Dec 2026: PRO Services in Sharjah and Typing Center vs PRO Company
+
+No fees or amounts are stated in either post.
+
+PRO Services in Sharjah (/2026/12/18/pro-services-sharjah/):
+- SEDD issues Sharjah mainland trade licences. Source: sedd.ae
+- Commercial leases for licences are attested by Sharjah City Municipality. Source: shjmun.gov.ae
+- Licensed companies register with and renew membership of the Sharjah Chamber of Commerce and Industry; renewal needs the licence payment bill and lease contract. Source: sharjah.gov.ae (Chamber membership registration and renewal)
+- ICP issues residence visas and Emirates IDs; MOHRE issues work permits. Sources: icp.gov.ae, mohre.gov.ae
+- Corporate tax registration with the FTA through EmaraTax; VAT registration above the FTA threshold (no amount stated); WPS for salaries; Emiratisation targets for companies in MOHRE's categories. Sources: tax.gov.ae, mohre.gov.ae
+- Instant Licence: described only as quick and for activities without other approvals; conditions referred to SEDD's own page.
+
+Typing Center vs PRO Company in Dubai (/2026/12/18/typing-center-vs-pro-company-dubai/):
+- Amer centres handle GDRFA Dubai residency and visa transactions; Tasheel handles MOHRE labour transactions; Tadbeer handles domestic workers. Sources: gdrfad.gov.ae, mohre.gov.ae
+- Approval of every application rests with the authority (ICP, GDRFA Dubai, MOHRE, DET). Sources: as above
+- No appointment rules, waiting times or fees stated as fact.

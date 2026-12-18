@@ -587,5 +587,11 @@ for s in D["/pro-services/"]["sections"]:
 i = next(k for k, s in enumerate(D["/pro-services/"]["sections"]) if s["heading"] == "Frequently asked questions")
 D["/pro-services/"]["sections"].insert(i, S("PRO services for free zone companies",
   P("We also handle PRO work for companies in Dubai's free zones, including DAFZA (Dubai Airport Freezone), IFZA, Meydan, JAFZA, DMCC (JLT) and Dubai South. In a free zone, most applications go through the free zone's own portal instead of DET and MOHRE: license renewals, employee visas, establishment cards and amendments. We follow each free zone's own checklist and deadlines.")))
+# Links to the PRO guides published on 18 Dec 2026 (only live posts are linked)
+i = next(k for k, s in enumerate(D["/pro-services/"]["sections"]) if s["heading"] == "Frequently asked questions")
+D["/pro-services/"]["sections"].insert(i, S("PRO guides for other emirates and common questions",
+  UL('<a href="/2026/12/18/pro-services-abu-dhabi/">PRO services in Abu Dhabi</a>: ADRA licences on TAMM, Tawtheeq and visas',
+     '<a href="/2026/12/18/pro-services-sharjah/">PRO services in Sharjah</a>: SEDD licences, lease attestation and Chamber membership',
+     '<a href="/2026/12/18/typing-center-vs-pro-company-dubai/">Typing center vs PRO company in Dubai</a>: which one you need')))
 json.dump(D, open(os.path.join(R, "content/page-updates.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("quick wins added")
