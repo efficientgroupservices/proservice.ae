@@ -61,9 +61,11 @@ if (due.length && !dryRun) {
   console.log("Dry run: nothing written.");
 }
 
-// Tell the workflow whether there is something to push, and show the result on the run page.
+// Tell the workflow whether there is something to push and which addresses to check afterwards,
+// and show the result on the run page.
 const count = dryRun ? 0 : due.length;
-if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `count=${count}\nmessage=${message}\n`);
+const paths = due.map((p) => p.path).join(" ");
+if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `count=${count}\nmessage=${message}\npaths=${paths}\n`);
 if (process.env.GITHUB_STEP_SUMMARY) {
   const lines = [
     `### Scheduled posts, ${today} (Dubai)`,

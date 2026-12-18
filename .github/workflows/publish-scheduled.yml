@@ -6,6 +6,11 @@ name: Publish scheduled posts
 # them to content/published-log.json and pushes that one file, which makes the host rebuild
 # and the posts go live. On a day with nothing due it changes nothing.
 #
+# After a push it waits until the new posts answer on the live site, then tells Bing, Yandex and
+# the other IndexNow search engines. It does that itself because a push made by a workflow does
+# not start the IndexNow workflow (GitHub does not start workflows from another workflow's push).
+# If a post is still not live after 20 minutes the run fails, and GitHub sends a failure e-mail.
+#
 # "Run workflow" on the Actions page does the same check at once.
 # GitHub switches off scheduled workflows in a repository with no activity for 60 days;
 # if that happens, switch this one back on from the Actions page.
@@ -26,7 +31,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
         with:
@@ -52,3 +57,27 @@ jobs:
             sleep 5
           done
           exit 1
+
+      - name: Wait until the new posts are live
+        if: steps.due.outputs.count != '0'
+        env:
+          PATHS: ${{ steps.due.outputs.paths }}
+        run: |
+          for attempt in $(seq 1 40); do
+            sleep 30
+            missing=""
+            for path in $PATHS; do
+              code=$(curl -s -o /dev/null -m 20 -w '%{http_code}' "https://proservice.ae${path}?check=${attempt}" || true)
+              [ "$code" = "200" ] || missing="$missing $path"
+            done
+            if [ -z "$missing" ]; then
+              echo "Live after about $((attempt * 30)) seconds."
+              exit 0
+            fi
+          done
+          echo "::error::Logged but not live after 20 minutes:$missing. The host did not rebuild the site. Push any change to main, or press Deploy in the DigitalOcean app, to publish."
+          exit 1
+
+      - name: Tell the IndexNow search engines about the new posts
+        if: steps.due.outputs.count != '0'
+        run: python3 scripts/indexnow.py
