@@ -147,3 +147,30 @@ Typing Center vs PRO Company in Dubai (/2026/12/18/typing-center-vs-pro-company-
 - Amer centres handle GDRFA Dubai residency and visa transactions; Tasheel handles MOHRE labour transactions; Tadbeer handles domestic workers. Sources: gdrfad.gov.ae, mohre.gov.ae
 - Approval of every application rests with the authority (ICP, GDRFA Dubai, MOHRE, DET). Sources: as above
 - No appointment rules, waiting times or fees stated as fact.
+
+
+## 19 Dec 2026: five new posts (19, 20, 22, 24, 25 Dec) and six scheduled posts expanded to 2,500+ words
+
+No fee amounts are stated in any of these posts.
+
+Certificate of Incorporation in Dubai (/2026/12/19/certificate-of-incorporation-dubai/):
+- Free zones, DIFC, ADGM and offshore registries issue certificates of incorporation; DET issues mainland trade licence and commercial register details. Sources: investindubai.gov.ae, difc.com, adgm.com
+- The UAE is not a party to the Hague Apostille Convention; documents for abroad go through MOFA attestation and embassy legalisation. Sources: hcch.net status table, mofa.gov.ae
+
+General Trading License in Dubai (/2026/12/20/general-trading-license-dubai/):
+- Regulated goods still need approvals (Dubai Municipality food/cosmetics, TDRA type approval, MoIAT conformity). Sources: dm.gov.ae, tdra.gov.ae, moiat.gov.ae
+- Importers register with Dubai Customs; certificates of origin via Dubai Chamber. Sources: dubaicustoms.gov.ae
+
+Visa Cancellation in Dubai (/2026/12/22/visa-cancellation-dubai/):
+- Order: MOHRE work permit cancellation, then GDRFA Dubai / ICP residence cancellation. Sources: mohre.gov.ae, gdrfad.gov.ae, icp.gov.ae
+- Final dues within 14 days of contract end; gratuity 21 days' basic wage per year for first 5 years, 30 days after, capped at two years' wages, 1 year minimum service. Source: Federal Decree-Law 33 of 2021 via u.ae
+- Grace period varies by visa category (30 to 180 days); check own record in ICP/GDRFA apps. Sources: ICP, Gulf News
+
+Trade Name Reservation in Dubai (/2026/12/24/trade-name-reservation-dubai/):
+- DET reserves trade names for six months and can cancel names found too similar or non-compliant. Source: Gulf News citing DET
+- Trademarks registered with the Ministry of Economy and Tourism, valid ten years, renewable. Source: moec.gov.ae
+
+Business Setup in Abu Dhabi (/2026/12/25/business-setup-abu-dhabi/):
+- ADDED licenses mainland companies through TAMM; leases registered in Tawtheeq; visas via ICP; health insurance compulsory. Sources: tamm.abudhabi, added.gov.ae, icp.gov.ae
+
+Expanded scheduled posts (21, 23, 26, 28, 30 Dec, 2 Jan): added sections on approvals for regulated technical work (Civil Defence, DEWA, Dubai Municipality), offshore companies and UAE corporate tax (UAE-incorporated companies are resident persons; return within nine months of period end), TRN verification on the FTA website, post-licence running costs, Sharjah vs Dubai vs Abu Dhabi, and keeping establishment card details in line with the licence. Sources: tax.gov.ae, dcd.gov.ae, dewa.gov.ae, dm.gov.ae
