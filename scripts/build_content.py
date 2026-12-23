@@ -337,6 +337,13 @@ for a in out['archives']:
     nt=f"{a['name']} Articles{SUFFIX}"
     if a['title']!=nt:
         changes.append((a['path'],'title',a['title'],nt,'Archive title no longer copies the service page title (audit F-08, Dec 2026)')); a['title']=nt
+# WordPress left non-breaking spaces in page text; they stop lines wrapping on phones
+def _sp(x):
+    if isinstance(x,str): return x.replace('\u00a0',' ').replace('&nbsp;',' ')
+    if isinstance(x,list): return [_sp(y) for y in x]
+    if isinstance(x,dict): return {k:_sp(v) for k,v in x.items()}
+    return x
+for _p in out['pages']: _p['sections']=_sp(_p['sections'])
 json.dump(out,open(os.path.join(R,'content/site-content.json'),'w',encoding='utf-8'),ensure_ascii=False,indent=1)
 w=csv.writer(open(os.path.join(R,'reports/seo-changes.csv'),'w',newline='',encoding='utf-8')); w.writerow(['path','field','old_value','new_value','why']); w.writerows(changes)
 w=csv.writer(open(os.path.join(R,'reports/price-notes.csv'),'w',newline='',encoding='utf-8')); w.writerow(['path','price_shown_on_new_page','all_amounts_found_on_old_page']); w.writerows(prices)
