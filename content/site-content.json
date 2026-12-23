@@ -3339,21 +3339,496 @@
    "title": "Family / Dependents Visa - Pro Services in Dubai",
    "description": "Family visa in Dubai for your spouse, children or parents: sponsor requirements, documents and application handled by ProService.ae. Ask us on WhatsApp.",
    "canonical": "/family-dependents-visa/",
-   "summary": "Both, employers and employees with valid UAE residence visas can sponsor residence visas for their families.",
+   "summary": "Bring your husband, wife, children or parents to live with you in the UAE. We check the conditions, prepare the documents and follow the application.",
    "price": null,
    "time": null,
    "sections": [
     {
-     "heading": "Family / Dependents Visa services",
+     "heading": "Family visa in short",
      "blocks": [
       {
        "t": "p",
-       "html": "Unlike before, employees can sponsor their families regardless of their job titles if they earn a minimum salary of AED 4,000 or AED 3,000 plus accommodation. Clearing medical fitness examination applies to all newcomers who have completed the age of 18."
+       "html": "A family visa lets a UAE resident bring close family members to live in the country. The resident is the sponsor, and the family member is the dependent. According to the UAE government portal, the sponsor needs a valid residence visa and a salary of at least AED 4,000, or AED 3,000 plus accommodation. The job title no longer matters."
+      },
+      {
+       "t": "p",
+       "html": "In Dubai the application goes to GDRFA Dubai. In the other emirates it goes through ICP."
+      }
+     ]
+    },
+    {
+     "heading": "Who can you sponsor?",
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         "Family member",
+         "Main rule"
+        ],
+        [
+         "Wife or husband",
+         "An attested marriage certificate, in Arabic or legally translated into Arabic"
+        ],
+        [
+         "Daughters",
+         "Unmarried, at any age"
+        ],
+        [
+         "Sons",
+         "Until the age of 25"
+        ],
+        [
+         "Children of determination",
+         "No age limit"
+        ],
+        [
+         "Newborn baby",
+         "Apply within 120 days of birth to avoid fines"
+        ],
+        [
+         "Stepchildren",
+         "Written no objection from the other biological parent and a deposit; one-year visa"
+        ],
+        [
+         "Parents",
+         "Special conditions; one-year visa"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Brothers, sisters and other relatives are not part of the normal family visa. Ask us about a visit visa or another route for them."
+      }
+     ]
+    },
+    {
+     "heading": "What the sponsor must have",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "A UAE residence visa that is valid for long enough",
+        "The minimum salary, shown on a salary certificate or contract",
+        "A home with a registered tenancy contract. In Dubai this means <a href=\"/ejari/\">Ejari</a>",
+        "Health insurance for each family member",
+        "Certificates that prove the family relationship"
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Business owners and investors do not have a normal salary certificate. They usually show company documents and bank statements instead. Tell us how you earn your income, and we will confirm what the authority accepts in your case."
+      }
+     ]
+    },
+    {
+     "heading": "Documents usually needed",
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         "Document",
+         "For whom"
+        ],
+        [
+         "Passport copy and photo",
+         "Sponsor and each dependent"
+        ],
+        [
+         "Residence visa and Emirates ID",
+         "Sponsor"
+        ],
+        [
+         "Employment contract and salary certificate",
+         "Sponsor"
+        ],
+        [
+         "Registered tenancy contract",
+         "Sponsor"
+        ],
+        [
+         "Attested marriage certificate",
+         "Husband or wife, and often children"
+        ],
+        [
+         "Attested birth certificate",
+         "Children"
+        ],
+        [
+         "Medical fitness result",
+         "Dependents aged 18 and over"
+        ],
+        [
+         "Health insurance",
+         "Each dependent"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "html": "The authority can ask for more in a special case, for example when parents are divorced or a child has a different family name."
+      }
+     ]
+    },
+    {
+     "heading": "Attest your certificates first",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Marriage and birth certificates cause more delay than anything else, because the work starts in the country that issued them. Usually the certificate is attested there, then by the UAE embassy where this applies, and then by the Ministry of Foreign Affairs in the UAE. After that, a certified translator prepares the Arabic version."
+      },
+      {
+       "t": "p",
+       "html": "Check the spelling of every name before you send the original. If the father's name on a birth certificate is different from the name in his passport, correct it or get a supporting document first."
+      }
+     ]
+    },
+    {
+     "heading": "Steps to get a family visa",
+     "blocks": [
+      {
+       "t": "ol",
+       "items": [
+        "We check your salary, visa dates, tenancy and certificates.",
+        "We apply for an entry permit, if the family member is outside the UAE.",
+        "The family member enters the country, or changes status if already here.",
+        "Dependents aged 18 and over do the medical test.",
+        "We apply for the Emirates ID and book biometrics, where they are needed.",
+        "You arrange the health insurance.",
+        "The residence visa is issued and linked to the Emirates ID."
+       ]
+      },
+      {
+       "t": "p",
+       "html": "The government portal gives the sponsor 60 days to apply for the residence visa after a dependent enters on an entry permit. Do not leave this to the last week, because the medical test and insurance also need time."
+      }
+     ]
+    },
+    {
+     "heading": "Sponsoring your parents",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Parents have stricter rules than a wife or child:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "Both parents are normally sponsored together. If one has died or they are divorced, you need official proof",
+        "You must show that you are their only support",
+        "A deposit is required for each parent",
+        "Each parent needs medical insurance, renewed every year",
+        "The visa is given for one year, even if your own visa is longer",
+        "The required salary is higher, and Dubai also looks at the size of the home"
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Salary conditions for parents are different between emirates and can change. We confirm the present condition with the authority before you pay for attestation."
+      }
+     ]
+    },
+    {
+     "heading": "Can a wife or mother be the sponsor?",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "A woman who works in the UAE can apply to sponsor her family, but the authority may ask for a higher salary or extra documents than it asks from a father. The government portal says that a mother can sponsor her children in special cases approved by ICP. Because each case is reviewed, send us the salary certificate and the family situation before you book flights."
+      }
+     ]
+    },
+    {
+     "heading": "When a baby is born in the UAE",
+     "blocks": [
+      {
+       "t": "ol",
+       "items": [
+        "Get the birth certificate from the hospital or health authority.",
+        "Apply for the baby's passport at your embassy or consulate.",
+        "Add the baby to a health insurance policy.",
+        "Apply for the residence visa and Emirates ID."
+       ]
+      },
+      {
+       "t": "p",
+       "html": "The limit is 120 days from birth. Embassy passports can take several weeks, so start in the first days and keep the receipts."
+      }
+     ]
+    },
+    {
+     "heading": "If the sponsor changes job or loses the visa",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Family visas are linked to the sponsor's visa. If the sponsor's visa is cancelled, the family visas must be cancelled too. The UAE government portal states that dependents have six months from the expiry or cancellation to get a new permit."
+      },
+      {
+       "t": "p",
+       "html": "If you change employer, plan the order: ask the new company about its dates, keep the family's passports valid and tell us before the old visa is cancelled. In some cases the family file can be put on hold while your new visa is issued, so nobody has to leave."
+      }
+     ]
+    },
+    {
+     "heading": "Family visa or visit visa?",
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         "Point",
+         "Family residence visa",
+         "Visit visa"
+        ],
+        [
+         "Purpose",
+         "Living in the UAE",
+         "A short stay"
+        ],
+        [
+         "Emirates ID",
+         "Yes",
+         "No"
+        ],
+        [
+         "School and bank account",
+         "Easier with residence",
+         "Usually not possible"
+        ],
+        [
+         "Salary condition",
+         "Yes",
+         "Depends on who applies"
+        ],
+        [
+         "Best for",
+         "Husband, wife, children, parents",
+         "Relatives who come for a holiday"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "html": "For a short visit, see our <a href=\"/toursit-visa/\">UAE tourist visa</a> page. For help at home, see the <a href=\"/housemaid-visa/\">housemaid visa</a>."
+      }
+     ]
+    },
+    {
+     "heading": "Can family members work?",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "A dependent can live and study in the UAE. To work, the person needs a work permit from the employer. The family visa can often stay with the husband, wife or parent. The employer's steps are on our <a href=\"/employment-visa/\">employment visa</a> page. A son who is close to 25 should plan his own work, study or other visa early."
+      }
+     ]
+    },
+    {
+     "heading": "Common reasons for delay or refusal",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "The marriage certificate is not attested or not translated",
+        "The tenancy contract is in another person's name",
+        "The salary on the contract is lower than the condition",
+        "The sponsor's visa or passport expires soon",
+        "The dependent has an old fine or overstay",
+        "The 60-day or 120-day limit was missed"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Example: a wife and two children",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "This example shows the planning, not a real client. Bilal works in Deira and earns AED 6,500. His wife, a daughter aged 9 and a son aged 4 live in Pakistan. His first problem is not the salary but the tenancy: he shares a flat and the contract is in a friend's name."
+      },
+      {
+       "t": "p",
+       "html": "He rents a one-bedroom flat, registers the Ejari and attests the marriage and two birth certificates at the same time. The three entry permits are then submitted together. His wife does the medical test after arrival, while the children do not need it because they are under 18. The family finishes everything well inside the 60 days."
+      }
+     ]
+    },
+    {
+     "heading": "What ProService.ae does for you",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "Checks the sponsor conditions before you spend money",
+        "Guides you on attestation and legal translation",
+        "Prepares the entry permits or change of status",
+        "Books the medical test and biometrics",
+        "Follows the residence visas and Emirates IDs",
+        "Reminds you before the family's visas expire"
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Send your visa copy, salary certificate and certificates on <a href=\"https://wa.me/971529086662\">WhatsApp +971 52 908 6662</a> and we will tell you what is missing."
+      }
+     ]
+    },
+    {
+     "heading": "How to prove your salary",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "The salary must be clear and the same in every paper. If the contract says one amount and the bank statement shows another, expect a question. Before you apply, compare:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "The labour contract registered with MOHRE or your free zone",
+        "The salary certificate from your employer, with a recent date",
+        "The bank statements that show the salary arriving",
+        "The accommodation benefit, if you use the AED 3,000 plus accommodation rule"
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Commission, tips and a second job may not be counted. If your salary went up recently, ask the company to update the contract first."
+      }
+     ]
+    },
+    {
+     "heading": "Finding the right home first",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "The tenancy contract is a condition, so choose the home before you apply, not after your family lands. The contract should be in the sponsor's name and registered. If the company gives you accommodation, ask for a letter and a copy of the company's lease. If you live with a relative, ask us before you apply, because the authority may want extra papers from the person named on the contract. Also check how many people the building and landlord allow in the flat."
+      }
+     ]
+    },
+    {
+     "heading": "Bring everyone together or in two steps?",
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         "Plan",
+         "Good when",
+         "Think about"
+        ],
+        [
+         "Everyone at once",
+         "Certificates are ready and the home is large enough",
+         "More costs in the same month"
+        ],
+        [
+         "Husband or wife first",
+         "Children must finish the school year",
+         "Children need a second application"
+        ],
+        [
+         "Visit first, residence later",
+         "You want to see if the family likes life here",
+         "Visit visa dates and change of status"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "html": "School places can fill early in popular areas. Ask the school about its admission dates and the papers it needs, such as the last school report and transfer certificate. A residence visa that is still in process may be accepted by some schools for a short time, but ask for this in writing."
+      }
+     ]
+    },
+    {
+     "heading": "Renewing the family's visas",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "Renew the sponsor's visa first, because the others depend on it",
+        "Check each passport: six months of validity is the usual minimum",
+        "Renew the health insurance before the visa application",
+        "Update the tenancy contract if it has expired",
+        "Book a medical test for anyone who has turned 18",
+        "Check the age of sons who are close to 25"
+       ]
+      },
+      {
+       "t": "p",
+       "html": "We keep the whole family in one list, so that one expired passport does not surprise you a week before a holiday."
+      }
+     ]
+    },
+    {
+     "heading": "Travelling while the visa is in process",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Do not book travel for a family member between the entry permit and the residence visa without asking first. Leaving the country in the middle of the process can stop the application, and you may have to start again. If there is an emergency, tell us the date and destination before the ticket is bought. A resident who will stay outside the UAE for a long time should also check the return rules before leaving."
+      }
+     ]
+    },
+    {
+     "heading": "Which emirate handles your application?",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "It normally follows the sponsor's own visa. If your residence was issued in Dubai, the family file is with GDRFA Dubai, even if you rent a home in Sharjah. If your visa is from another emirate, the file goes through ICP. Tell us both places, because the tenancy paper is different in each emirate."
+      }
+     ]
+    },
+    {
+     "heading": "Key takeaways",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "The basic salary condition is AED 4,000, or AED 3,000 plus accommodation.",
+        "Attest marriage and birth certificates before anything else.",
+        "Apply within 60 days of entry, or 120 days of a birth.",
+        "Sons can be sponsored until 25 and unmarried daughters at any age.",
+        "Parents have special rules and a one-year visa."
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Frequently asked questions",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "<strong>How long is a family visa valid?</strong> It normally follows the sponsor's visa. Visas for parents and stepchildren are given for one year at a time."
+      },
+      {
+       "t": "p",
+       "html": "<strong>Do children need a medical test?</strong> Dependents aged 18 and over need it. Younger children normally do not."
+      },
+      {
+       "t": "p",
+       "html": "<strong>Can I sponsor my family if I share a room?</strong> You need suitable housing with a registered tenancy contract. A shared bed space is normally not enough."
+      },
+      {
+       "t": "p",
+       "html": "<strong>Can I apply while my family is on a visit visa?</strong> A change of status inside the UAE is often possible. We check the visit visa dates first."
+      },
+      {
+       "t": "p",
+       "html": "<strong>Can I sponsor my brother or sister?</strong> Not on the normal family visa. Ask us about other visas."
+      },
+      {
+       "t": "p",
+       "html": "<strong>What happens if I forget to renew?</strong> The sponsor can be fined. Start the renewal before the expiry date."
+      }
+     ]
+    },
+    {
+     "heading": "Official sources",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "<a href=\"https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-family-members\" rel=\"noopener\">UAE government portal: residence visa for family members</a> · <a href=\"https://www.gdrfad.gov.ae\" rel=\"noopener\">GDRFA Dubai</a> · <a href=\"https://icp.gov.ae\" rel=\"noopener\">ICP</a>. Checked on 23 December 2026. Conditions can change, so we confirm them again for each application."
       }
      ]
     }
    ],
-   "modified": "2023-02-20",
+   "modified": "2026-12-23",
    "needsContent": false
   },
   {
@@ -3666,6 +4141,231 @@
      ]
     },
     {
+     "heading": "Permit and visa: two different things",
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         "Point",
+         "Freelance permit",
+         "Residence visa"
+        ],
+        [
+         "What it allows",
+         "Working for yourself",
+         "Living in the UAE"
+        ],
+        [
+         "Who issues it",
+         "MOHRE or a free zone",
+         "GDRFA Dubai or ICP"
+        ],
+        [
+         "Do you need both?",
+         "Yes, to work independently",
+         "Yes, if you do not already have another residence visa"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Someone who lives on a husband's or wife's visa may only need the permission to work. Someone who comes from abroad normally needs both. This is the first thing we check, because it can save you a full visa application."
+      }
+     ]
+    },
+    {
+     "heading": "Green Visa conditions for freelancers",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "ICP and GDRFA Dubai publish these conditions for the five-year green residence for self-employed people:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "A freelance or self-employment permit from MOHRE",
+        "A bachelor's degree, a specialised diploma or an equal qualification",
+        "Yearly self-employment income of at least AED 360,000 in the last two years, or proof that you can support yourself during your stay"
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Prepare bank statements, invoices and contracts that show the same income. If the numbers do not agree, explain the difference before you apply. Our <a href=\"/green-visa/\">Green Visa</a> page covers the other groups, such as skilled employees and investors."
+      }
+     ]
+    },
+    {
+     "heading": "How to choose a free zone permit",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Do not compare only the first price. Ask each free zone, or ask us, these questions:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "Is my exact activity on the list?",
+        "How many activities can I put on one permit?",
+        "Is the residence visa included or separate?",
+        "Do I need an establishment card?",
+        "Can I sponsor my family?",
+        "What does the second year cost?",
+        "How do I cancel if my plans change?"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "A simple contract for each client",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "A short written agreement protects both sides. It should include:"
+      },
+      {
+       "t": "ol",
+       "items": [
+        "The names and addresses of both sides",
+        "The exact work and the delivery date",
+        "The price, payment dates and currency",
+        "How many corrections are included",
+        "Who owns the work after payment",
+        "How either side can end the agreement"
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Ask for part of the payment before a large project. Many new freelancers have a visa problem that started as a cash problem."
+      }
+     ]
+    },
+    {
+     "heading": "Tax for freelancers",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "The Ministry of Finance says that an individual's business income comes under corporate tax only when the total business turnover is more than AED 1 million in a calendar year. Turnover means all business sales before expenses. Salary, personal investment income and real estate investment income are not counted."
+      },
+      {
+       "t": "p",
+       "html": "VAT has its own limits and rules. See our <a href=\"/vat-services/\">VAT services</a> page, and ask a tax adviser if you are close to a limit. We are not tax advisers, but we can help with the registration documents."
+      }
+     ]
+    },
+    {
+     "heading": "If you are leaving a job to freelance",
+     "blocks": [
+      {
+       "t": "ol",
+       "items": [
+        "Read your contract for the notice period and any non-compete clause.",
+        "Get the approval route clear before you resign.",
+        "Ask when the company will cancel your visa.",
+        "Plan the new application inside the allowed stay after cancellation.",
+        "Keep your health insurance active without a gap.",
+        "Do not take your employer's client list with you."
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Mistakes that cost freelancers time and money",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "Believing that a freelance permit covers every kind of work",
+        "Buying a visa from someone who offers a job title without a real job",
+        "Working for clients before the permit is issued",
+        "Using a company name on invoices without a company license",
+        "Forgetting the renewal date of the permit",
+        "Leaving the UAE for good without cancelling"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Example: a video editor in Sharjah",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "This example shows how we compare routes and is not a real client. Sana lives in Sharjah on her husband's visa and edits videos for three companies. She asks for a freelance visa. In fact, she already has a residence visa, so the first question is which permit allows her to work while she stays on the family file."
+      },
+      {
+       "t": "p",
+       "html": "Two years later her income is higher and she wants her own residence. She now has a degree, two years of invoices and matching bank statements, so she can check the Green Visa. If she had kept no records, the same step would be much harder."
+      }
+     ]
+    },
+    {
+     "heading": "Opening a bank account as a freelancer",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Banks want to understand irregular income. Take your permit, visa, Emirates ID, two or three client contracts, recent invoices and a short description of your work. Ask whether the account has a minimum balance and whether you may receive business payments in it. Keep business money and family money apart, even when both are yours. It makes tax records, visa renewals and loan questions much easier."
+      }
+     ]
+    },
+    {
+     "heading": "Your freelance year in one table",
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         "When",
+         "What to do"
+        ],
+        [
+         "Every week",
+         "Send invoices and save signed agreements"
+        ],
+        [
+         "Every month",
+         "Compare invoices with the bank statement"
+        ],
+        [
+         "Every three months",
+         "Add up your turnover and check the tax and VAT limits"
+        ],
+        [
+         "60 days before expiry",
+         "Start the permit, insurance and visa renewal"
+        ],
+        [
+         "Once a year",
+         "Review if a Green Visa or company license is now better"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Working with clients outside the UAE",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Many freelancers live in Dubai and work for clients in Europe, Asia or America. The permit still has to match your activity. Agree the currency and who pays the bank charges, write the client's full address on the invoice, and save the payment record. Check also if the client's country asks for a tax form before it pays you."
+      }
+     ]
+    },
+    {
+     "heading": "Key takeaways",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "You need permission to work and permission to live here.",
+        "Free zone permits suit many beginners.",
+        "The Green Visa needs a MOHRE permit, a qualification and proof of income or funds.",
+        "Keep contracts, invoices and bank statements from the first month.",
+        "Check the second-year cost before you choose."
+       ]
+      }
+     ]
+    },
+    {
      "heading": "Frequently asked questions",
      "blocks": [
       {
@@ -3695,12 +4395,12 @@
      "blocks": [
       {
        "t": "p",
-       "html": "<a href=\"https://icp.gov.ae/en/uae-green-residency\" rel=\"noopener\">ICP: Green Residence</a> · <a href=\"https://www.gdrfad.gov.ae/en/node/13904\" rel=\"noopener\">GDRFA Dubai: Issuance of a green visa</a> · <a href=\"https://www.mohre.gov.ae\" rel=\"noopener\">MOHRE</a>. Rules checked on 18 December 2026; they can change, so we confirm them again for each application."
+       "html": "<a href=\"https://icp.gov.ae/en/uae-green-residency\" rel=\"noopener\">ICP: Green Residence</a> · <a href=\"https://gdrfad.gov.ae/en/node/13958\" rel=\"noopener\">GDRFA Dubai: green residence for self-employment</a> · <a href=\"https://www.mohre.gov.ae\" rel=\"noopener\">MOHRE</a> · <a href=\"https://mof.gov.ae/en/news/ministry-of-finance-announces-issuance-of-uae-cabinet-decision-on-treatment-of-natural-persons-undertaking-a-business-or-business-activity/\" rel=\"noopener\">Ministry of Finance: tax for individuals</a>. Checked on 23 December 2026; rules can change, so we confirm them again for each application."
       }
      ]
     }
    ],
-   "modified": "2026-12-18",
+   "modified": "2026-12-23",
    "needsContent": false
   },
   {
@@ -11688,9 +12388,450 @@
        ]
       }
      ]
+    },
+    {
+     "heading": "Trade license issuance in short",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "To get a new trade license in Dubai, you choose the activity and legal form, reserve a trade name, receive the initial approval, sign the company documents and the lease, collect any extra approvals, and pay the final voucher. For a mainland company the authority is the Dubai Department of Economy and Tourism (DET). A free zone company gets its license from the free zone."
+      },
+      {
+       "t": "p",
+       "html": "The government portal says that the payment voucher must be paid within 30 days. After that the application is cancelled, so have the money ready before the last step."
+      }
+     ]
+    },
+    {
+     "heading": "Which license type do you need?",
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         "Type",
+         "What it covers",
+         "Examples"
+        ],
+        [
+         "Commercial",
+         "Buying and selling goods",
+         "Trading, shop, import and export"
+        ],
+        [
+         "Professional",
+         "Services based on skill",
+         "Consultancy, design, maintenance"
+        ],
+        [
+         "Industrial",
+         "Making or processing products",
+         "Workshop, food production"
+        ],
+        [
+         "Tourism",
+         "Travel and stays",
+         "Travel agency, holiday homes"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "html": "You do not choose the type yourself. DET gives it according to the activity. If your activity needs no outside approval, the <a href=\"/instant-license/\">instant license</a> can be a quicker start. If you sell from home or on social media, compare the <a href=\"/e-trader-license/\">e-trader license</a>."
+      }
+     ]
+    },
+    {
+     "heading": "How to choose the activity",
+     "blocks": [
+      {
+       "t": "ol",
+       "items": [
+        "Write one sentence about what the customer pays you for.",
+        "List the extra things you may sell in the first year.",
+        "Find the official activity that matches each one.",
+        "Check which ones need approval from another authority.",
+        "Remove activities that you will not use soon."
+       ]
+      },
+      {
+       "t": "p",
+       "html": "The activity name on the license appears on contracts, bank forms and visa files. A wrong activity can stop a bank account or a client contract even when the license is valid."
+      }
+     ]
+    },
+    {
+     "heading": "Trade name rules",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "The UAE government portal lists these rules for a trade name:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "It ends with the short form of the company type, such as LLC or EST",
+        "It fits the business activity and the legal status",
+        "It is not already registered",
+        "It does not go against public morals or public order",
+        "It does not use the name of a religion or a government authority",
+        "It does not use the name or logo of an outside organisation"
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Prepare three names. Check the website address and social media names at the same time, because changing a name later means a new sign, bank update and license amendment."
+      }
+     ]
+    },
+    {
+     "heading": "Which legal form fits you?",
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         "Legal form",
+         "Good for",
+         "Remember"
+        ],
+        [
+         "LLC",
+         "Trading and services with one or more owners",
+         "Needs a Memorandum of Association"
+        ],
+        [
+         "Sole establishment",
+         "One person, often a professional service",
+         "The owner is responsible for the debts"
+        ],
+        [
+         "Civil company",
+         "Partners in one profession",
+         "The partners need the right qualifications"
+        ],
+        [
+         "Branch",
+         "A company that already exists",
+         "Needs attested papers of the parent company"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Some professional companies owned fully by foreigners may still need a local service agent agreement. This agent does not own shares. We confirm the current rule for your legal form before anything is signed."
+      }
+     ]
+    },
+    {
+     "heading": "Memorandum of Association: what to read before you sign",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "Names and shares of all owners",
+        "Who the manager is and what the manager can sign alone",
+        "How profit and loss are divided",
+        "What happens if an owner wants to sell",
+        "The activities, which must match the license"
+       ]
+      },
+      {
+       "t": "p",
+       "html": "The document is signed before a notary or through the approved online process. If you do not read Arabic, read the English version carefully and ask questions first. A few minutes here can prevent a dispute that takes years."
+      }
+     ]
+    },
+    {
+     "heading": "Before you pay for an office",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Your activity can decide where you may work. A trading office, a restaurant and a workshop need different places. Check these points before you give a cheque to the landlord:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "Is this activity allowed in the building?",
+        "Is the lease in the company's name, or can it be changed to it?",
+        "Can the lease be registered with Ejari?",
+        "How many visas does the space support?",
+        "Do you need approval for a sign, kitchen or storage?",
+        "What happens if the license is refused?"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Foreign owners: approval comes first",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "According to the government portal, foreign investors need an approval from the residency authority before the initial approval. In Dubai this check is with GDRFA. It is usually part of the same process, but it needs clear passport and visa copies. If you hold a visa from another employer, ask about a no objection letter before you apply."
+      }
+     ]
+    },
+    {
+     "heading": "Mainland or free zone license?",
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         "Point",
+         "Mainland",
+         "Free zone"
+        ],
+        [
+         "Authority",
+         "DET",
+         "The free zone authority"
+        ],
+        [
+         "Local customers",
+         "You can sell across the UAE",
+         "Rules depend on the activity and free zone"
+        ],
+        [
+         "Office",
+         "Lease with Ejari",
+         "Desk or office in the free zone"
+        ],
+        [
+         "Good for",
+         "Shops, contractors, local services",
+         "Online, export and consulting businesses"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "html": "If you have not decided, read <a href=\"/business-setup/\">business setup in Dubai</a> first. That page compares the choices in detail."
+      }
+     ]
+    },
+    {
+     "heading": "How long does it take?",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "There is no single answer. A simple service activity with a ready office can be fast. A clinic, food business or transport company needs more checks. The usual reasons for waiting are:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "The trade name was refused",
+        "The owner's passport copy is unclear",
+        "The lease is not registered",
+        "Another authority wants to inspect the place",
+        "A foreign parent company has papers that are not attested"
+       ]
+      },
+      {
+       "t": "p",
+       "html": "We give you a list of your own steps on the first day, so you can see what depends on you and what depends on the authority."
+      }
+     ]
+    },
+    {
+     "heading": "The first month after the license",
+     "blocks": [
+      {
+       "t": "ol",
+       "items": [
+        "Check every word on the license, in Arabic and English.",
+        "Apply for the establishment card.",
+        "Apply for the owner's visa and the first employee visas.",
+        "Open the business bank account.",
+        "Register for corporate tax. The Federal Tax Authority gives a new company three months from the date it was formed.",
+        "Start invoices and bookkeeping from the first sale.",
+        "Put the renewal date in your calendar."
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Mistakes we see with new licenses",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "Starting work after the initial approval, before the license is issued",
+        "Choosing \"general\" activities that do not cover the real service",
+        "Signing a lease in a building that does not allow the activity",
+        "Letting the payment voucher expire",
+        "Using one partner's private phone and email for every login",
+        "Forgetting that a second activity may need its own approval"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Example: an interior design studio",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "This example explains the order of work and is not a real client. Two designers want to open a studio in Al Quoz. They first ask for a trading license, because they plan to sell furniture. When they describe the work, it is clear that most income will come from design."
+      },
+      {
+       "t": "p",
+       "html": "They choose a design activity and leave furniture trading for the second year. The first trade name is refused because it is already registered, but the second is accepted. They ask the landlord about the activity before signing, register the lease, sign the memorandum and pay the voucher in the same week. They can then apply for the establishment card without waiting."
+      }
+     ]
+    },
+    {
+     "heading": "A document checklist you can use today",
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         "Prepare",
+         "Tip"
+        ],
+        [
+         "Passport copies of all owners and the manager",
+         "Colour scans with every corner visible"
+        ],
+        [
+         "UAE visa and Emirates ID, for residents",
+         "Check that they are not close to expiry"
+        ],
+        [
+         "Three trade names",
+         "Write them in English and Arabic, if you can"
+        ],
+        [
+         "Short business description",
+         "Two or three sentences in plain words"
+        ],
+        [
+         "Qualification certificates",
+         "Needed for some professional activities"
+        ],
+        [
+         "Parent company papers",
+         "Attested and translated, for a branch or a company owner"
+        ],
+        [
+         "Lease or office offer",
+         "Do not sign it until the activity is checked"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Who can be the manager?",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "The manager is the person who acts for the company in daily work. An owner can be the manager, or the owners can appoint another person. Choose someone who is easy to reach, because banks and government departments will contact this person. Decide in writing what the manager may sign alone, for example cheques, leases and visa applications. If the manager leaves, the license and bank papers must be updated, so do not use a friend's name only to finish the application quickly."
+      }
+     ]
+    },
+    {
+     "heading": "What ProService.ae needs from you, and what we do",
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         "You",
+         "Our team"
+        ],
+        [
+         "Describe the business and choose the owners",
+         "Match activities, license type and legal form"
+        ],
+        [
+         "Approve the name and company documents",
+         "Reserve the name and prepare the application"
+        ],
+        [
+         "Choose the office",
+         "Check the lease and register Ejari"
+        ],
+        [
+         "Pay the government vouchers on time",
+         "Follow the approvals and send each receipt"
+        ],
+        [
+         "Attend signatures and biometrics",
+         "Book the appointments and prepare the papers"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Send your business idea on <a href=\"https://wa.me/971529086662\">WhatsApp +971 52 908 6662</a>. We reply with the possible activities, the approvals to expect and a written quote."
+      }
+     ]
+    },
+    {
+     "heading": "How to check that a license is real",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Before you work with a partner or supplier, look up the company on the official DET or Invest in Dubai search. Compare the name, license number, activities and expiry date with the copy you received. Clients will do the same with your license, so keep your public details correct."
+      }
+     ]
+    },
+    {
+     "heading": "Key takeaways",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "The activity decides the license type and the approvals.",
+        "The initial approval does not allow you to trade.",
+        "Check the building before you sign the lease.",
+        "Pay the final voucher within 30 days.",
+        "Register for corporate tax within three months."
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Frequently asked questions",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "<strong>Can I get a license without an office?</strong> A mainland company needs a business address. A few options, such as the instant license, can start with less in the first year. We check what your activity allows."
+      },
+      {
+       "t": "p",
+       "html": "<strong>Can one license have several activities?</strong> Yes, when the activities can be combined. Some need separate approvals or a separate license."
+      },
+      {
+       "t": "p",
+       "html": "<strong>Do I need to be in Dubai?</strong> Many steps are online or can be done with a power of attorney. You must come for the medical test and biometrics if you want a residence visa."
+      },
+      {
+       "t": "p",
+       "html": "<strong>Can I change the activity later?</strong> Yes, through a <a href=\"/amendment-of-trade-license/\">license amendment</a>."
+      },
+      {
+       "t": "p",
+       "html": "<strong>Is the initial approval enough to open a bank account?</strong> Normally no. The bank asks for the issued license and company documents."
+      },
+      {
+       "t": "p",
+       "html": "<strong>How much does a license cost?</strong> It depends on the activity, legal form, office and approvals. We send a written quote that shows government fees separately."
+      }
+     ]
+    },
+    {
+     "heading": "Official sources",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "<a href=\"https://u.ae/en/information-and-services/business/Doing-business/doing-business-on-the-mainland/steps-to-start-a-business-on-the-mainland\" rel=\"noopener\">UAE government portal: steps to start a business on the mainland</a> · <a href=\"https://dubaidet.gov.ae/en/licences-and-permits/business-licensing\" rel=\"noopener\">DET: business licensing</a> · <a href=\"https://tax.gov.ae\" rel=\"noopener\">Federal Tax Authority</a>. Checked on 23 December 2026."
+      }
+     ]
     }
    ],
-   "modified": "2023-02-20",
+   "modified": "2026-12-23",
    "needsContent": false
   },
   {
@@ -12401,6 +13542,292 @@
      ]
     },
     {
+     "heading": "Three ways to renew a mainland license",
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         "Way",
+         "Best for",
+         "What you need"
+        ],
+        [
+         "SMS to 6969",
+         "A simple renewal with no changes and no outside approvals",
+         "The license number and the registered mobile number"
+        ],
+        [
+         "Invest in Dubai",
+         "Most renewals",
+         "UAE Pass and a valid Ejari"
+        ],
+        [
+         "Service centre or PRO",
+         "Changes, expired documents or several approvals",
+         "Company papers and authorisation"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Dubai Economy introduced the SMS service so that owners can request the renewal in one step and receive a payment voucher. If the lease, an approval or a fine is a problem, the simple route will not finish the renewal and the problem must be solved first."
+      }
+     ]
+    },
+    {
+     "heading": "Is there a grace period?",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Many websites say that Dubai gives 30 days after the expiry date. We did not find an official DET page that promises this, and guides disagree about when fines begin. Our advice is simple: treat the date on the license as your last day."
+      },
+      {
+       "t": "p",
+       "html": "Even when a fine has not started, an expired license can already stop a visa, a tender or a bank request."
+      }
+     ]
+    },
+    {
+     "heading": "A 60-day renewal plan",
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         "Time before expiry",
+         "What to do"
+        ],
+        [
+         "60 days",
+         "Check the lease end date and talk to the landlord"
+        ],
+        [
+         "45 days",
+         "Renew outside approvals, such as municipality or health"
+        ],
+        [
+         "30 days",
+         "Check fines, manager details and activities; start the renewal"
+        ],
+        [
+         "15 days",
+         "Pay the voucher and download the license"
+        ],
+        [
+         "After renewal",
+         "Update the bank, establishment card and important clients"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Put these dates in a shared calendar, not on one person's phone."
+      }
+     ]
+    },
+    {
+     "heading": "Ejari and renewal: how they work together",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "The lease must be valid and in the correct company name. If the <a href=\"/ejari/\">Ejari</a> ends one month after the license, ask whether it will be accepted for the new license year or should be renewed first. If you are moving, register the new lease and change the address before or together with the renewal."
+      },
+      {
+       "t": "p",
+       "html": "Do not sign a new office only to renew the license quickly. Compare the visa limit, permitted activity and yearly rent. Our <a href=\"/office-for-rent/\">office for rent</a> page can help."
+      }
+     ]
+    },
+    {
+     "heading": "Renew, freeze or cancel?",
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         "Your situation",
+         "Option to check"
+        ],
+        [
+         "The business is active",
+         "Renew on time"
+        ],
+        [
+         "You will stop for some months and start again",
+         "Freeze the license, if your case allows it"
+        ],
+        [
+         "You will not use the company again",
+         "Cancel it properly"
+        ],
+        [
+         "You want a different business",
+         "Change the activity, or open a new license"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Leaving a license to expire is not the same as closing the company. Duties and fines can continue. Read about <a href=\"/freezing-of-license/\">freezing a license</a> and <a href=\"/trade-license-liquidation-cancellation/\">license cancellation</a> before you decide."
+      }
+     ]
+    },
+    {
+     "heading": "If your license has already expired",
+     "blocks": [
+      {
+       "t": "ol",
+       "items": [
+        "Do not sign new contracts until you know the position.",
+        "Check the expiry date, fines and lease.",
+        "List staff visas that expire in the next 60 days.",
+        "Renew the lease and outside approvals first.",
+        "Submit the renewal and pay the fines shown on the system.",
+        "Update the establishment card and restart the waiting visa work."
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Send us the license number and a photo of the license on <a href=\"https://wa.me/971529086662\">WhatsApp +971 52 908 6662</a>. The sooner we see it, the fewer problems we usually have to solve."
+      }
+     ]
+    },
+    {
+     "heading": "Tax and ownership checks at renewal time",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "Corporate tax registration is finished and the return date is known",
+        "The VAT number is active, if the company needs one",
+        "The beneficial owner information is still correct",
+        "The accounts for the last year are complete",
+        "Employee salaries are paid through the correct system"
+       ]
+      },
+      {
+       "t": "p",
+       "html": "These are separate from the license, but renewal is a natural time to look at the whole company once a year."
+      }
+     ]
+    },
+    {
+     "heading": "Several licenses or branches",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "If you have a head office and branches, each one can have its own expiry date, lease and approvals. Make one table with the license number, expiry date, Ejari date, approval dates and person responsible. We use the same table for our clients and review it every month."
+      }
+     ]
+    },
+    {
+     "heading": "What the renewal cost depends on",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Government fees are not the same for every company. They depend on the license type, the number and kind of activities, the office rent and any approvals or fines. DET shows the amount in the payment voucher. We tell you our service charge separately, before the work begins, so you can see what goes to the government."
+      }
+     ]
+    },
+    {
+     "heading": "Questions to ask before you pay",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "Does the voucher show all current activities?",
+        "Is there a fine, and what is it for?",
+        "Do I still need every activity?",
+        "Is the office address correct?",
+        "Will the manager change this year?",
+        "Is any staff visa waiting for this renewal?"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Why other companies ask for your license",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "A valid license is not only for the government. Landlords, banks, suppliers, large clients and insurance companies often keep a copy in their files. When it expires, a client may hold your payment until the new copy arrives. Send the renewed license to these contacts in the same week, and update it on tender websites and online marketplaces where you sell."
+      }
+     ]
+    },
+    {
+     "heading": "Common mistakes at renewal",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "Renewing with an old address after the company has moved",
+        "Paying for activities that nobody uses",
+        "Forgetting an approval that expires in the middle of the year",
+        "Letting the former manager keep the government login",
+        "Waiting for a reminder message that goes to an old phone number",
+        "Thinking that a dormant company does not need to renew"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Example: a license that expired during a holiday",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "This example shows how one late step affects others and is not a real client. A small electronics shop has a license that ends in the second week of August. The owner is abroad and the reminder goes to a former employee. When he returns in September, the license and Ejari have both expired and two staff visas end within a month."
+      },
+      {
+       "t": "p",
+       "html": "The order of repair is important: first the lease and Ejari, then the license and any fines, then the establishment card and the two visas. The shop can solve it, but the owner spends three weeks on work that one message in June would have prevented."
+      }
+     ]
+    },
+    {
+     "heading": "What to send us for a renewal check",
+     "blocks": [
+      {
+       "t": "ol",
+       "items": [
+        "A copy of the current license.",
+        "The Ejari certificate.",
+        "Any approval from another authority.",
+        "The manager's Emirates ID and passport copy.",
+        "A note about any change you want this year."
+       ]
+      },
+      {
+       "t": "p",
+       "html": "We check these and tell you if the renewal is simple or needs preparation. If you can do it yourself by SMS, we will tell you that too."
+      }
+     ]
+    },
+    {
+     "heading": "When the manager or an owner is changing",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Tell us before the renewal starts. The change can need new signatures, an updated memorandum and a bank update, so it should not wait until the last week."
+      }
+     ]
+    },
+    {
+     "heading": "Key takeaways",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "Renew every year and start about 60 days before the expiry date.",
+        "Fix the Ejari and outside approvals first.",
+        "Do not depend on a grace period.",
+        "Make changes together with the renewal when possible.",
+        "If you do not need the company, cancel it properly."
+       ]
+      }
+     ]
+    },
+    {
      "heading": "Frequently asked questions",
      "blocks": [
       {
@@ -12426,12 +13853,12 @@
      "blocks": [
       {
        "t": "p",
-       "html": "<a href=\"https://www.dubaidet.gov.ae\" rel=\"noopener\">Department of Economy and Tourism</a> · <a href=\"https://investindubai.gov.ae\" rel=\"noopener\">Invest in Dubai</a>. Checked on 18 December 2026."
+       "html": "<a href=\"https://dubaidet.gov.ae/en/licences-and-permits/business-licensing\" rel=\"noopener\">DET: business licensing</a> · <a href=\"https://www.investindubai.gov.ae\" rel=\"noopener\">Invest in Dubai</a> · <a href=\"https://www.mediaoffice.ae/en/news/2021/feb/16-02/6464-licences-auto-renewed-in-january-2021says-dubai-economy\" rel=\"noopener\">Dubai Media Office: license renewal by SMS</a>. Checked on 23 December 2026."
       }
      ]
     }
    ],
-   "modified": "2026-12-18",
+   "modified": "2026-12-23",
    "needsContent": false
   },
   {

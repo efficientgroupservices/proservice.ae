@@ -205,3 +205,16 @@ No fee amounts are stated on any of these pages.
 - Employment visa: signed MOHRE offer attached to the permit application; fine for false information; probation at most six months; notice in probation 14 days (employer), one month (employee joining another UAE employer), 14 days (employee leaving the UAE); new employer may owe recruitment costs. Sources: u.ae
 - Employer pays recruitment, permit, visa and health insurance; insurance mandatory for private sector employees nationwide since 2025; MOHRE links some permits to insurance checks (July 2026 guide). Sources: mohre.gov.ae, WAM, Khaleej Times, Morgan Lewis
 - Approval bodies by activity (Dubai Municipality, DHA, KHDA, RTA, DLD/RERA): general guidance, confirmed per case.
+
+
+## 23 Dec 2026 (third batch): Family Visa, Trade License Issuance, Trade License Renewal, Freelance Visa
+
+No government fee amounts are stated. Salary and income conditions are stated because they are eligibility rules.
+
+- Family visa: salary AED 4,000, or AED 3,000 plus accommodation; daughters unmarried, sons until 25, no limit for children of determination; newborn 120 days; 60 days to apply after entry; medical test from 18; parents together, sole support, deposit, insurance, one-year visa; stepchildren NOC, deposit, one year; dependents' visas linked to sponsor; six months after expiry or cancellation. Source: u.ae
+- Higher salary for parents and home size in Dubai: Gulf News; u.ae archive. No amount stated. To confirm per case.
+- Trade license: trade name rules; initial approval does not allow trading; residency approval for foreign investors; voucher to be paid within 30 days; local service agent for some legal forms. Source: u.ae
+- Corporate tax registration within three months. Source: tax.gov.ae
+- Renewal: SMS to 6969. Source: mediaoffice.ae (2021), Gulf News. No official page found for a 30-day grace period; the page says so.
+- Freelance: Green residence conditions (MOHRE permit, qualification, AED 360,000 a year for two years or financial solvency). Sources: icp.gov.ae, gdrfad.gov.ae
+- Tax for individuals: only above AED 1 million turnover in a calendar year; wage, personal investment and real estate investment income excluded. Source: mof.gov.ae, Cabinet Decision 49 of 2023
