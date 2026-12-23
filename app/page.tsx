@@ -64,7 +64,7 @@ export default function Home() {
           </div>
           <div className="mt-10 grid gap-5 md:grid-cols-2">
             {serviceGroups.map((g) => (
-              <article key={g.title} className="rounded-2xl border border-line bg-white p-6 shadow-sm sm:p-7">
+              <article key={g.title} className="min-w-0 break-words rounded-2xl border border-line bg-white p-6 shadow-sm sm:p-7">
                 <div className="flex items-start gap-4">
                   <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-brand/10 text-brand"><Icon name={g.icon} className="h-6 w-6" /></span>
                   <div>

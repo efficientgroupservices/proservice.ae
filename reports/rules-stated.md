@@ -194,3 +194,14 @@ Payment Voucher (/trade-license-reduction-of-payment-voucher-new/):
 International Visa Services (/international-visa-services/):
 - Schengen: main destination rule, 6 months to 15 days before travel, decision in 15 days (up to 45), passport valid three months after leaving, medical insurance. Source: European Commission
 - UK Standard Visitor: apply up to three months before travel, decision usually within three weeks. Source: GOV.UK
+
+
+## 23 Dec 2026 (second batch): Job Seeker Visa, Business Setup, Employment Visa, PRO Services
+
+No fee amounts are stated on any of these pages.
+
+- Job seeker visa: skill level 1 to 3 or top 500 university graduate of the last two years; bachelor's degree; financial guarantee; one trip of 60, 90 or 120 days; no host or sponsor. Sources: u.ae, gdrfad.gov.ae (node 13886). That the guarantee is refundable: GDRFA lists a fee for "collection and return of the guarantee".
+- Business setup: corporate tax registration within three months for companies formed on or after 1 March 2024, free zones included. Source: tax.gov.ae (FTA public clarification)
+- Employment visa: signed MOHRE offer attached to the permit application; fine for false information; probation at most six months; notice in probation 14 days (employer), one month (employee joining another UAE employer), 14 days (employee leaving the UAE); new employer may owe recruitment costs. Sources: u.ae
+- Employer pays recruitment, permit, visa and health insurance; insurance mandatory for private sector employees nationwide since 2025; MOHRE links some permits to insurance checks (July 2026 guide). Sources: mohre.gov.ae, WAM, Khaleej Times, Morgan Lewis
+- Approval bodies by activity (Dubai Municipality, DHA, KHDA, RTA, DLD/RERA): general guidance, confirmed per case.

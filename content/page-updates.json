@@ -946,7 +946,7 @@
  },
  "/pro-services/": {
   "description": "PRO services in Dubai for companies: visas, work permits, Emirates ID, trade license renewals and amendments, handled by one team. Ask ProService.ae today.",
-  "modified": "2026-12-18",
+  "modified": "2026-12-23",
   "sections": [
    {
     "heading": "What a PRO does",
@@ -1203,6 +1203,277 @@
     ]
    },
    {
+    "heading": "PRO services in Dubai by company stage",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Stage",
+        "What usually needs a PRO"
+       ],
+       [
+        "Starting",
+        "Trade name, license, Ejari, establishment card, owner's visa"
+       ],
+       [
+        "Hiring",
+        "Offer letters, work permits, medical tests, Emirates ID, insurance"
+       ],
+       [
+        "Running",
+        "Renewals, contract changes, attestation, staff exits"
+       ],
+       [
+        "Growing",
+        "New activities, new partners, a branch, a larger visa quota"
+       ],
+       [
+        "Changing or closing",
+        "Office move, freezing, liquidation, visa cancellations"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "If you are at the first stage, begin with <a href=\"/business-setup/\">business setup in Dubai</a>. If your main need is staff, see the <a href=\"/employment-visa/\">employment visa</a> page."
+     }
+    ]
+   },
+   {
+    "heading": "One task or a yearly package?",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Point",
+        "Single task",
+        "Yearly package"
+       ],
+       [
+        "Best for",
+        "One visa, one renewal or one amendment",
+        "Companies with staff and regular renewals"
+       ],
+       [
+        "Reminders",
+        "Not included after the task ends",
+        "All expiry dates followed for you"
+       ],
+       [
+        "Budget",
+        "You pay when something happens",
+        "Easier to plan"
+       ],
+       [
+        "Contact",
+        "A person for that task",
+        "The same contact during the year"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Compare the options on our <a href=\"/pro-package/\">PRO package</a> page. If a single task is enough for you, we will say so."
+     }
+    ]
+   },
+   {
+    "heading": "What should a PRO quote show?",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Each government fee, separate from the service charge",
+       "The exact tasks that are included",
+       "Visits, typing, translation and attestation, if you need them",
+       "What happens if an application is returned",
+       "What the company must provide, and by which date",
+       "VAT, where it applies"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "A quote with one total number is hard to check. Government fees are paid to the authority and you should receive the official receipts."
+     }
+    ]
+   },
+   {
+    "heading": "How long does PRO work take?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "We control the preparation. The authority controls the decision. A complete file with matching names can move quickly, while a missing signature can stop it for days. These things add the most time:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Approvals from a second or third authority",
+       "Certificates that must be attested in another country",
+       "Medical test and biometrics appointments",
+       "Unpaid fines or an expired lease",
+       "An owner or signatory who is travelling"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "For every task we tell you what is in our hands and what is not."
+     }
+    ]
+   },
+   {
+    "heading": "Late dates and what they can block",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "If this expires",
+        "This can stop"
+       ],
+       [
+        "Trade license",
+        "New visas, bank services and contracts"
+       ],
+       [
+        "Ejari",
+        "License renewal"
+       ],
+       [
+        "Establishment card",
+        "Every visa application"
+       ],
+       [
+        "Employee visa",
+        "The employee's bank, travel and family visas"
+       ],
+       [
+        "Work permit",
+        "Legal work and salary transfer"
+       ],
+       [
+        "Health insurance",
+        "Visa issue and renewal"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "One late document often holds three others. This is why we follow dates and not only applications."
+     }
+    ]
+   },
+   {
+    "heading": "Documents that need attestation or translation",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Certificates from another country normally need attestation in the country of origin and then in the UAE. Authorities and courts in Dubai often ask for an Arabic legal translation. Common examples are degree certificates for work permits, marriage and birth certificates for family visas, and company papers when a foreign company owns shares. Start early, because part of this work happens outside the UAE."
+     }
+    ]
+   },
+   {
+    "heading": "Keeping your company's papers safe",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Give a PRO only the documents that the task needs",
+       "Ask for a receipt when you hand over an original",
+       "Keep the main login and phone number in the company's name",
+       "Never sign an empty form",
+       "Remove access when a PRO or employee leaves",
+       "Check the final document before you file it"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "These rules apply to us too. A good PRO company is comfortable when the client asks questions."
+     }
+    ]
+   },
+   {
+    "heading": "How to choose a PRO company in Dubai",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "Visit the office or check the trade license.",
+       "Ask who will do the work and who covers for that person.",
+       "Ask for an example of a renewal calendar.",
+       "Compare written quotes with the same list of tasks.",
+       "Start with one task before you sign for a year."
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Be careful with anyone who promises guaranteed approval or a secret contact. Only the authority approves an application."
+     }
+    ]
+   },
+   {
+    "heading": "Where we work",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Our office is in Al Qusais 2, Dubai, near Al Tawar Center. We serve mainland companies across the city, from Deira and Bur Dubai to Business Bay, Al Quoz and Dubai Investments Park, and free zone companies in areas such as JLT and Dubai Airport Freezone. We also support clients in Sharjah, Abu Dhabi and Al Ain, where different local authorities handle licenses and leases."
+     }
+    ]
+   },
+   {
+    "heading": "Example: an owner who lives in London",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "This example shows how remote PRO work can run. The owner of a small design company lives in London and has four employees in Dubai. In one quarter the license, the Ejari and two visas are due. We send her one list with four dates. She approves each application by message and signs online where the system allows it. The employees go to their own medical and biometrics appointments. She receives the new license, the visa copies and all official receipts in one folder, and does not have to fly to Dubai for paperwork."
+     }
+    ]
+   },
+   {
+    "heading": "Questions to ask in the first call",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Have you handled my activity or free zone before?",
+       "Which documents do you need from me today?",
+       "Which steps need me or my employee in person?",
+       "How will you tell me about progress?",
+       "Who keeps the original documents, and for how long?"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Send a photo of your trade license on <a href=\"https://wa.me/971529086662\">WhatsApp +971 52 908 6662</a> and tell us what is most urgent. We will answer with the documents needed and the next step, and send a written quote before any work begins."
+     }
+    ]
+   },
+   {
+    "heading": "What a PRO company does not do",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "A PRO is not a lawyer, an auditor or an immigration authority. We prepare and follow applications, but we do not represent you in court, sign your accounts or decide who receives a visa. If your case needs a lawyer or a tax adviser, we tell you early, so you do not lose time with the wrong service. We also do not submit a document that we believe is false."
+     }
+    ]
+   },
+   {
+    "heading": "Key takeaways",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "A PRO prepares, submits and follows a company's government work.",
+       "The authority always makes the decision.",
+       "Good PRO work is mostly about dates and correct documents.",
+       "Ask for government fees and service charges separately.",
+       "Keep your own copies and logins."
+      ]
+     }
+    ]
+   },
+   {
     "heading": "Frequently asked questions",
     "blocks": [
      {
@@ -1232,15 +1503,16 @@
     "blocks": [
      {
       "t": "p",
-      "html": "<a href=\"https://www.dubaidet.gov.ae\" rel=\"noopener\">DET</a> · <a href=\"https://www.mohre.gov.ae\" rel=\"noopener\">MOHRE</a> · <a href=\"https://www.gdrfad.gov.ae\" rel=\"noopener\">GDRFA Dubai</a> · <a href=\"https://icp.gov.ae\" rel=\"noopener\">ICP</a> · <a href=\"https://dubailand.gov.ae\" rel=\"noopener\">Dubai Land Department</a>."
+      "html": "<a href=\"https://www.dubaidet.gov.ae\" rel=\"noopener\">DET</a> · <a href=\"https://www.mohre.gov.ae\" rel=\"noopener\">MOHRE</a> · <a href=\"https://www.gdrfad.gov.ae\" rel=\"noopener\">GDRFA Dubai</a> · <a href=\"https://icp.gov.ae\" rel=\"noopener\">ICP</a> · <a href=\"https://dubailand.gov.ae\" rel=\"noopener\">Dubai Land Department</a>. Checked on 23 December 2026."
      }
     ]
    }
-  ]
+  ],
+  "summary": "PRO services in Dubai since 2010: trade licenses, work permits, visas and renewals for your company, handled by one team."
  },
  "/employment-visa/": {
   "description": "Employment visa in Dubai for your staff: work permit, entry permit, medical, Emirates ID and residence visa handled by ProService.ae. Ask us on WhatsApp.",
-  "modified": "2026-12-18",
+  "modified": "2026-12-23",
   "sections": [
    {
     "heading": "Employment visa in short",
@@ -1410,6 +1682,310 @@
     ]
    },
    {
+    "heading": "Before you make the offer",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Most visa problems start before the application. Check these points while you are still interviewing:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Does the company have a free visa place, or do you need a larger quota?",
+       "Are the trade license, Ejari and establishment card valid for several months?",
+       "Does the job title match the candidate's certificate?",
+       "Is the profession regulated, for example health, teaching or engineering?",
+       "Where is the candidate now, and on which visa?",
+       "Has the candidate finished the notice period with the current employer?"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Offer letter and contract",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The offer is made on the official MOHRE form and signed by both sides. It is attached to the work permit application, and it becomes the basis of the contract. The terms in the contract should be the same as the terms in the offer. Giving false information to the ministry can bring a heavy fine."
+     },
+     {
+      "t": "p",
+      "html": "Before you send it, check:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Job title and place of work",
+       "Basic salary and allowances, shown separately",
+       "Working hours and weekly rest day",
+       "Annual leave",
+       "Probation and notice periods",
+       "The language the employee can read"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Probation: what the law says",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Situation",
+        "Rule"
+       ],
+       [
+        "Maximum probation",
+        "Six months. It cannot be extended"
+       ],
+       [
+        "Employer ends the contract",
+        "At least 14 days' written notice"
+       ],
+       [
+        "Employee moves to another UAE employer",
+        "At least one month's written notice"
+       ],
+       [
+        "Employee resigns to leave the UAE",
+        "At least 14 days' written notice"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "If the employee joins another UAE employer during probation, the new employer may have to pay the first employer's recruitment costs, unless they agree differently. Ask about this before you hire someone who started another job recently."
+     }
+    ]
+   },
+   {
+    "heading": "Types of work permit",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Not every new team member needs the same permit. Tell us the working pattern and we will match it:"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Permit",
+        "When it is used"
+       ],
+       [
+        "Recruiting from abroad",
+        "The employee is outside the UAE"
+       ],
+       [
+        "Transfer",
+        "The employee already works for another UAE company"
+       ],
+       [
+        "Person on a family visa",
+        "The husband, wife or parent stays the visa sponsor"
+       ],
+       [
+        "Part-time",
+        "The person works fewer hours, sometimes for more than one employer"
+       ],
+       [
+        "Temporary or project work",
+        "The work ends on a known date"
+       ],
+       [
+        "Golden Visa holder",
+        "The person has their own residence, but still needs a permit to work"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Using a permit saves money only if it is the correct one. A person who works full time on a part-time permit is a risk for the company."
+     }
+    ]
+   },
+   {
+    "heading": "Who pays for the visa?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The employer. In the UAE a company must not charge the employee for recruitment, the work permit or the residence visa, and it must not take the money from the salary later. The employer also pays for the employee's health insurance."
+     },
+     {
+      "t": "p",
+      "html": "If a manager or agent asks a candidate for money, stop the process and correct it. The employee has the right to complain to MOHRE."
+     }
+    ]
+   },
+   {
+    "heading": "Health insurance",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Employees need valid health insurance when the residence visa is issued or renewed, and in Dubai the employer provides it. Since 2025 the rule covers private sector employees in all seven emirates. In 2026 MOHRE linked insurance checks to some electronic work permit services, so a missing or expired policy can stop the application."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Buy the policy before the visa stage",
+       "Use the name exactly as it appears in the passport",
+       "Keep the policy active until the visa is cancelled",
+       "Explain to the employee how to use the card"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Medical test and Emirates ID day",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "Book both appointments as soon as the entry permit or change of status is ready.",
+       "Bring the passport, entry permit, photo and application form.",
+       "The medical test normally includes a blood test and a chest X-ray.",
+       "Go to the biometrics appointment with the receipt from the ID application.",
+       "Tell the test centre about pregnancy or a health condition before the X-ray."
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The result goes to the authorities electronically. If the centre asks for a second test, do not book travel until the result is clear."
+     }
+    ]
+   },
+   {
+    "heading": "A planning timeline for employers",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Stage",
+        "What usually takes the time"
+       ],
+       [
+        "Offer and work permit",
+        "Missing certificates, quota or a wrong job title"
+       ],
+       [
+        "Entry permit or change of status",
+        "Old visa not cancelled yet"
+       ],
+       [
+        "Arrival",
+        "Flight dates and the notice period in the old job"
+       ],
+       [
+        "Medical and Emirates ID",
+        "Appointments, repeat tests"
+       ],
+       [
+        "Residence visa and payroll",
+        "Insurance, unclear scans, bank account for salary"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Ask for documents before the offer is signed, and you remove most of the waiting. Do not give a client a start date that depends on a permit that is not issued."
+     }
+    ]
+   },
+   {
+    "heading": "Renewing an employment visa",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Start 30 to 60 days before the expiry date",
+       "Check that the passport is valid for at least six months",
+       "Renew the health insurance first",
+       "Confirm that the job title and salary in the contract are still correct",
+       "Plan a new medical test and Emirates ID",
+       "If the employee is outside the UAE, ask us before the visa expires"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Companies with several employees should renew in groups. One monthly list is easier than ten surprises."
+     }
+    ]
+   },
+   {
+    "heading": "Your employee's family",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Once the residence visa is issued, the employee may want to bring a husband, wife or children. This is a separate application, with its own conditions on income and housing. The company can help with a salary certificate, but the employee is the sponsor. Send them to our <a href=\"/family-dependents-visa/\">family visa</a> page."
+     }
+    ]
+   },
+   {
+    "heading": "What the new employee should do",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Read the offer and ask questions before signing",
+       "Send clear colour scans, not photos of a screen",
+       "Tell the company about any old UAE visa, fine or absence",
+       "Do not resign from the present job before the new offer is signed",
+       "Do not start work, even for training, before the permit is ready",
+       "Keep copies of the contract, visa and insurance card"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The passport belongs to the employee. The company may hold it for a short time while an application needs it, and should then return it."
+     }
+    ]
+   },
+   {
+    "heading": "Mistakes that cause problems later",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Using an easier job title that is not the real job",
+       "Writing a lower salary in the contract than the real salary",
+       "Letting a person work at another company without the right permit",
+       "Forgetting to cancel the visa of someone who left",
+       "Waiting for the last week to renew"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Each of these looks small on the day. It becomes expensive when there is an inspection, an accident or a disagreement about the final settlement."
+     }
+    ]
+   },
+   {
+    "heading": "What to send us first",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Send the candidate's passport copy, certificate, present visa status and the planned job title and salary, together with your trade license and establishment card. We check these before you sign the offer, so a problem is found while it is still easy to change. You then receive a list of the steps, the missing documents and a written quote."
+     }
+    ]
+   },
+   {
+    "heading": "Key takeaways",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "No work before the permit is issued.",
+       "The offer, contract and certificate must agree.",
+       "Probation is six months at most.",
+       "The employer pays for the permit, visa and health insurance.",
+       "Start renewals 30 to 60 days early."
+      ]
+     }
+    ]
+   },
+   {
     "heading": "Frequently asked questions",
     "blocks": [
      {
@@ -1439,7 +2015,7 @@
     "blocks": [
      {
       "t": "p",
-      "html": "<a href=\"https://www.mohre.gov.ae\" rel=\"noopener\">MOHRE: work permits and WPS</a> · <a href=\"https://www.gdrfad.gov.ae\" rel=\"noopener\">GDRFA Dubai</a> · <a href=\"https://icp.gov.ae\" rel=\"noopener\">ICP</a>. Checked on 18 December 2026."
+      "html": "<a href=\"https://u.ae/en/information-and-services/jobs/sector-of-employment/employment-in-the-private-sector/job-offers-and-the-employment-process\" rel=\"noopener\">UAE government portal: job offers and the employment process</a> · <a href=\"https://u.ae/en/information-and-services/jobs/sector-of-employment/employment-in-the-private-sector/employment-contracts-duration-and-models-in-the-private-sector\" rel=\"noopener\">employment contracts and probation</a> · <a href=\"https://www.mohre.gov.ae\" rel=\"noopener\">MOHRE</a> · <a href=\"https://www.gdrfad.gov.ae\" rel=\"noopener\">GDRFA Dubai</a> · <a href=\"https://icp.gov.ae\" rel=\"noopener\">ICP</a>. Checked on 23 December 2026."
      }
     ]
    }
@@ -1447,7 +2023,7 @@
  },
  "/business-setup/": {
   "description": "Business setup in Dubai: mainland, free zone or offshore, the right activities, trade license and first visas. ProService.ae guides you step by step since 2010.",
-  "modified": "2026-12-18",
+  "modified": "2026-12-23",
   "sections": [
    {
     "heading": "Business setup in short",
@@ -1656,6 +2232,293 @@
     ]
    },
    {
+    "heading": "What kind of license will you have?",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "License type",
+        "For",
+        "Examples"
+       ],
+       [
+        "Commercial",
+        "Buying and selling",
+        "General trading, electronics, building materials"
+       ],
+       [
+        "Professional",
+        "Skills and services",
+        "Consultancy, design, cleaning, repair"
+       ],
+       [
+        "Industrial",
+        "Making or changing products",
+        "Food factory, metal workshop"
+       ],
+       [
+        "Tourism",
+        "Travel and hospitality",
+        "Travel agency, holiday homes"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The activity decides the license type, not the other way round. See <a href=\"/trade-license-issuance/\">trade license issuance</a> for the application itself, or the <a href=\"/instant-license/\">instant license</a> if your activity needs no outside approval and you want to start quickly."
+     }
+    ]
+   },
+   {
+    "heading": "Activities that need another approval",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "If you will",
+        "Ask first"
+       ],
+       [
+        "Sell or prepare food",
+        "Dubai Municipality"
+       ],
+       [
+        "Offer medical or beauty treatment",
+        "Dubai Health Authority, and Dubai Municipality for some services"
+       ],
+       [
+        "Run a school, nursery or training centre",
+        "Knowledge and Human Development Authority (KHDA)"
+       ],
+       [
+        "Carry passengers or rent cars",
+        "Roads and Transport Authority (RTA)"
+       ],
+       [
+        "Sell or rent property for clients",
+        "Dubai Land Department (RERA)"
+       ],
+       [
+        "Give financial advice or services",
+        "The financial regulator for that service"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "An approval can decide the size, place and design of your premises. Never sign a lease for a regulated activity before you have read that authority's conditions."
+     }
+    ]
+   },
+   {
+    "heading": "What your setup budget should include",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "We give you exact amounts in a written quote, because government fees change and depend on the activity. Make sure any quote you compare covers the same items:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Trade name, initial approval and license",
+       "Memorandum of Association and translation",
+       "Approvals from other authorities",
+       "Office rent, deposit and <a href=\"/ejari/\">Ejari</a>",
+       "Establishment card",
+       "Visa, medical test, Emirates ID and health insurance for each person",
+       "Bank account conditions, such as a minimum balance",
+       "Accounting and tax work in the first year",
+       "Renewal cost in the second year"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "A low advertised price often covers the license alone. Ask what you will pay until the day you can send your first invoice."
+     }
+    ]
+   },
+   {
+    "heading": "How to open the bank account without long delays",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The bank account often takes longer than the license. Banks must understand who owns the company, where the money comes from and who will pay you. Prepare a small file:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "License, memorandum and Ejari",
+       "Passport, visa and Emirates ID of the owners",
+       "One page that explains the business in plain words",
+       "Names of expected customers and suppliers, with contracts or quotations",
+       "Personal bank statements of the owners",
+       "CV of the main owner"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Choose the bank according to your business, for example trade payments, cash deposits or foreign currency. Do not give two banks two different stories."
+     }
+    ]
+   },
+   {
+    "heading": "Tax registration for a new company",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Corporate tax registration is needed even if the company has not sold anything. According to the Federal Tax Authority, a company formed on or after 1 March 2024 must submit its registration within three months from the date it was formed. This includes free zone companies."
+     },
+     {
+      "t": "p",
+      "html": "VAT is separate. You register when your taxable sales and imports pass the mandatory threshold, or earlier if you choose to and qualify. Our <a href=\"/vat-services/\">VAT services</a> page explains the documents. Keep invoices, bank statements and contracts from the first day."
+     }
+    ]
+   },
+   {
+    "heading": "A realistic first 90 days",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Period",
+        "Main work"
+       ],
+       [
+        "Days 1 to 10",
+        "Activities, legal form, trade name and initial approval"
+       ],
+       [
+        "Days 10 to 25",
+        "Memorandum, office lease, Ejari and license"
+       ],
+       [
+        "Days 25 to 45",
+        "Establishment card, investor visa, medical test and Emirates ID"
+       ],
+       [
+        "Days 30 to 60",
+        "Bank account and corporate tax registration"
+       ],
+       [
+        "Days 60 to 90",
+        "First employees, accounting system and first renewal calendar"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "This is a planning order, not a promise. Regulated activities, foreign company documents and bank checks can add weeks."
+     }
+    ]
+   },
+   {
+    "heading": "If you live outside the UAE",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "Send passport copies and a short business plan.",
+       "Sign a power of attorney, if someone will act for you. It must be attested and legally translated before it can be used here.",
+       "Attest company documents early, if a foreign company will own shares.",
+       "Travel to Dubai for the medical test and biometrics, if you want residence.",
+       "Plan one meeting with the bank during the same trip."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Mistakes that cost new owners money",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Choosing a free zone for the price, when all customers are on the mainland",
+       "Signing an office lease before the activity is approved",
+       "Renting an office that supports too few visas",
+       "Adding a friend as a partner without a clear written agreement",
+       "Forgetting the corporate tax registration",
+       "Using a personal bank account for company sales",
+       "Letting staff work before their permits are issued",
+       "Copying another company's activity list without checking it"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "If your plan changes later",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "A license is not fixed for ever. You can add activities, change partners or move office through an <a href=\"/amendment-of-trade-license/\">amendment</a>. If you stop for a time, <a href=\"/freezing-of-license/\">freezing the license</a> may be possible. If you close, cancel it properly so that no fines continue in your name."
+     }
+    ]
+   },
+   {
+    "heading": "Questions to answer before you choose a package",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "Who will pay your invoices: people in the UAE, or customers abroad?",
+       "Will you import goods, store them or only sell a service?",
+       "Do you need a shop, a warehouse or only a desk?",
+       "How many people need a visa in the first year?",
+       "Will a bank or a large client ask for a mainland license?",
+       "Who will sign for the company when you travel?"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "If you can answer these six questions, the choice between mainland and free zone usually becomes clear. If you cannot answer one of them, find the answer before you pay for a license, because moving a company later costs more than waiting a week now."
+     }
+    ]
+   },
+   {
+    "heading": "Agree the partnership in writing",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Two friends can start a company in a few days and need years to separate it. Before you sign the memorandum, agree who owns what share, who puts in money, who works full time, how profit is paid, and what happens if one partner wants to leave. A lawyer can turn these points into a partners' agreement. The memorandum registered with the authority should not say something different."
+     }
+    ]
+   },
+   {
+    "heading": "Running the company after the first year",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Renewal is easier than setup if the lease, fines and documents are in order. Start checking about two months before the license expires, and read our <a href=\"/trade-license-renewal/\">trade license renewal</a> page for the steps. Review your activities at the same time: remove what you do not use and add what your customers now ask for."
+     }
+    ]
+   },
+   {
+    "heading": "Can you start small?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Yes. Many owners begin with one or two activities, a small office and one visa, then grow when the first clients pay. Keep the setup simple, but do not leave out an activity that you plan to sell from the first month."
+     }
+    ]
+   },
+   {
+    "heading": "Key takeaways",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Start with your customers and your activity, then choose the place.",
+       "Check approvals before you sign a lease.",
+       "Compare two-year costs, not advertised prices.",
+       "Register for corporate tax within three months of forming the company.",
+       "Keep one calendar for the license, Ejari, visas and tax."
+      ]
+     }
+    ]
+   },
+   {
     "heading": "Frequently asked questions",
     "blocks": [
      {
@@ -1681,7 +2544,7 @@
     "blocks": [
      {
       "t": "p",
-      "html": "<a href=\"https://www.dubaidet.gov.ae\" rel=\"noopener\">DET</a> · <a href=\"https://investindubai.gov.ae\" rel=\"noopener\">Invest in Dubai</a> · <a href=\"https://tax.gov.ae\" rel=\"noopener\">Federal Tax Authority</a>. Checked on 18 December 2026."
+      "html": "<a href=\"https://www.dubaidet.gov.ae\" rel=\"noopener\">DET</a> · <a href=\"https://www.investindubai.gov.ae\" rel=\"noopener\">Invest in Dubai</a> · <a href=\"https://tax.gov.ae\" rel=\"noopener\">Federal Tax Authority: corporate tax registration timelines</a>. Checked on 23 December 2026."
      }
     ]
    }
@@ -2165,6 +3028,399 @@
     ]
    },
    {
+    "heading": "Do you qualify? Check these three points",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "You need all three. If one is missing, a different visa is usually the better choice."
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Point",
+        "What the authorities ask for"
+       ],
+       [
+        "1. Skill level or university",
+        "A job in MOHRE skill level 1, 2 or 3, or graduation in the last two years from one of the top 500 universities on the list approved by the Ministry of Education"
+       ],
+       [
+        "2. Education",
+        "At least a bachelor's degree or an equal qualification"
+       ],
+       [
+        "3. Financial guarantee",
+        "A deposit set by the authorities"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Work experience helps you find a job, but it does not replace the degree. If you have many years of experience and no bachelor's degree, ask us about a normal visit visa before you pay for an application that may be refused."
+     }
+    ]
+   },
+   {
+    "heading": "What the skill levels mean",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "MOHRE level",
+        "Who is in it",
+        "Examples"
+       ],
+       [
+        "Level 1",
+        "Legislators, managers and business executives",
+        "Operations manager, finance manager"
+       ],
+       [
+        "Level 2",
+        "Professionals in scientific, technical and human fields",
+        "Engineer, accountant, teacher, software developer"
+       ],
+       [
+        "Level 3",
+        "Technicians in scientific, technical and human fields",
+        "Lab technician, engineering technician"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The examples show the idea. The level depends on the exact job title, so send us your title and your degree and we will check the match. Your certificate and your target job should tell the same story."
+     }
+    ]
+   },
+   {
+    "heading": "60, 90 or 120 days: which one should you choose?",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Length",
+        "Good for",
+        "Risk"
+       ],
+       [
+        "60 days",
+        "People who already have interviews booked",
+        "Little time if an employer is slow"
+       ],
+       [
+        "90 days",
+        "Most professionals with a prepared CV and contacts",
+        "Holidays and summer can slow hiring"
+       ],
+       [
+        "120 days",
+        "Senior jobs, regulated professions and career changers",
+        "Higher living costs, so plan your budget"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The visa is for one trip. If you leave the UAE, you cannot return on the same visa, even if days remain. Plan family visits and interviews in other countries around this rule."
+     }
+    ]
+   },
+   {
+    "heading": "Job seeker visa or tourist visa?",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Point",
+        "Job seeker visa",
+        "Tourist visa"
+       ],
+       [
+        "Purpose",
+        "Looking for work and attending interviews",
+        "Holiday and family visits"
+       ],
+       [
+        "Degree needed",
+        "Yes",
+        "No"
+       ],
+       [
+        "Host or sponsor",
+        "Not needed",
+        "Depends on the visa and who applies"
+       ],
+       [
+        "Length",
+        "60, 90 or 120 days",
+        "Depends on the visa you choose"
+       ],
+       [
+        "Can you work?",
+        "No",
+        "No"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Both are visit visas and neither allows you to work, not even for a paid trial day. If you do not meet the degree condition, look at our <a href=\"/toursit-visa/\">UAE tourist visa</a> page."
+     }
+    ]
+   },
+   {
+    "heading": "The financial guarantee",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The guarantee is a deposit, not a fee. It exists so that visitors follow the visa rules. It is normally returned after you leave the country or move to another legal status, when you ask for it with the right papers."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Keep the payment receipt in a safe place",
+       "Note whose name and bank account are on the receipt",
+       "Ask how the refund works before you pay",
+       "Do not overstay, because fines and refund problems often come together"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What to do before you travel",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "<strong>Attest your degree.</strong> This takes the most time, because it starts in the country where you studied.",
+       "<strong>Check if your profession needs a license.</strong> Doctors, nurses, teachers, engineers and lawyers may need approval before an employer can hire them.",
+       "<strong>Prepare a two-page CV</strong> with clear job titles, dates and results.",
+       "<strong>Contact employers early.</strong> Tell them the dates when you can attend interviews.",
+       "<strong>Plan your budget</strong> for rent, transport, food and insurance for the full visa period.",
+       "<strong>Scan everything:</strong> passport, degree, transcripts, experience letters and photos."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Your first 30 days in the UAE",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Week",
+        "Focus"
+       ],
+       [
+        "Week 1",
+        "Get a local phone number, update your location on LinkedIn, confirm interviews"
+       ],
+       [
+        "Week 2",
+        "Register with licensed recruitment agencies and visit companies in your field"
+       ],
+       [
+        "Week 3",
+        "Follow up on every interview and ask for feedback"
+       ],
+       [
+        "Week 4",
+        "Review your results; change your target jobs or salary if there are no replies"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Keep a simple list with the company, the contact person, the date and the next step. When an offer comes, you will need these details quickly."
+     }
+    ]
+   },
+   {
+    "heading": "How to spot a false job offer",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "The recruiter asks you to pay for a job, an interview or a work permit",
+       "The offer comes from a free email address and has no company license number",
+       "You are asked to start work before the permit is issued",
+       "The company wants to keep your passport",
+       "The salary is far above the market and there was no real interview"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "In the UAE the employer pays the recruitment and work permit costs. A real offer is made on the MOHRE form, or through the free zone, and you can check the company before you sign."
+     }
+    ]
+   },
+   {
+    "heading": "When you receive a job offer",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "Read the job title, salary, probation period and notice period.",
+       "Check that the job title matches your attested degree.",
+       "Sign the official offer. Do not sign blank papers.",
+       "The employer applies for the work permit.",
+       "Ask for the change of status inside the UAE, if it is available in your case.",
+       "Complete the medical test and Emirates ID biometrics.",
+       "Start work only when the permit is ready."
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Leave at least two to three weeks between the offer and the end of your visa. The employer's side of the process is explained on our <a href=\"/employment-visa/\">employment visa</a> page."
+     }
+    ]
+   },
+   {
+    "heading": "If you do not find a job in time",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Do not overstay while you wait for a reply",
+       "Ask us which options are open before the last two weeks",
+       "Leave the UAE on time and continue the interviews online",
+       "If you want to work for yourself, compare the <a href=\"/freelance-visa/\">freelance visa</a>",
+       "If you have a high skill level and salary history, check the <a href=\"/green-visa/\">Green Visa</a>"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Why applications are refused",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "The degree is below bachelor level, or it is not attested",
+       "The job title does not belong to skill levels 1 to 3",
+       "The graduate finished more than two years ago and has no other route",
+       "The passport has less than six months of validity",
+       "The photo or scan is unclear",
+       "There is an old fine or overstay in the UAE"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Example: an accountant from Lahore",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "This example shows the planning, not a real client. Ayesha has a bachelor's degree in accounting and four years of experience. Accountant is a professional job, so the skill level fits. Her degree is not attested yet."
+     },
+     {
+      "t": "p",
+      "html": "She starts the attestation in January and uses the waiting time to arrange five interviews. She chooses 90 days and lands in March. In week six she signs an offer. Because her degree is ready, the employer can apply for the work permit straight away and she changes her status without leaving the country. If she had started the attestation in Dubai, the same offer could have failed."
+     }
+    ]
+   },
+   {
+    "heading": "How ProService.ae helps",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "We check your degree, job title and passport before you pay",
+       "We tell you honestly if another visa suits you better",
+       "We guide you on degree attestation",
+       "We submit the application and follow it",
+       "We work with your new employer on the permit and residence visa"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "We do not sell jobs and we cannot promise employment or approval. Send your degree and passport copy on <a href=\"https://wa.me/971529086662\">WhatsApp +971 52 908 6662</a> for a first check."
+     }
+    ]
+   },
+   {
+    "heading": "How degree attestation works",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "An employer in the UAE may need an attested degree for a skilled job. The usual order is:"
+     },
+     {
+      "t": "ol",
+      "items": [
+       "Your university or education authority confirms the certificate.",
+       "The foreign ministry of the country where you studied attests it.",
+       "The UAE embassy in that country attests it, where this step applies.",
+       "The UAE Ministry of Foreign Affairs completes the attestation.",
+       "A legal translator prepares an Arabic version, if the authority asks for one."
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The exact route depends on the country, so confirm it before you send the original by courier. Make several colour scans first. If your name on the degree is different from the name in your passport, for example after marriage, prepare the document that explains the change."
+     }
+    ]
+   },
+   {
+    "heading": "Can your family come with you?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The job seeker visa is for one applicant. A husband, wife or child who wants to travel with you needs a separate visit visa. Many applicants come alone first, because hotel and rent costs are lower and interviews can be in different emirates. After you start work and receive your residence visa, you can check the conditions for sponsoring your family."
+     }
+    ]
+   },
+   {
+    "heading": "Questions to ask in the interview",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Is the job on the mainland or in a free zone?",
+       "What job title will be on the work permit?",
+       "What are the basic salary and the allowances?",
+       "How long is the probation period?",
+       "Can the company change my status before my visa ends?",
+       "Which health insurance does the company provide?"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Tell the employer your visa expiry date in the first conversation. A serious company will plan around it, and you will find out early if its process is too slow for you."
+     }
+    ]
+   },
+   {
+    "heading": "Which emirate should you apply through?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Dubai applications go through GDRFA Dubai, and applications for the other emirates go through ICP. The conditions are the same type, but the online form and the documents requested can differ a little. You can attend interviews in any emirate, so choose the route that fits where you will stay. If you are not sure, tell us your first address in the UAE and we will advise you."
+     }
+    ]
+   },
+   {
+    "heading": "Key takeaways",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "You need the right skill level or a recent top 500 degree, plus a bachelor's degree and a guarantee.",
+       "The visa is for one trip of 60, 90 or 120 days.",
+       "It does not allow any work.",
+       "Attest your degree before you travel.",
+       "Your employer, not you, pays for the work permit."
+      ]
+     }
+    ]
+   },
+   {
     "heading": "Frequently asked questions",
     "blocks": [
      {
@@ -2186,12 +3442,12 @@
     "blocks": [
      {
       "t": "p",
-      "html": "<a href=\"https://u.ae/en/information-and-services/visa-and-emirates-id/visit-visas\" rel=\"noopener\">UAE government portal: visit visas</a> · <a href=\"https://icp.gov.ae\" rel=\"noopener\">ICP</a> · <a href=\"https://www.gdrfad.gov.ae\" rel=\"noopener\">GDRFA Dubai</a>. Checked on 17 December 2026."
+      "html": "<a href=\"https://u.ae/en/information-and-services/visa-and-emirates-id/visit-visas\" rel=\"noopener\">UAE government portal: visit visas</a> · <a href=\"https://gdrfad.gov.ae/en/node/13886\" rel=\"noopener\">GDRFA Dubai: visit visa to explore job opportunities</a> · <a href=\"https://icp.gov.ae\" rel=\"noopener\">ICP</a>. Checked on 23 December 2026."
      }
     ]
    }
   ],
-  "modified": "2026-12-17",
+  "modified": "2026-12-23",
   "description": "UAE job seeker visa for 60, 90 or 120 days: who can apply, documents and steps, handled by ProService.ae in Dubai. Check your eligibility on WhatsApp."
  },
  "/saudi-multiple-entry-visa/": {

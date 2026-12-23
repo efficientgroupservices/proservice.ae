@@ -98,7 +98,7 @@ function ServicePage({ page }: { page: Page }) {
         <section className="bg-mist py-14">
           <div className="container-x grid gap-5 md:grid-cols-2">
             {page.sections.map((s, i) => (
-              <article key={i} className={`rounded-2xl border border-line bg-white p-6 shadow-sm sm:p-7 ${page.sections.length % 2 === 1 && i === page.sections.length - 1 ? "md:col-span-2" : ""}`}>
+              <article key={i} className={`min-w-0 break-words rounded-2xl border border-line bg-white p-6 shadow-sm sm:p-7 ${page.sections.length % 2 === 1 && i === page.sections.length - 1 ? "md:col-span-2" : ""}`}>
                 <h2 className="mb-4 text-xl font-bold tracking-tight text-navy">{s.heading}</h2>
                 <Blocks blocks={s.blocks} />
               </article>
@@ -136,7 +136,7 @@ function CountriesIndex({ page }: { page: Page }) {
       <PlainHero title={page.h1} summary={page.summary || "Travel visa applications prepared and submitted from Dubai. Choose a country to see the documents required."} crumbs={[{ name: page.h1 }]} />
       <section className="bg-mist py-14"><div className="container-x grid gap-5 md:grid-cols-2">
         {regions.map((r) => (
-          <article key={r.name} className="rounded-2xl border border-line bg-white p-6 shadow-sm sm:p-7">
+          <article key={r.name} className="min-w-0 break-words rounded-2xl border border-line bg-white p-6 shadow-sm sm:p-7">
             <h2 className="mb-4 text-xl font-bold text-navy">{r.name}</h2>
             <ul className="grid grid-cols-2 gap-x-4 gap-y-2 text-[0.95rem]">{r.pages.map((p) => <li key={p.path}><Link href={p.path} className="flex items-center gap-2 text-ink hover:text-brand"><Icon name="arrow" className="h-3.5 w-3.5 text-brand" />{p.h1}</Link></li>)}</ul>
           </article>
@@ -145,7 +145,7 @@ function CountriesIndex({ page }: { page: Page }) {
       {page.sections.length > 0 && (
         <section className="container-x py-14"><div className="grid gap-5 md:grid-cols-2">
           {page.sections.map((x, i) => (
-            <article key={i} className={`rounded-2xl border border-line bg-white p-6 shadow-sm sm:p-7 ${page.sections.length % 2 === 1 && i === page.sections.length - 1 ? "md:col-span-2" : ""}`}>
+            <article key={i} className={`min-w-0 break-words rounded-2xl border border-line bg-white p-6 shadow-sm sm:p-7 ${page.sections.length % 2 === 1 && i === page.sections.length - 1 ? "md:col-span-2" : ""}`}>
               <h2 className="mb-4 text-xl font-bold tracking-tight text-navy">{x.heading}</h2>
               <Blocks blocks={x.blocks} />
             </article>
