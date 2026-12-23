@@ -15,7 +15,455 @@
   "description": "VAT services in the UAE: help with FTA registration and the documents your company needs, from ProService.ae in Dubai. Ask us on WhatsApp today."
  },
  "/instant-license/": {
-  "description": "Instant license in Dubai: start a mainland business online with the right activities and documents. ProService.ae prepares the application. Ask on WhatsApp."
+  "description": "Instant license in Dubai: start a mainland business online with the right activities and documents. ProService.ae prepares the application. Ask on WhatsApp.",
+  "sections": [
+   {
+    "heading": "Instant license in Dubai: the short answer",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "An instant license is a Dubai mainland trade license that the Department of Economy and Tourism (DET) issues online, within about five minutes, for activities that need no approval from another authority. For the first year you can use a virtual site instead of a leased office. From the first renewal, or earlier if you amend the license, you need a real business location."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "<strong>Issued by:</strong> DET, through the Invest in Dubai platform",
+       "<strong>Best for:</strong> trading, consultancy and service activities with no external approval",
+       "<strong>Office:</strong> not needed in the first year",
+       "<strong>Memorandum of Association:</strong> can be issued electronically",
+       "<strong>Not for:</strong> food, health, education, transport and other regulated activities"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What the instant license includes",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "DET lists these items as part of the instant license. They save you several separate applications in the first weeks."
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Item",
+        "What it means for you"
+       ],
+       [
+        "Trade license",
+        "The legal right to carry out the listed activities on the Dubai mainland"
+       ],
+       [
+        "Electronic Memorandum of Association",
+        "The partners' agreement is made online, where your legal form needs one"
+       ],
+       [
+        "Virtual site for the first year",
+        "You can start before you rent an office"
+       ],
+       [
+        "Dubai Chamber membership",
+        "Included for commercial activities"
+       ],
+       [
+        "GDRFA establishment card",
+        "Opens the company's immigration file, which is needed before visas"
+       ],
+       [
+        "MOHRE establishment card",
+        "Opens the labour file, with the option to employ three people"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Who should choose it",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "A consultant or agency owner who works from client offices or online",
+       "A trader who wants to sign a supplier contract soon and will rent an office later",
+       "A small service company that will start with the owner and one or two employees",
+       "A founder who wants to test the market for a year before paying commercial rent"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "It suits a business that is simple on paper. The license is quick because DET does not have to wait for anyone else. As soon as another authority must agree, the quick route closes and a normal license is the right choice."
+     }
+    ]
+   },
+   {
+    "heading": "Who should not choose it",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Restaurants, cafes and food trading that need Dubai Municipality approval",
+       "Clinics, pharmacies and other health activities",
+       "Schools, nurseries and training institutes",
+       "Passenger transport, car rental and other activities that need the Roads and Transport Authority",
+       "Real estate brokerage, travel agencies and other regulated services",
+       "Any business that needs a shop, kitchen, workshop or warehouse from the first day"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "For these, start with our <a href=\"/trade-license-issuance/\">trade license issuance</a> page. We tell you which approvals your activity needs before you pay for anything."
+     }
+    ]
+   },
+   {
+    "heading": "Instant license or normal license?",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Point",
+        "Instant license",
+        "Normal license"
+       ],
+       [
+        "Time to issue",
+        "About five minutes once the details are correct",
+        "Depends on the lease and approvals"
+       ],
+       [
+        "Activities",
+        "Only those with no external approval",
+        "All mainland activities"
+       ],
+       [
+        "Office lease",
+        "Not needed in the first year",
+        "Site lease contract needed from the start"
+       ],
+       [
+        "Memorandum",
+        "Electronic",
+        "Electronic or manual"
+       ],
+       [
+        "Hiring at the start",
+        "Option to employ three people",
+        "Linked to the office and MOHRE rules"
+       ],
+       [
+        "Good for",
+        "Fast start with a small team",
+        "Shops, regulated work and larger teams"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Both are mainland licenses from the same department. The instant license is not a weaker license. It simply lets you give the office lease later."
+     }
+    ]
+   },
+   {
+    "heading": "Instant license or e-Trader license?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "People often mix up these two. The <a href=\"/e-trader-license/\">e-Trader license</a> is made for individuals who sell from home through social media and websites. The instant license sets up a business with its own immigration and labour files, so it is the better choice if you plan to hire staff, add partners or sign company contracts. If you only want to sell a few products online under your own name, ask us about the e-Trader license first."
+     }
+    ]
+   },
+   {
+    "heading": "Documents and details you need",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Passport copy of every owner and of the manager",
+       "Emirates ID and visa copy, for UAE residents",
+       "Three trade name options, in order of preference",
+       "A plain description of what the business will do",
+       "Ownership shares, if there is more than one partner",
+       "Mobile number and email address of the owner for the DET record",
+       "UAE Pass, for owners who live in the UAE"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "If one of the owners is a company, tell us at the start. Company documents, especially from abroad, need more preparation and may make the normal route better."
+     }
+    ]
+   },
+   {
+    "heading": "How to get an instant license, step by step",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "<strong>Check the activity.</strong> We match your work to DET's activity list and confirm that no external approval is needed.",
+       "<strong>Choose the legal form.</strong> One owner or several partners, professional or commercial.",
+       "<strong>Pick the trade name.</strong> We check your options against the naming rules.",
+       "<strong>Enter the owners and manager.</strong> Names must match the passports letter by letter.",
+       "<strong>Issue the memorandum electronically,</strong> if the legal form needs it.",
+       "<strong>Pay DET</strong> with the payment voucher or online payment.",
+       "<strong>Receive the license</strong> by email and check every line before you use it."
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The five minutes cover the issue of the license. The real work is before that: choosing the right activity, name and ownership so that you do not need an amendment in the first month."
+     }
+    ]
+   },
+   {
+    "heading": "What happens after you get the license",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "Apply for the owner's <a href=\"/partners-visa-investor-visa/\">investor or partner visa</a>, if you need residence.",
+       "Open the company bank account. Banks ask for the license, memorandum, passports and a clear explanation of the business.",
+       "Register for corporate tax with the Federal Tax Authority by the deadline for your company.",
+       "Check whether you must register for <a href=\"/vat-services/\">VAT</a>.",
+       "Apply for work permits and <a href=\"/employment-visa/\">employment visas</a> for your staff.",
+       "Put the renewal date in your calendar and start looking for an office about three months before it."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The first renewal: plan the office early",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The virtual site is for the first year only. Invest in Dubai says a valid business location must be provided at renewal, or when you make any amendment. This is the point that surprises most new owners."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Budget for rent in the second year from the beginning",
+       "Choose a landlord who can register the lease in <a href=\"/ejari/\">Ejari</a>",
+       "Check that the space is approved for your activity",
+       "Sign the lease in the exact name on the license",
+       "Avoid changing the license in the first year unless it is necessary, because an amendment can trigger the location requirement early"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Read more on our <a href=\"/trade-license-renewal/\">trade license renewal</a> page."
+     }
+    ]
+   },
+   {
+    "heading": "Common mistakes",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "<strong>Choosing a general activity</strong> that does not cover the real work. Banks and clients notice the difference.",
+       "<strong>Adding a regulated activity</strong> and then waiting for an approval that the quick route cannot handle.",
+       "<strong>Forgetting the second-year office,</strong> then renewing late because there is no lease.",
+       "<strong>Mixing personal and company money</strong> while the bank account is being opened.",
+       "<strong>Thinking the license is a visa.</strong> The residence visa is a separate application.",
+       "<strong>Missing the corporate tax registration</strong> because the company has not made a sale yet."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Example: a marketing consultant starts alone",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "This example shows how the steps fit together. Sara lives in Dubai and wants to leave her job and offer marketing consultancy. Her activity needs no approval from another authority, she meets clients in their offices, and she does not need a shop."
+     },
+     {
+      "t": "p",
+      "html": "She checks three names, issues an instant license as the only owner and applies for her investor visa after her work visa is cancelled in the right order. In month nine she starts to look at small serviced offices, signs a lease in the company name and registers it in Ejari. When the renewal date comes, the location is ready and the license is renewed without a gap."
+     },
+     {
+      "t": "p",
+      "html": "If Sara had wanted to run a training institute, the answer would be different. Training needs an education approval, so she would need a normal license."
+     }
+    ]
+   },
+   {
+    "heading": "How ProService.ae helps",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "ProService.ae has handled licensing and PRO work in Dubai since 2010. For an instant license we:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Check that your activity really qualifies",
+       "Tell you if a normal, e-Trader or free zone license would suit you better",
+       "Prepare the names, owners and memorandum details",
+       "Submit the application and send you the license",
+       "Follow with visas, Emirates ID, work permits and the first renewal"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "You receive a written quote that shows government fees and our service charge separately. Send us your activity on <a href=\"https://wa.me/971529086662\">WhatsApp +971 52 908 6662</a> and we will tell you if it qualifies."
+     }
+    ]
+   },
+   {
+    "heading": "How to choose the right activity",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The activity is the most important line on the license. It decides if the instant route is open, which bank questions you will get and what you may write on an invoice. Before you apply, answer these questions:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "What will the first three invoices say?",
+       "Will you sell goods, give advice or do work at the client's site?",
+       "Will you import anything, and does the product need registration?",
+       "Will you store goods, or will the supplier deliver directly?",
+       "Do you plan a second activity in the next twelve months?"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Choose the activity that describes the real work, not the one with the most attractive name. If two activities belong to different groups, ask us whether they can be on the same license."
+     }
+    ]
+   },
+   {
+    "heading": "What makes up the cost",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "We do not print amounts here because government fees change and depend on the activity. Ask for a quote that separates these parts:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "DET license and trade name charges",
+       "Extra charges for some names, such as foreign words",
+       "Dubai Chamber membership, where it applies",
+       "Visa, medical test and Emirates ID for each person",
+       "Our service charge",
+       "Second-year costs: office rent, Ejari and renewal"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Compare two years, not one. A very low first-year price can look different when the office is added."
+     }
+    ]
+   },
+   {
+    "heading": "Your first year month by month",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "When",
+        "What to do"
+       ],
+       [
+        "Month 1",
+        "Issue the license, apply for the investor visa, prepare the bank file"
+       ],
+       [
+        "Months 2 to 3",
+        "Open the bank account, register for corporate tax, set up invoices and bookkeeping"
+       ],
+       [
+        "Months 4 to 8",
+        "Hire staff if you need them; watch your sales against the VAT threshold"
+       ],
+       [
+        "Month 9",
+        "Decide on office size and area; check that the space suits your activity"
+       ],
+       [
+        "Month 10",
+        "Sign the lease and register Ejari"
+       ],
+       [
+        "Months 11 to 12",
+        "Renew the license with the new location"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Key takeaways",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "The instant license is fast because no other authority has to approve it.",
+       "The virtual site is for the first year only.",
+       "The license, the visa and the bank account are three separate steps.",
+       "An amendment during the first year can bring the office requirement forward.",
+       "If your activity is regulated, a normal license is the correct route from the start."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Before you message us",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Send these four details and we can answer in one reply: the work you will do, the number of owners and their nationalities, how many visas you need in the first year, and whether you will import or store goods."
+     }
+    ]
+   },
+   {
+    "heading": "Frequently asked questions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<strong>Is an instant license a real trade license?</strong> Yes. It is a mainland trade license issued by DET. The difference is the quick process and the virtual site in the first year."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can I get a visa with an instant license?</strong> The license includes a GDRFA establishment card, which is needed before visa applications. The visa itself is a separate application and the immigration authority decides on it."
+     },
+     {
+      "t": "p",
+      "html": "<strong>How many people can I employ?</strong> DET says the included MOHRE establishment card comes with the option to employ three people. If you need more staff, talk to us about an office and a larger quota."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Do I need Ejari?</strong> Not in the first year. You need a valid business location at renewal, or if you amend the license."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can a foreigner own the whole business?</strong> Many mainland activities allow full foreign ownership. Some activities have their own rules, so we check yours first."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can I change to a normal license later?</strong> Yes. When you add a location or a regulated activity, the license follows the normal requirements."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can I apply if I live outside the UAE?</strong> Ask us before you apply. The route depends on the owner's nationality, documents and digital identity."
+     }
+    ]
+   },
+   {
+    "heading": "Official sources",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<a href=\"https://www.investindubai.gov.ae/en/business-setup/business-setup-services/request-to-issue-a-trade-licence\" rel=\"noopener\">Invest in Dubai: request to issue a trade licence</a> · <a href=\"https://mediaoffice.ae/en/news/2022/May/18-05/32564-instant-licences-issued-by-DET-since-the-launch-of-the-initiative-in-August-2017\" rel=\"noopener\">Government of Dubai Media Office: instant licences</a>. Checked on 23 December 2026. Rules can change, so we confirm them again before each application."
+     }
+    ]
+   }
+  ],
+  "modified": "2026-12-23"
  },
  "/toursit-visa/": {
   "description": "UAE tourist visa from Dubai: single entry, multiple entry and the 5-year visa, with documents checked by ProService.ae before you apply. Ask on WhatsApp."
@@ -1745,5 +2193,1371 @@
   ],
   "modified": "2026-12-17",
   "description": "UAE job seeker visa for 60, 90 or 120 days: who can apply, documents and steps, handled by ProService.ae in Dubai. Check your eligibility on WhatsApp."
+ },
+ "/saudi-multiple-entry-visa/": {
+  "replace": true,
+  "summary": "A one-year, multiple entry tourist eVisa for people who live in the UAE. We check your documents and prepare the application for you.",
+  "description": "Saudi multiple entry visa for UAE residents: one-year eVisa, up to 90 days' stay, documents, steps and family rules. ProService.ae applies for you.",
+  "sections": [
+   {
+    "heading": "Saudi multiple entry visa for UAE residents: the short answer",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "If you live in the UAE on a valid residence visa, you can apply online for a Saudi tourist eVisa with multiple entries. It is valid for one year from the date of issue and allows a stay of up to 90 days. Your passport must be valid for at least six months and your UAE residence for at least three months."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "<strong>Visa type:</strong> tourist eVisa, sent by email",
+       "<strong>Validity:</strong> one year, multiple entries",
+       "<strong>Stay:</strong> up to 90 days",
+       "<strong>Allowed:</strong> tourism, visiting family and friends, events, and Umrah outside the Hajj season",
+       "<strong>Not allowed:</strong> work, study or Hajj"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Who can apply from the UAE",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "In March 2023 Saudi Arabia's Ministry of Tourism opened the eVisa to residents of GCC countries whatever their profession. Before that, only certain job titles were accepted, and some old web pages still say so."
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "You are",
+        "What usually applies"
+       ],
+       [
+        "UAE citizen",
+        "GCC citizens do not need a visa for Saudi Arabia"
+       ],
+       [
+        "UAE resident of any nationality",
+        "You can apply for the eVisa with your residence permit"
+       ],
+       [
+        "Citizen of a country on the Saudi eVisa list",
+        "You can also apply on your passport"
+       ],
+       [
+        "Visitor in the UAE on a visit visa",
+        "The GCC resident route is not for you; your nationality decides"
+       ],
+       [
+        "Domestic worker of a GCC resident",
+        "Can get an eVisa when travelling with the sponsor"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Requirements",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Passport valid for at least six months",
+       "UAE residence visa valid for at least three months. To be safe, count the three months from the day you enter Saudi Arabia",
+       "Age 18 or over to apply alone. For a child under 18, a parent applies first",
+       "A clear photo with a white background",
+       "Emirates ID details",
+       "Email address and UAE mobile number",
+       "Address where you will stay in Saudi Arabia",
+       "Medical insurance, which is added during the eVisa application"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Use the same passport for the application and the trip. If you renew your passport after the visa is issued, ask before you travel."
+     }
+    ]
+   },
+   {
+    "heading": "Single entry or multiple entry?",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Point",
+        "Single entry",
+        "Multiple entry"
+       ],
+       [
+        "Valid for",
+        "Three months from issue",
+        "One year from issue"
+       ],
+       [
+        "Trips",
+        "One",
+        "As many as you like within the rules on stay"
+       ],
+       [
+        "Good for",
+        "One short holiday or one event",
+        "Family visits, regular trips, Umrah and leisure in one year"
+       ],
+       [
+        "Watch out for",
+        "Leaving ends the visa, even after one day",
+        "The total days you spend in the Kingdom"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Most people who live in Dubai choose multiple entry, because Riyadh, Jeddah, Dammam and Madinah are short flights away and the road border is open to residents with the right car papers."
+     }
+    ]
+   },
+   {
+    "heading": "How the 90 days work",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Do not read a one-year visa as permission to stay for one year. The year is the time in which you can enter. The stay is limited to 90 days. Public guides explain the 90 days in different ways, some as a limit for each stay and some as a total, so follow what is printed on your own visa and shown in your Saudi record."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Write down the date of each entry and exit",
+       "Leave a few spare days in case a flight changes",
+       "Do not overstay, because it can bring fines and affect future visas",
+       "If you need to stay longer for work or family, ask about a different visa type"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "How to apply, step by step",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "<strong>Check your dates.</strong> Look at your passport and UAE residence expiry before anything else.",
+       "<strong>Send us your documents</strong> on WhatsApp: passport page, Emirates ID, residence details and photo.",
+       "<strong>We check them</strong> for expiry dates, photo quality and spelling.",
+       "<strong>We prepare the application,</strong> including entry date, entry type and address in Saudi Arabia.",
+       "<strong>Payment and insurance</strong> are completed. The application fee is not refunded if the visa is refused.",
+       "<strong>The eVisa arrives by email.</strong> We check the name, passport number and dates with you.",
+       "<strong>Travel with your passport,</strong> the eVisa and your Emirates ID."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "How long it takes",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Many eVisas are issued quickly, but Visit Saudi does not promise a fixed time for GCC residents. Extra checks, a poor photo or a mismatch in a name can slow a case. Apply at least one to two weeks before you travel, and earlier before Ramadan, school holidays and big events. Do not buy a ticket that cannot be changed until the visa is in your inbox."
+     }
+    ]
+   },
+   {
+    "heading": "Families, children and domestic workers",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Each traveller needs a separate application, including babies. A parent applies first, then the children's applications follow. First-degree relatives and domestic workers of a GCC resident can also get an eVisa when they travel with that resident."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Check the residence expiry of every family member, not only the sponsor",
+       "Carry birth and marriage certificates, in case the relationship is checked",
+       "Travel together if a child's or worker's visa depends on yours",
+       "If one parent travels alone with children, carry a consent letter from the other parent"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Can I perform Umrah on this visa?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Yes. The tourist eVisa allows Umrah outside the Hajj season. You still need to book your Umrah permit in the official Nusuk app and follow the dates announced for that year. Entry to Makkah is restricted before Hajj, and Hajj itself needs a Hajj permit. If Umrah is your main purpose, compare the options on our <a href=\"/umrah/\">Umrah visa</a> page."
+     }
+    ]
+   },
+   {
+    "heading": "Can I use it for business?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "A tourist eVisa is for visiting. Do not use it to work, to be employed by a Saudi company or to deliver paid services on site. If your trip is for signing contracts, installation, training or a project, tell us the details and we will check which visa fits. Choosing the right visa at the start is cheaper than explaining the wrong one at the border."
+     }
+    ]
+   },
+   {
+    "heading": "Travelling by road from the UAE",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Many families drive through the Al Ghuwaifat border. The visa rules are the same as for a flight, but the car needs its own papers:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Vehicle registration in the driver's name, or permission from the owner or bank",
+       "Car insurance that covers Saudi Arabia",
+       "A valid driving license",
+       "The passport, eVisa and Emirates ID of every passenger"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Check the border and insurance requirements shortly before the trip, especially during holidays."
+     }
+    ]
+   },
+   {
+    "heading": "Why applications are delayed or refused",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Problem",
+        "How to avoid it"
+       ],
+       [
+        "Residence valid for less than three months",
+        "Renew the UAE residence first"
+       ],
+       [
+        "Passport close to expiry",
+        "Renew the passport, then apply"
+       ],
+       [
+        "Photo with shadows or a coloured background",
+        "Use a new photo on a white background"
+       ],
+       [
+        "Name different from the passport",
+        "Copy the machine-readable line exactly"
+       ],
+       [
+        "Child's application before the parent's",
+        "Apply for the parent first"
+       ],
+       [
+        "Earlier overstay or fine in Saudi Arabia",
+        "Tell us before applying, so we can advise you"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Example: a family that visits Jeddah twice a year",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "This example shows how to plan. A family of four lives in Sharjah and wants to visit relatives in Jeddah in February and again in the summer. The father's residence is valid for ten months, but his wife's and children's visas expire in two months."
+     },
+     {
+      "t": "p",
+      "html": "If they apply now, the three family members do not meet the three-month condition. They renew the family's UAE residence first and then apply for four multiple entry eVisas, the parents before the children. One set of visas covers both trips, and they perform Umrah during the first one."
+     }
+    ]
+   },
+   {
+    "heading": "How ProService.ae helps",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "We check all expiry dates before you pay",
+       "We prepare one clean application for each traveller",
+       "We tell you if a different Saudi visa suits your purpose better",
+       "We follow the application and check the visa when it arrives",
+       "We can renew your UAE residence first, if it is too short"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "We prepare the application, but the Saudi authorities make the decision and nobody can guarantee approval. See also our <a href=\"/saudi-arabia/\">Saudi Arabia visa</a> page, or send your passport and residence expiry dates on <a href=\"https://wa.me/971529086662\">WhatsApp +971 52 908 6662</a>."
+     }
+    ]
+   },
+   {
+    "heading": "Which Saudi visa fits your trip?",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Purpose",
+        "Visa to ask about"
+       ],
+       [
+        "Holiday, concert, sports event",
+        "Tourist eVisa, single or multiple entry"
+       ],
+       [
+        "Visiting relatives",
+        "Tourist eVisa, or a family visit visa for a longer stay"
+       ],
+       [
+        "Umrah",
+        "Tourist eVisa outside the Hajj season, or an Umrah visa"
+       ],
+       [
+        "Hajj",
+        "Hajj permit and visa through the official Hajj system only"
+       ],
+       [
+        "Meetings with a Saudi company",
+        "Business visit visa"
+       ],
+       [
+        "Employment",
+        "Work visa arranged by the Saudi employer"
+       ],
+       [
+        "Changing flights in Saudi Arabia",
+        "Transit or stopover visa, depending on the airline and the time"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "If you have two purposes in one trip, tell us both. For example, two days of meetings and a family visit may need a different answer from a simple holiday."
+     }
+    ]
+   },
+   {
+    "heading": "Checklist for the day you travel",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "The same passport that you used in the application",
+       "A printed copy of the eVisa and a copy on your phone",
+       "Your Emirates ID, which shows that you live in the UAE",
+       "Hotel booking or the address and phone number of your host",
+       "Return ticket or car papers",
+       "The insurance document that came with the visa",
+       "Nusuk permit, if you will perform Umrah",
+       "Medicine in its original box with the prescription"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "At the border an officer can ask about your plan and make the final decision about entry. Short, honest answers and matching papers are enough for most travellers."
+     }
+    ]
+   },
+   {
+    "heading": "Before your second and third trip",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "A multiple entry visa is easy to forget between trips. Check four things each time: the visa's expiry date, the days you have already used, your passport's validity and your UAE residence. The residence must still be valid, even if the Saudi visa was issued many months ago. If you changed employer in the UAE or got a new passport, ask us before you book."
+     }
+    ]
+   },
+   {
+    "heading": "Key takeaways",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "UAE residents of any profession can apply for the eVisa.",
+       "Passport: at least six months. UAE residence: at least three months.",
+       "One year is the period for entering; 90 days is the limit on stay.",
+       "Umrah is allowed outside the Hajj season, with a Nusuk permit.",
+       "Children need their own visa, after the parent has applied."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What to send us for a quick answer",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Passport expiry date of each traveller",
+       "UAE residence expiry date of each traveller",
+       "Age of each child",
+       "Planned entry date and city",
+       "Purpose of the trip, and whether you will perform Umrah",
+       "Any earlier Saudi visa, refusal or overstay"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "With these details we can tell you if you can apply now, or if something must be renewed first. You do not need to send money or book a flight to get this answer."
+     }
+    ]
+   },
+   {
+    "heading": "Frequently asked questions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<strong>Does my profession matter?</strong> Residents of GCC countries have been able to apply regardless of profession since March 2023. The application still asks for your job, so write it as it appears in your residence record."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can I extend the visa inside Saudi Arabia?</strong> Plan as if you cannot. Leave before your permitted stay ends and ask about another visa type if you need more time."
+     },
+     {
+      "t": "p",
+      "html": "<strong>What if my UAE residence is cancelled after I get the visa?</strong> The visa was issued because you are a GCC resident. Ask us before you travel, because you may be refused entry."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Do I need a hotel booking?</strong> The form asks for an address in Saudi Arabia. A hotel booking or the address of the relative you will visit is useful at the border too."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can I enter through any airport?</strong> The eVisa is used at the Kingdom's international airports, and at land and sea borders that accept it. Tell us your route and we will check it."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Is the fee returned if I am refused?</strong> No. The application fee is not refundable, so it is worth checking the documents first."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can my parents visiting me in Dubai use this route?</strong> Not on a UAE visit visa. Their own nationality decides if they can get an eVisa."
+     }
+    ]
+   },
+   {
+    "heading": "Official sources",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<a href=\"https://www.visitsaudi.com/en/travel-regulations\" rel=\"noopener\">Visit Saudi: travel regulations</a> · <a href=\"https://ksavisa.sa\" rel=\"noopener\">KSA Visa platform, Saudi Ministry of Foreign Affairs</a> · <a href=\"https://www.nusuk.sa\" rel=\"noopener\">Nusuk: Umrah permits</a>. Checked against published guidance on 23 December 2026. Rules can change at short notice, so we check them again on the day we apply."
+     }
+    ]
+   }
+  ],
+  "modified": "2026-12-23"
+ },
+ "/trade-license-reduction-of-payment-voucher-new/": {
+  "replace": true,
+  "summary": "Your renewal voucher may include charges for rent and staff housing that can be reviewed. We check every line before you pay.",
+  "description": "Trade license payment voucher in Dubai too high? See which lines can be reviewed, the Ejari and DEWA proof you need and the steps. Ask ProService.ae first.",
+  "sections": [
+   {
+    "heading": "Payment voucher reduction: the short answer",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "When you renew a Dubai trade license, the Department of Economy and Tourism (DET) issues a payment voucher that lists every charge. Some lines depend on your rent and on where the partners and employees live. If a line is based on missing or old information, you can send documents, such as Ejari and DEWA bills, and ask for a review before you pay."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "<strong>What can change:</strong> accommodation lines, rent-based lines and charges based on wrong data",
+       "<strong>What cannot change:</strong> fixed license fees and approvals you really need",
+       "<strong>When to ask:</strong> before you pay the voucher",
+       "<strong>Who decides:</strong> DET, Dubai Municipality or the authority that owns the charge"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "A reduction is never automatic, and no company can promise one. What we can do is read the voucher line by line and send the right proof."
+     }
+    ]
+   },
+   {
+    "heading": "What is a DET payment voucher?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "A payment voucher is the official bill for your license transaction. It shows a number, the license details, an expiry date and a list of charges. DET collects some of them for itself and others for different government bodies. Your new license is issued only after the voucher is paid."
+     },
+     {
+      "t": "p",
+      "html": "You see a voucher when you renew a license, issue a new one or make an amendment. This page is about renewals, because that is where the accommodation and rent lines matter most."
+     }
+    ]
+   },
+   {
+    "heading": "How to read your voucher",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Type of line",
+        "What it is based on",
+        "Can it be reviewed?"
+       ],
+       [
+        "License and trade name",
+        "Your license type and name",
+        "Usually fixed; check that nothing is listed twice"
+       ],
+       [
+        "Market fee",
+        "The rent in your registered lease",
+        "Yes, if the rent or unit is wrong"
+       ],
+       [
+        "Licensing accommodation",
+        "Where the partners or manager live",
+        "Yes, with proof of their own home"
+       ],
+       [
+        "Employee accommodation",
+        "Where the company's employees live",
+        "Yes, with proof for each employee"
+       ],
+       [
+        "Approvals from other authorities",
+        "Your activities",
+        "Only if the activity no longer applies"
+       ],
+       [
+        "Fines",
+        "Late renewal or violations",
+        "Through the authority that issued the fine"
+       ],
+       [
+        "Small service charges",
+        "The transaction itself",
+        "Fixed"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The names and numbers of the lines can differ between vouchers. Send us a clear copy and we will explain each one in plain words."
+     }
+    ]
+   },
+   {
+    "heading": "Accommodation lines for partners and employees",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "These lines exist because the authorities collect housing-related charges for people linked to the license. If a partner or employee already has a registered home in Dubai and pays through the DEWA bill, the same person may not need to be charged again through the license."
+     },
+     {
+      "t": "p",
+      "html": "To ask for a review, you normally show:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "The person's Ejari certificate, still valid",
+       "A recent DEWA bill for the same home",
+       "Emirates ID and visa page",
+       "Proof of the relationship, if the home is in the name of a husband, wife or parent",
+       "For company housing, the lease in the company's name and a list of the people who live there"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The address, name and dates must match. One old Ejari can stop the review for that person."
+     }
+    ]
+   },
+   {
+    "heading": "The market fee and your rent",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The market fee is calculated from the yearly rent of your business premises. If your rent went down, you moved to a smaller unit or the system still shows an old lease, the voucher may be higher than it should be. The answer is to correct the lease first."
+     },
+     {
+      "t": "ol",
+      "items": [
+       "Check the rent, unit number and dates on your <a href=\"/ejari/\">Ejari</a> certificate.",
+       "Compare them with the location shown on the license.",
+       "Renew or correct the Ejari if anything is different.",
+       "Ask for the voucher to be issued again with the new data."
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Some businesses remember a year when the market fee was removed. That was a temporary measure. Do not plan this year's budget on an old exemption."
+     }
+    ]
+   },
+   {
+    "heading": "Government support packages in 2026",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Dubai announced economic support packages for businesses in 2026. News reports in April said some companies saw lower renewal bills, while other charges were only postponed. The effect was not the same for every activity, and these measures have dates."
+     },
+     {
+      "t": "p",
+      "html": "So do not copy the discount another company received. Ask for a fresh voucher, check it against the current announcements and keep a copy. If a measure applies to you, we will point to the line it changes."
+     }
+    ]
+   },
+   {
+    "heading": "Documents to prepare",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Current trade license",
+       "Payment voucher, with all pages",
+       "Valid Ejari for the office, shop or warehouse",
+       "List of employees on the company's sponsorship",
+       "Ejari and DEWA bills for partners and employees who have their own homes",
+       "Lease and DEWA bill for company accommodation",
+       "Emirates ID copies",
+       "Last year's voucher, which helps us see what changed"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Send clear scans or PDFs. Photos with cut edges are a common reason for a second request."
+     }
+    ]
+   },
+   {
+    "heading": "How the review works, step by step",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "<strong>Send us the voucher</strong> as soon as DET issues it. Do not pay it yet.",
+       "<strong>We mark the lines</strong> that may be reviewed and explain why.",
+       "<strong>You send the proof</strong> for each partner and employee.",
+       "<strong>We check the proof</strong> for dates, names and addresses.",
+       "<strong>We submit the request</strong> to the authority responsible for the line.",
+       "<strong>The authority accepts, changes or refuses it.</strong> If it agrees, the voucher is updated.",
+       "<strong>You pay the final voucher</strong> and receive the renewed license."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "When to start",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Time before expiry",
+        "What to do"
+       ],
+       [
+        "60 days",
+        "Check the office Ejari and external approvals; ask staff for housing papers"
+       ],
+       [
+        "30 days",
+        "Clear any fines and request the voucher"
+       ],
+       [
+        "20 days",
+        "Send the review request with all proof"
+       ],
+       [
+        "10 days",
+        "Pay the final voucher, even if one line is still refused"
+       ],
+       [
+        "Expiry date",
+        "The renewed license should already be in your hands"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Do not let the license expire while you wait for a small reduction. A late renewal can bring fines and block visas, which costs more than the line you wanted to reduce. Our <a href=\"/trade-license-renewal/\">trade license renewal</a> page explains the full process."
+     }
+    ]
+   },
+   {
+    "heading": "If you cannot pay the full amount at once",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "A reduction and an instalment plan are different things. A reduction changes the amount. An instalment plan divides it. DET introduced payment by instalments over 12 months in 2018 for some cases, and several banks offer card instalments for government payments. Conditions change, so ask which option is open for your license today before you rely on it."
+     },
+     {
+      "t": "p",
+      "html": "If the business has stopped for a time, compare the cost of renewal with <a href=\"/freezing-of-license/\">freezing the license</a>. If it will not open again, <a href=\"/trade-license-liquidation-cancellation/\">cancel the license properly</a> instead of leaving it unpaid."
+     }
+    ]
+   },
+   {
+    "heading": "Common mistakes",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "<strong>Paying first and asking later.</strong> It is much easier to correct a voucher before payment.",
+       "<strong>Using an expired Ejari.</strong> The home lease must be valid on the day of the request.",
+       "<strong>Forgetting people who left.</strong> Cancel old visas so that your staff list is correct.",
+       "<strong>Sending DEWA bills from another address.</strong> The bill and the Ejari must show the same home.",
+       "<strong>Expecting last year's result.</strong> Each renewal is checked again.",
+       "<strong>Showing false housing papers.</strong> This is an offence and can hurt the company far more than the charge."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Example: a trading company with six employees",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "This example shows how a review is prepared. A trading company in Deira receives its renewal voucher. It has accommodation lines for one partner and six employees, and the rent-based line looks higher than last year."
+     },
+     {
+      "t": "p",
+      "html": "The partner owns a home in Dubai and has a DEWA bill in his name. Two employees rent flats with valid Ejari. Three share a flat rented by the company. One left in the summer, but his visa was never cancelled. The office moved to a smaller unit in March, and the license still shows the old one."
+     },
+     {
+      "t": "p",
+      "html": "The company first corrects the office location and cancels the old visa. Then it sends the housing papers for the partner and the five employees. Each line is reviewed separately, so some may be reduced and others may stay. The owner now knows what he is paying for and next year's file is almost ready."
+     }
+    ]
+   },
+   {
+    "heading": "How ProService.ae helps",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "A line-by-line explanation of your voucher",
+       "A list of the exact documents for each person",
+       "A check of the office Ejari and staff list",
+       "Submission and follow-up of the review request",
+       "Payment and collection of the renewed license",
+       "A file that you can use again next year"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "ProService.ae has handled PRO work in Dubai since 2010. Send your voucher on <a href=\"https://wa.me/971529086662\">WhatsApp +971 52 908 6662</a>. We will tell you honestly if there is nothing to reduce."
+     }
+    ]
+   },
+   {
+    "heading": "Which proof fits which person?",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Person",
+        "Housing situation",
+        "Proof to prepare"
+       ],
+       [
+        "Partner or manager",
+        "Owns a home in Dubai",
+        "Title deed or Ejari, and DEWA bill"
+       ],
+       [
+        "Partner or manager",
+        "Rents in his own name",
+        "Valid Ejari and recent DEWA bill"
+       ],
+       [
+        "Employee",
+        "Rents in his own name",
+        "Valid Ejari, DEWA bill, Emirates ID"
+       ],
+       [
+        "Employee",
+        "Lives with a husband, wife or parent",
+        "Family member's Ejari and proof of the relationship"
+       ],
+       [
+        "Several employees",
+        "Live in company housing",
+        "Company lease, DEWA bill and list of residents"
+       ],
+       [
+        "Employee",
+        "Rents a room without a contract",
+        "Usually no accepted proof, so the charge may stay"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The authority may ask for something else. We check the list again for each request."
+     }
+    ]
+   },
+   {
+    "heading": "Reduction, refund, exemption or instalments?",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "<strong>Reduction:</strong> a line becomes smaller because your proof is accepted before payment.",
+       "<strong>Correction:</strong> a line changes because the rent, location or staff list was wrong.",
+       "<strong>Exemption:</strong> a rule or a support package removes a charge for a group of businesses, normally for a limited time.",
+       "<strong>Refund:</strong> money is returned after payment, through a separate request.",
+       "<strong>Instalments:</strong> the total stays the same, but you pay it in parts."
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Knowing the right word helps you ask the right authority, and it saves a visit."
+     }
+    ]
+   },
+   {
+    "heading": "Keep your next voucher low",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Cancel the visa of every employee who leaves",
+       "Renew the office Ejari before it ends",
+       "Ask staff for a new Ejari each time they move home",
+       "Remove activities that you no longer use, if they bring extra approvals",
+       "Save every voucher and receipt in one folder"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Key takeaways",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Check the voucher before you pay it.",
+       "Accommodation and rent lines are the ones most often reviewed.",
+       "Ejari, DEWA bill and Emirates ID must agree with each other.",
+       "The authority decides, line by line.",
+       "Never risk a late renewal for a small reduction."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What to send us for a quick check",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Send the full voucher, the license and the office Ejari. Add the number of partners and employees and tell us who has a home contract in Dubai. That is enough for a first opinion. If no line can be reviewed, we will say so and you can pay the same day without losing time."
+     }
+    ]
+   },
+   {
+    "heading": "Frequently asked questions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<strong>Can every payment voucher be reduced?</strong> No. If the rent, staff list and housing data are already correct, there may be nothing to change."
+     },
+     {
+      "t": "p",
+      "html": "<strong>How much can I save?</strong> It depends on your voucher, your staff and the proof. We do not quote a figure before we have seen the lines."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can I ask after I have paid?</strong> Ask us, but do not count on it. A refund is a separate request to the authority that received the money, and it has its own conditions."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Do employees who live in Sharjah count?</strong> They have no Dubai Ejari, so the proof is different. Send us their details and we will check what the authority accepts."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Does this apply to free zone companies?</strong> Not in the same way. Free zone companies pay their own authority and receive a different invoice."
+     },
+     {
+      "t": "p",
+      "html": "<strong>How long is the voucher valid?</strong> The expiry date is printed on it. If it expires, a new voucher is issued and the amount can change."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can I renew by SMS and still ask for a review?</strong> SMS renewal is made for simple cases. If you want a line reviewed, get the voucher checked before you use the payment link."
+     }
+    ]
+   },
+   {
+    "heading": "Official sources",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<a href=\"https://www.investindubai.gov.ae\" rel=\"noopener\">Invest in Dubai (DET)</a> · <a href=\"https://www.dm.gov.ae/payment-facilities/\" rel=\"noopener\">Dubai Municipality: payment facilities and refunds</a> · <a href=\"https://dubailand.gov.ae\" rel=\"noopener\">Dubai Land Department (Ejari)</a>. Checked on 23 December 2026. The authorities do not publish one fixed list of reductions, so the accommodation section describes how requests are handled in practice and the authority decides each case."
+     }
+    ]
+   }
+  ],
+  "modified": "2026-12-23"
+ },
+ "/international-visa-services/": {
+  "description": "International visa services in Dubai for UAE residents: Schengen, UK, Saudi, USA and more. Documents, steps and timing explained. Ask ProService.ae now.",
+  "summary": "Travel visas for UAE residents, families and companies. We confirm the route, prepare the file and follow the application for you.",
+  "sections": [
+   {
+    "heading": "International visa services from Dubai: the short answer",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "If you live in the UAE and your passport needs a visa for another country, you can usually apply from here. The route depends on the country: an online eVisa, a visa application centre, or the embassy or consulate. ProService.ae tells you which route applies to your nationality, prepares the file, books the appointment where one is needed and follows the application."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "<strong>Who we help:</strong> UAE residents, families and companies",
+       "<strong>Visa types:</strong> tourist, family visit, business and Umrah",
+       "<strong>Where:</strong> Dubai, Sharjah, Abu Dhabi and Al Ain",
+       "<strong>Who decides:</strong> only the embassy or immigration authority of the country you will visit"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Three ways to apply for a visa from the UAE",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Route",
+        "How it works",
+        "Do you go in person?"
+       ],
+       [
+        "eVisa",
+        "Form, documents and payment online; the visa comes by email",
+        "Normally no"
+       ],
+       [
+        "Visa application centre",
+        "Form online, then documents and fingerprints at the centre",
+        "Yes, for fingerprints and photo"
+       ],
+       [
+        "Embassy or consulate",
+        "The mission receives the file, and may ask for an interview",
+        "Often yes"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "We can prepare and check everything for you. We cannot give your fingerprints or attend an interview in your place, and nobody else can either."
+     }
+    ]
+   },
+   {
+    "heading": "Popular destinations",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Each country has its own page with the documents we normally ask for:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "<strong>Europe:</strong> <a href=\"/schengen/\">Schengen visa</a>, <a href=\"/uk/\">United Kingdom</a>, <a href=\"/ireland/\">Ireland</a>, <a href=\"/romania/\">Romania</a>, <a href=\"/albania/\">Albania</a>, <a href=\"/turkey/\">Turkey</a>",
+       "<strong>GCC and Middle East:</strong> <a href=\"/saudi-arabia/\">Saudi Arabia</a>, <a href=\"/saudi-multiple-entry-visa/\">Saudi multiple entry visa</a>, <a href=\"/umrah/\">Umrah</a>, <a href=\"/oman/\">Oman</a>, <a href=\"/bahrain/\">Bahrain</a>, <a href=\"/jordan/\">Jordan</a>, <a href=\"/lebanon/\">Lebanon</a>",
+       "<strong>Asia:</strong> <a href=\"/india/\">India</a>, <a href=\"/china/\">China</a>, <a href=\"/japan/\">Japan</a>, <a href=\"/singapore/\">Singapore</a>, <a href=\"/thailand/\">Thailand</a>, <a href=\"/malaysia/\">Malaysia</a>, <a href=\"/kazakhstan/\">Kazakhstan</a>",
+       "<strong>The Americas:</strong> <a href=\"/usa/\">United States</a>, <a href=\"/canada/\">Canada</a>, <a href=\"/mexico/\">Mexico</a>, <a href=\"/brazil/\">Brazil</a>",
+       "<strong>Africa:</strong> <a href=\"/egypt/\">Egypt</a>, <a href=\"/morocco/\">Morocco</a>, <a href=\"/kenya/\">Kenya</a>, <a href=\"/ghana/\">Ghana</a>, <a href=\"/south-africa/\">South Africa</a>",
+       "<strong>Australia and Pacific:</strong> <a href=\"/australia/\">Australia</a>, <a href=\"/new-zealand/\">New Zealand</a>"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Documents most countries ask for",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Document",
+        "What to check"
+       ],
+       [
+        "Passport",
+        "Valid well after the trip, with empty pages"
+       ],
+       [
+        "UAE residence visa and Emirates ID",
+        "Valid for several months after your return"
+       ],
+       [
+        "Photo",
+        "Recent, in the size that country wants"
+       ],
+       [
+        "Bank statements",
+        "Stamped or official, showing your normal salary and spending"
+       ],
+       [
+        "Employer letter (NOC)",
+        "Job title, salary, joining date and approved leave"
+       ],
+       [
+        "Trade license",
+        "For business owners and partners"
+       ],
+       [
+        "Travel plan",
+        "Flights and hotels that match the dates in the form"
+       ],
+       [
+        "Travel insurance",
+        "For countries that require it, such as the Schengen states"
+       ],
+       [
+        "Family papers",
+        "Marriage and birth certificates, translated if needed"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Your list may be shorter or longer. It depends on your passport, your job and the purpose of the trip."
+     }
+    ]
+   },
+   {
+    "heading": "When to apply",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Early enough for a delay, but not before the date the country allows. These are two examples from official guidance:"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "Destination",
+        "Earliest",
+        "Normal decision time"
+       ],
+       [
+        "Schengen area",
+        "Six months before the trip, and at least 15 days before",
+        "15 days, up to 45 in some cases"
+       ],
+       [
+        "United Kingdom, Standard Visitor",
+        "Three months before the trip",
+        "Usually within three weeks after the appointment"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The time for a decision starts after your appointment, not on the day you call us. Before summer and the December holidays, appointments in Dubai can be hard to find, so start two to three months before you travel."
+     }
+    ]
+   },
+   {
+    "heading": "Schengen: which country should you choose?",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Apply to the country that is your main destination. If you will visit several, choose the one where you will spend the most time. If the time is equal, choose the first country you enter. Your passport should be valid for at least three months after you leave the area, and you need medical insurance."
+     },
+     {
+      "t": "p",
+      "html": "Do not apply to a country only because its appointments are free. If your hotel bookings show a different main destination, the consulate can refuse the visa."
+     }
+    ]
+   },
+   {
+    "heading": "Your UAE residence matters",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Embassies want to see that you will come back to the UAE. A residence visa that ends soon after the trip makes that harder to show, and many countries set a minimum validity. Check it before you book anything."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "If your residence ends within six months, ask us if you should renew it first",
+       "If you are changing jobs, wait until the new visa is issued",
+       "If you are in the UAE on a visit visa, many consulates will ask you to apply in your home country",
+       "If you sponsor your family, check each person's expiry date"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "How our service works",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "<strong>Tell us four things:</strong> nationality, country, travel dates and purpose.",
+       "<strong>We confirm the route</strong> and send you one document list.",
+       "<strong>You send the documents</strong> on WhatsApp or bring them to our office in Al Qusais.",
+       "<strong>We check the file</strong> for gaps, wrong dates and things that do not match.",
+       "<strong>We complete the form</strong> and book the appointment, if one is needed.",
+       "<strong>You attend</strong> for fingerprints or an interview, where the country asks for it.",
+       "<strong>We follow the application</strong> and check the visa with you when it arrives."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Why visas are refused",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "<strong>Money that appears suddenly.</strong> A large deposit just before the application needs an explanation.",
+       "<strong>A plan that does not make sense.</strong> Three weeks of holiday on two weeks of approved leave is a clear problem.",
+       "<strong>Weak proof of return.</strong> Show your job, business, family and home in the UAE.",
+       "<strong>Different information in different papers.</strong> Job title and salary must match everywhere.",
+       "<strong>Hiding an old refusal.</strong> Say it honestly and explain what has changed.",
+       "<strong>False documents.</strong> They can lead to a long ban, so we do not accept them."
+      ]
+     },
+     {
+      "t": "p",
+      "html": "If you were refused before, bring the refusal letter. The reason in the letter tells us what to correct before you apply again."
+     }
+    ]
+   },
+   {
+    "heading": "Families and children",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Every traveller needs a separate application, even a baby. For a child who travels with one parent, or with relatives, many countries ask for a consent letter and the birth certificate. If the wife or children are sponsored in the UAE, add the sponsor's passport, visa and employer letter. We prepare a family's files together, so that dates, hotels and money match in all of them."
+     }
+    ]
+   },
+   {
+    "heading": "Business travel for companies",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Companies often need visas for a sales manager, a technician or a team going to an exhibition. The file needs an invitation from the host company, a letter from your company that says who pays, and the trade license. We can keep a simple record of your staff's passports and visas, so the next trip starts with a file that is almost ready."
+     },
+     {
+      "t": "p",
+      "html": "A business visit visa is normally for meetings, fairs and negotiations. It is not a work permit. If your employee will do paid work in the other country, a different visa is usually required."
+     }
+    ]
+   },
+   {
+    "heading": "Example: a first trip to Italy and France",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "This example shows how we plan a case. A couple living in Dubai want ten days in Europe in July: six nights in Italy and four in France. Italy is the main destination, so the application goes to Italy, even though their flight lands in Paris."
+     },
+     {
+      "t": "p",
+      "html": "They contact us in April. The husband's residence is valid for a year, but his wife's expires in August, so they renew hers first. Then we prepare the two files: employer letter, bank statements, insurance, hotel bookings for both countries and the marriage certificate. They give their fingerprints in May and still have several weeks for a decision before the flight."
+     }
+    ]
+   },
+   {
+    "heading": "What we will never promise",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Guaranteed approval, because only the authorities decide",
+       "A decision date, because each mission works at its own speed",
+       "An appointment that does not exist",
+       "A visa with false papers"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "What you do get is a clear answer about your chances, a complete file and a written quote that shows visa fees and our service charge separately."
+     }
+    ]
+   },
+   {
+    "heading": "Which documents fit your situation?",
+    "blocks": [
+     {
+      "t": "table",
+      "rows": [
+       [
+        "You are",
+        "Add these to the basic file"
+       ],
+       [
+        "Employee",
+        "Employer letter with approved leave, and salary certificate or payslips"
+       ],
+       [
+        "Business owner",
+        "Trade license, company bank statements and a letter on company paper"
+       ],
+       [
+        "Freelancer",
+        "Freelance permit, contracts or invoices, and personal bank statements"
+       ],
+       [
+        "Husband or wife who does not work",
+        "Sponsor's documents and the marriage certificate"
+       ],
+       [
+        "Student",
+        "School or university letter, and the parents' documents"
+       ],
+       [
+        "Retired person",
+        "Pension, savings or proof from the family member who pays"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Tourist, visit, business or transit?",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "<strong>Tourist visa:</strong> holidays and sightseeing, supported by hotels and a travel plan.",
+       "<strong>Family or friend visit:</strong> an invitation, the host's identity and proof of the relationship.",
+       "<strong>Business visit:</strong> an invitation from the company and a letter from your employer.",
+       "<strong>Transit visa:</strong> needed in some airports, even if you do not leave the building. It depends on your nationality.",
+       "<strong>Study or work:</strong> a long-stay visa with different rules. It cannot be replaced by a tourist visa."
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Choose the visa for what you will really do. A wrong category is one of the easiest reasons for a refusal."
+     }
+    ]
+   },
+   {
+    "heading": "How to avoid fake visa websites",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Check that an eVisa website is the official one of that country",
+       "Do not trust a person who sells an \"embassy contact\" or a secret appointment",
+       "Keep your application number and receipt",
+       "Check the visa on the official website when it is possible",
+       "Never send your passport photo to an unknown number"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "When the visa arrives, check this first",
+    "blocks": [
+     {
+      "t": "ol",
+      "items": [
+       "Your name and passport number, letter by letter",
+       "The first and last date on which you can enter",
+       "The number of days you can stay",
+       "The number of entries: one, two or multiple",
+       "The countries where it is valid"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Tell us the same day if something is wrong. A mistake is easier to correct before you travel. Remember also that a visa lets you ask for entry; the officer at the border makes the final decision."
+     }
+    ]
+   },
+   {
+    "heading": "Key takeaways",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "The route depends on the country and on your nationality.",
+       "Keep your UAE residence valid well after the trip.",
+       "Start two to three months early in busy seasons.",
+       "The dates, job and money must match in every document.",
+       "Nobody can guarantee a visa."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "How to prepare your bank statements",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Bank statements are the part of the file that visa officers read most carefully. They should tell the same story as your employer letter."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Use the account where your salary arrives, not an empty second account",
+       "Get statements for at least the last three months, or longer if the country asks",
+       "Explain any large deposit with a sale contract, bonus letter or transfer record",
+       "If a relative pays for the trip, add a sponsor letter and the relative's own statements",
+       "Do not borrow money for a few days to make the balance look higher"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What to send us for a quick answer",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Send your nationality, the country you want to visit, your travel dates, the purpose of the trip and the expiry date of your UAE residence. Tell us about any earlier refusal too. We will reply with the route, the document list and the earliest realistic date for travel."
+     }
+    ]
+   },
+   {
+    "heading": "Frequently asked questions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<strong>Can I apply from the UAE if I am not a UAE citizen?</strong> Yes, in most cases. Residents normally apply at the mission or visa centre that covers the UAE."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can ProService.ae apply without me?</strong> For most eVisas, yes. If fingerprints or an interview are required, you must attend in person."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Should I buy the flight before the visa?</strong> We suggest a booking you can change or cancel. Buy the final ticket after the visa is issued."
+     },
+     {
+      "t": "p",
+      "html": "<strong>How much money must I show in the bank?</strong> It depends on the country, the length of the trip and who pays. We check the official rule for your destination and look at your statements before you apply."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Can I apply again after a refusal?</strong> Usually yes, but only when the reason for the refusal has been corrected."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Do UAE citizens need these services?</strong> Emirati passport holders can enter many countries without a visa. We can still check the rules for a destination or prepare a business visa."
+     },
+     {
+      "t": "p",
+      "html": "<strong>Do you help with visas for the UAE too?</strong> Yes. See our <a href=\"/uae-visa-service/\">UAE visa services</a> and <a href=\"/toursit-visa/\">UAE tourist visa</a> pages."
+     }
+    ]
+   },
+   {
+    "heading": "Official sources",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<a href=\"https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en\" rel=\"noopener\">European Commission: applying for a Schengen visa</a> · <a href=\"https://www.gov.uk/standard-visitor/apply-standard-visitor-visa\" rel=\"noopener\">GOV.UK: Standard Visitor visa</a>. Checked on 23 December 2026. Other countries publish their own rules, and we check them for your nationality before each application. Ask us on <a href=\"https://wa.me/971529086662\">WhatsApp +971 52 908 6662</a>."
+     }
+    ]
+   }
+  ],
+  "modified": "2026-12-23"
  }
 }

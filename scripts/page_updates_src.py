@@ -593,5 +593,8 @@ D["/pro-services/"]["sections"].insert(i, S("PRO guides for other emirates and c
   UL('<a href="/2026/12/18/pro-services-abu-dhabi/">PRO services in Abu Dhabi</a>: ADRA licences on TAMM, Tawtheeq and visas',
      '<a href="/2026/12/18/pro-services-sharjah/">PRO services in Sharjah</a>: SEDD licences, lease attestation and Chamber membership',
      '<a href="/2026/12/18/typing-center-vs-pro-company-dubai/">Typing center vs PRO company in Dubai</a>: which one you need')))
+# Four service pages rewritten to 2,000+ words (23 Dec 2026)
+import page_long_sections
+page_long_sections.add(D, S, P, UL, OL, TB, faq, WA)
 json.dump(D, open(os.path.join(R, "content/page-updates.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("quick wins added")

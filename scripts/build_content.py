@@ -322,8 +322,15 @@ if os.path.exists(PU):
             changes.append((q['path'],'description',old_d,u['description'],'Written description replaces leftover theme text (audit F-04, Dec 2026)'))
             q['description']=u['description']
         if u.get('sections'):
+            if u.get('replace'):  # old text was wrong or named another company; keep it in the change log
+                old=' '.join(b.get('html','') for x in q['sections'] for b in x['blocks'])
+                changes.append((q['path'],'body',old,'Replaced by the new sections','Old text named another company, used outdated rules or gave fee amounts (23 Dec 2026)'))
+                q['sections']=[]
             q['sections']=q['sections']+u['sections']
+            q['needsContent']=False
             changes.append((q['path'],'body','',f"{len(u['sections'])} sections added",'Page expanded with eligibility, documents, steps and FAQs (audit F-05, Dec 2026)'))
+        if u.get('summary'):
+            changes.append((q['path'],'summary',q.get('summary') or '',u['summary'],'Intro line rewritten to match the page (23 Dec 2026)')); q['summary']=u['summary']
         if u.get('modified'): q['modified']=u['modified']
 # Tag and category pages: their own titles, so they do not copy the service page titles (audit F-08).
 for a in out['archives']:

@@ -133,7 +133,7 @@ function ServicePage({ page }: { page: Page }) {
 function CountriesIndex({ page }: { page: Page }) {
   return (
     <>
-      <PlainHero title={page.h1} summary="Travel visa applications prepared and submitted from Dubai. Choose a country to see the documents required." crumbs={[{ name: page.h1 }]} />
+      <PlainHero title={page.h1} summary={page.summary || "Travel visa applications prepared and submitted from Dubai. Choose a country to see the documents required."} crumbs={[{ name: page.h1 }]} />
       <section className="bg-mist py-14"><div className="container-x grid gap-5 md:grid-cols-2">
         {regions.map((r) => (
           <article key={r.name} className="rounded-2xl border border-line bg-white p-6 shadow-sm sm:p-7">
@@ -142,6 +142,16 @@ function CountriesIndex({ page }: { page: Page }) {
           </article>
         ))}
       </div></section>
+      {page.sections.length > 0 && (
+        <section className="container-x py-14"><div className="grid gap-5 md:grid-cols-2">
+          {page.sections.map((x, i) => (
+            <article key={i} className={`rounded-2xl border border-line bg-white p-6 shadow-sm sm:p-7 ${page.sections.length % 2 === 1 && i === page.sections.length - 1 ? "md:col-span-2" : ""}`}>
+              <h2 className="mb-4 text-xl font-bold tracking-tight text-navy">{x.heading}</h2>
+              <Blocks blocks={x.blocks} />
+            </article>
+          ))}
+        </div></section>
+      )}
       <EnquirySection topic="Visa for another country" />
     </>
   );

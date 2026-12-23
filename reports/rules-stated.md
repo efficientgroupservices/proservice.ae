@@ -174,3 +174,23 @@ Business Setup in Abu Dhabi (/2026/12/25/business-setup-abu-dhabi/):
 - ADDED licenses mainland companies through TAMM; leases registered in Tawtheeq; visas via ICP; health insurance compulsory. Sources: tamm.abudhabi, added.gov.ae, icp.gov.ae
 
 Expanded scheduled posts (21, 23, 26, 28, 30 Dec, 2 Jan): added sections on approvals for regulated technical work (Civil Defence, DEWA, Dubai Municipality), offshore companies and UAE corporate tax (UAE-incorporated companies are resident persons; return within nine months of period end), TRN verification on the FTA website, post-licence running costs, Sharjah vs Dubai vs Abu Dhabi, and keeping establishment card details in line with the licence. Sources: tax.gov.ae, dcd.gov.ae, dewa.gov.ae, dm.gov.ae
+
+
+## 23 Dec 2026: four service pages rewritten to 2,000+ words
+
+No fee amounts are stated on any of these pages.
+
+Instant License (/instant-license/):
+- Issued within about five minutes for activities that need no external approval; electronic memorandum; virtual site for the first year only; Dubai Chamber membership for commercial activities; GDRFA and MOHRE establishment cards, with the option to employ three people; a valid location is needed at renewal or on any amendment. Sources: investindubai.gov.ae, mediaoffice.ae
+
+Saudi Multiple Entry Visa (/saudi-multiple-entry-visa/):
+- eVisa open to GCC residents whatever their profession since March 2023; passport valid six months, residence three months; applicants 18+, parent applies first; multiple entry valid one year, stay up to 90 days; single entry valid three months; Umrah outside the Hajj season; fee not refundable. Sources: Visit Saudi guidance as reported by Gulf News and Khaleej Times (the Visit Saudi page itself could not be opened by the checking tool)
+- Public guides disagree on whether 90 days is per stay or in total, so the page tells readers to follow their own visa.
+
+Payment Voucher (/trade-license-reduction-of-payment-voucher-new/):
+- Market fee is based on rent; accommodation lines can be reviewed with Ejari and DEWA proof. NOT confirmed by a published official list: described on the page as practice, decided by the authority. Sources: practitioner guides
+- 12-month instalments introduced by DED in 2018; 2026 support package. Sources: Gulf News, Khaleej Times (8 April 2026)
+
+International Visa Services (/international-visa-services/):
+- Schengen: main destination rule, 6 months to 15 days before travel, decision in 15 days (up to 45), passport valid three months after leaving, medical insurance. Source: European Commission
+- UK Standard Visitor: apply up to three months before travel, decision usually within three weeks. Source: GOV.UK
