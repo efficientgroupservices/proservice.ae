@@ -121,7 +121,7 @@ export default function Home() {
             <Eyebrow>Featured services</Eyebrow>
             <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-navy">Our most requested services</h2>
             <p className="mt-3 text-muted">From a new trade licence to long-term residency, these are the services customers ask us about most.</p>
-            <Link href="/pro-services/" className="mt-6 inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-bold text-white hover:bg-accent-dark">View all services <Icon name="arrow" className="h-4 w-4" /></Link>
+            <Link href="/pro-services/" className="mt-6 inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-bold text-white hover:bg-accent-dark">PRO services in Dubai <Icon name="arrow" className="h-4 w-4" /></Link>
           </div>
           <div className="grid gap-5 sm:grid-cols-3">
             {featured.map((f, i) => (
