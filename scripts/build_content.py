@@ -235,6 +235,7 @@ for p in pages:
     if len([x for x in allp if x not in(40,100)])>1: prices.append((path,price,'; '.join(str(x) for x in allp)))
     t,d=seo_for(path,p['title'],kind,h1,summary)
     if p['slug']=='multiple-visa': canonical='/multiple-visa-2/'
+    elif p['slug']=='brazil-visa': canonical='/brazil/'  # same text as /brazil/ (audit F-07, approved 25 Dec 2026)
     else: canonical=path
     out['pages'].append({'path':path,'slug':p['slug'],'kind':kind,'name':name,'h1':h1,'title':t,'description':d,'canonical':canonical,'summary':summary,
       'price':price if price else None,'time':times[0] if times else None,'sections':secs,'modified':str(p['modified'])[:10],'needsContent':bool(empty)})
@@ -332,6 +333,11 @@ if os.path.exists(PU):
         if u.get('summary'):
             changes.append((q['path'],'summary',q.get('summary') or '',u['summary'],'Intro line rewritten to match the page (23 Dec 2026)')); q['summary']=u['summary']
         if u.get('modified'): q['modified']=u['modified']
+# Titles changed with the owner's approval (25 Dec 2026)
+NEW_TITLES={'/pro-services/':('PRO Services in Dubai for Companies | ProService.ae','Old title repeated the same words (approved 25 Dec 2026)')}
+for p in out['pages']:
+    if p['path'] in NEW_TITLES:
+        nt,why=NEW_TITLES[p['path']]; changes.append((p['path'],'title',p['title'],nt,why)); p['title']=nt
 # Tag and category pages: their own titles, so they do not copy the service page titles (audit F-08).
 for a in out['archives']:
     nt=f"{a['name']} Articles{SUFFIX}"

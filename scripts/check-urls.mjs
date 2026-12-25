@@ -41,7 +41,7 @@ for (const o of old) {
       const canon = pick(html, /<link rel="canonical" href="([^"]*)"/i);
       const nDesc = (html.match(/<meta name="description"/gi) || []).length, nH1 = (html.match(/<h1[\s>]/gi) || []).length;
       const wantT = planned.get(p + "|title") ?? o.title, wantD = planned.get(p + "|description") ?? o.description;
-      const wantC = p === "/multiple-visa/" ? "https://proservice.ae/multiple-visa-2/" : o.canonical;
+      const wantC = p === "/multiple-visa/" ? "https://proservice.ae/multiple-visa-2/" : p === "/brazil-visa/" ? "https://proservice.ae/brazil/" : o.canonical;
       const bad = [];
       if (title !== dec(wantT)) bad.push(`title is "${title}" but should be "${wantT}"`);
       if (desc !== dec(wantD)) bad.push(`description differs (got "${desc.slice(0, 60)}…")`);
