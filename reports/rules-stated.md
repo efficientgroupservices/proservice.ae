@@ -218,3 +218,34 @@ No government fee amounts are stated. Salary and income conditions are stated be
 - Renewal: SMS to 6969. Source: mediaoffice.ae (2021), Gulf News. No official page found for a 30-day grace period; the page says so.
 - Freelance: Green residence conditions (MOHRE permit, qualification, AED 360,000 a year for two years or financial solvency). Sources: icp.gov.ae, gdrfad.gov.ae
 - Tax for individuals: only above AED 1 million turnover in a calendar year; wage, personal investment and real estate investment income excluded. Source: mof.gov.ae, Cabinet Decision 49 of 2023
+
+
+## 29 Dec 2026 (scheduled post, written 26 Dec 2026): UBO Declaration in the UAE
+
+Page: /2026/12/29/ubo-declaration-uae/. Sources opened on 26 Dec 2026. No government fee is stated: none
+of the official pages opened publishes a fee for the UBO filing, and the post says so.
+
+Source C109: Cabinet Decision No. 109 of 2023 (copy on dda.gov.ae) https://dda.gov.ae/-/media/C7E07BE214574CDF87DA256B57575056.pdf
+Source C132: Cabinet Resolution No. 132 of 2023 (copy on afz.gov.ae) https://afz.gov.ae/documents/rules-and-regulations/anti-money-laundering/law/cabinet-resolution-132-2023-administrative-penalties.pdf
+Source MOE: Ministry of Economy briefing, 21 Dec 2023 (moet.gov.ae)
+Source DDA: Circulars 670 (3 Jun 2026) and 323 (16 Jun 2019), dda.gov.ae
+Source DM: Dubai Media Office, 2 Jun 2021 (Dubai Economy beneficial owner data) and 25 Jul 2021 (fines)
+Source FZ: DHCA UBO guidance (dhcc.ae), AFZ UBO page (afz.gov.ae), SAIF Zone UBO page (saif-zone.com)
+
+| # | Rule stated | Source |
+|---|---|---|
+| 1 | Decision 109 issued 6 Nov 2023, Official Gazette 763, replaced Decision 58 of 2020 | C109 |
+| 2 | Applies to registrars and legal persons including commercial free zones; exempt: wholly government-owned companies and their wholly owned companies, financial free zones, governmental partner | C109 art. 3 |
+| 3 | Companies owned by a listed company (or its majority-owned subsidiary) exempt from art. 6(1) | C109 art. 6 |
+| 4 | UBO test: 25% of capital or votes, direct or indirect, or control (appoint/dismiss most directors); joint holders; control by other means; senior management last | C109 art. 5 |
+| 5 | Data in the UBO register; data in the shareholder register | C109 arts. 8, 10 |
+| 6 | Deadlines: 60 days to create register and submit to registrar; 15 days for changes (registers and registrar); 14 days for extra data; nominee 15 days; nominee shares 15 days; notify recorded person 15 days; liquidator 30 days and 5 years | C109 arts. 8, 9, 10, 11, 15 |
+| 7 | Data given at incorporation, licensing, renewal, amendment; UAE-resident contact person | C109 art. 11 |
+| 8 | Registers confidential except legal disclosures | C109 art. 16 |
+| 9 | Grievance within 30 days; committee decides within 45 working days | C109 art. 19 |
+| 10 | Fines table (AED 5,000 to 100,000), written warnings, suspension and closure after third violation; issued 15 Dec 2023, Gazette 766 | C132 |
+| 11 | Registrars use a risk-based approach; sanctions escalate from warning to fines; licence suspension | MOE |
+| 12 | DDA: AXS portal, New Request > Company Services > UBO Submission; UBO a condition of licence issue and renewal; Bill and Ted example; 800-4-DDA (332) | DDA |
+| 13 | Dubai mainland (2021): e-service, service centres, SMS link before payment voucher, 6969 renewal link; fines after 30 Jun 2021 deadline. The post says to check the current DET route | DM |
+| 14 | DHCA uses Masaar portal and lists exemptions and data fields; AFZ portal and registers kept at premises, 800-2392; SAIF Zone e-portal and guides | FZ |
+| 15 | Worked example (Sara, Omar, fund) is a hypothetical illustration of the 25% test | (example, not a rule) |
