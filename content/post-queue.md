@@ -9,7 +9,7 @@ publishers on the exact phrase. Easiest first.
 
 - [x] dubai customs code registration (est. 12; page one: free zones and consultancies) (skipped 2026-12-26: dubaicustoms.gov.ae could not be opened from here, so fees and steps could only come from third-party pages)
 - [x] ubo declaration uae (est. 15; page one: DDA, AFZ, SAIF Zone, consultancies, law firms) (2026-12-29: /2026/12/29/ubo-declaration-uae/)
-- [ ] how to add partner in trade license in dubai (est. 10; page one: consultancies, Dubai Pulse data)
+- [x] how to add partner in trade license in dubai (est. 10; page one: consultancies, Dubai Pulse data) (2026-12-31: /2026/12/31/add-partner-trade-license-dubai/)
 - [ ] trade license name change dubai (est. 10; few results on the exact phrase)
 - [ ] dubai chamber membership renewal (est. 15; Dubai Chambers plus news items, no long guides)
 - [ ] how to get certificate of origin from dubai chamber (est. 15; Dubai Chambers and consultancies)

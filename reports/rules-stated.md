@@ -249,3 +249,42 @@ Source FZ: DHCA UBO guidance (dhcc.ae), AFZ UBO page (afz.gov.ae), SAIF Zone UBO
 | 13 | Dubai mainland (2021): e-service, service centres, SMS link before payment voucher, 6969 renewal link; fines after 30 Jun 2021 deadline. The post says to check the current DET route | DM |
 | 14 | DHCA uses Masaar portal and lists exemptions and data fields; AFZ portal and registers kept at premises, 800-2392; SAIF Zone e-portal and guides | FZ |
 | 15 | Worked example (Sara, Omar, fund) is a hypothetical illustration of the 25% test | (example, not a rule) |
+
+
+## 31 Dec 2026 (scheduled post, written 27 Dec 2026): How to Add a Partner in a Trade License in Dubai
+
+Page: /2026/12/31/add-partner-trade-license-dubai/. Sources opened on 27 Dec 2026. DET's own pages
+(investindubai.gov.ae, dubaidet.gov.ae) refused automated access (HTTP 403), and gdrfad.gov.ae and
+tax.gov.ae did not answer, so the post states no DET fee, document list or time, no tax deadline and no
+establishment card detail; it says where to check. Mainland rules come from the federal law and DET's
+2021 statement.
+
+Source CCL: Federal Decree-Law No. 32 of 2021 on Commercial Companies, English text on moet.gov.ae (Commercial+Companies.pdf)
+Source A25: Federal Decree-Law No. 20 of 2025 amending Decree-Law 32 of 2021 (Arabic, moet.gov.ae), issued 1 Oct 2025; replaces arts 3, 5, 8, 9, 14, 17, 32, 76, 78, 85, 105, 118, 208, 266, 275 and adds 15 bis (arts 71, 74, 75, 79, 80, 101 unchanged)
+Source C109: Cabinet Decision No. 109 of 2023, English version on moet.gov.ae
+Source C132: Cabinet Resolution No. 132 of 2023 (copy on afz.gov.ae)
+Source DM: Dubai Media Office, 3 Jun 2021, Dubai Economy full ownership procedures
+Source DDA: dda.gov.ae, Adding new members or shareholders
+Source DMCC: dmcc.ae share transfer guidelines; schedule of charges; guidance note Increase in Share Capital with New Shareholder (v4, 8 Jul 2025)
+
+| # | Rule stated | Source |
+|---|---|---|
+| 1 | LLC has 2 to 50 partners; one person may own an LLC | CCL art. 71 |
+| 2 | Above 50 partners: notify within 30 days; 3 months to adjust, extendable 3 months, else terminated | CCL art. 75 |
+| 3 | Federal law does not apply to free zone companies where free zone rules have a special provision | CCL art. 5 (as amended by A25) |
+| 4 | Memorandum states conditions of assignment of interests | CCL art. 42(1)(i), applied to LLC by art. 73 |
+| 5 | Assignment under official authenticated document, per the MOA; enforceable against company and third parties only from entry in commercial register | CCL art. 79 |
+| 6 | Sale to outsider: notify partners via manager; 30 days pre-emption; pro rata; free to sell after | CCL art. 80 |
+| 7 | MOA amendment / capital change needs three quarters of interests represented at general assembly; financial obligations not increased without unanimous consent | CCL art. 101 |
+| 8 | Partners register at head office; sent to authority and registrar each January | CCL art. 74 |
+| 9 | Share classes allowed per MOA, recorded in commercial register; Cabinet sets classes | A25, new art. 76(4) |
+| 10 | No ownership change registered without transferee's statement on beneficial owner change | C109 art. 8(5) |
+| 11 | UBO register and partners register updated within 15 days | C109 arts. 8(1), 10(1) |
+| 12 | Failure to update partners register or UBO register in 15 days: warning, then AED 15,000, then AED 30,000 | C132 table items 4 and 7 |
+| 13 | Full foreign ownership from 1 Jun 2021 for 1,000+ activities, except strategic-impact activities in seven sectors; Emirati partner not mandatory; existing licences unchanged; reduction or withdrawal of Emirati partner possible; no extra fees, guarantees or capital; LLC cannot become sole proprietorship under foreign name but can move to one-person LLC; amend MOA via Invest in Dubai | DM |
+| 14 | DDA: requester GM or legal representative; AXS portal or service centres at Dubai Studio City and Dubai Knowledge Park; AED 3,000 per transaction + AED 500 AoA amendment + AED 10 Knowledge + AED 10 Innovation Dirham; 5 working days; deliverables; document list; corporate member resolution notarised and embassy-attested; documents over one page sealed | DDA |
+| 15 | DMCC share transfer: active licence, no sanctions; document lists; portal path; steps; originals only for physical MOA/AOA or POA; 2–3 weeks | DMCC share transfer guidelines |
+| 16 | DMCC fees: share transfer AED 4,515; increase of share capital with new shareholder AED 7,224; cancellation after submission AED 515; all charges subject to AED 20 Knowledge and Innovation Dirham | DMCC schedule of charges |
+| 17 | DMCC capital increase with new shareholder: not for branches; licence valid throughout; not for dormant companies or with sanctions; security check for new individual shareholders, rejection may not be appealable; existing capital may increase, not decrease | DMCC guidance note |
+| 18 | Sole establishment: adding a partner means a change of legal form; ask DET (stated as guidance, no procedure given) | reasoning from CCL art. 71 and DM (legal form conversions) |
+| 19 | Worked example (Rania and Mark) is hypothetical | (example, not a rule) |
