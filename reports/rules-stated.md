@@ -288,3 +288,27 @@ Source DMCC: dmcc.ae share transfer guidelines; schedule of charges; guidance no
 | 17 | DMCC capital increase with new shareholder: not for branches; licence valid throughout; not for dormant companies or with sanctions; security check for new individual shareholders, rejection may not be appealable; existing capital may increase, not decrease | DMCC guidance note |
 | 18 | Sole establishment: adding a partner means a change of legal form; ask DET (stated as guidance, no procedure given) | reasoning from CCL art. 71 and DM (legal form conversions) |
 | 19 | Worked example (Rania and Mark) is hypothetical | (example, not a rule) |
+
+
+## 28 Dec 2026: GDRFA Tax Registration Update (owner's request)
+
+Page: /2026/12/28/gdrfa-tax-registration-update-dubai/. Sources opened on 28 Dec 2026.
+NOT CONFIRMED BY A PUBLIC OFFICIAL PAGE: rules 1 to 3. The notice was not on the GDRFA home page, the Smart
+Channel login page or the establishment card data page. The post says so and tells readers to check their own
+account or call Amer. If a screenshot of the notice becomes available, update the post.
+
+| # | Rule stated | Source |
+|---|---|---|
+| 1 | Dubai establishments add TIN, VAT status and VAT TRN on the GDRFA Smart Channel | Facebook page Legal Talks With Aminul (Nov 2026), describing a GDRFA notification |
+| 2 | Date 15 December 2026 | same, unconfirmed |
+| 3 | Account restricted until the details are submitted; no fine mentioned | same, unconfirmed |
+| 4 | TIN is the first 10 digits of the company's own 15-digit TRN; tax group members use their own; persons in scope without a tax registration register with the FTA to get one | MoF Electronic Invoicing Guidelines, Oct 2026, pp. 3, 7, 40, 42 |
+| 5 | E-invoicing address 0235 + TIN; ASP and go-live dates by revenue group and for government entities; consumer sales out of scope | same, pp. 3, 6, 14-15, 20, 47 |
+| 6 | Tax Group TIN cannot be used for e-invoicing | tax.gov.ae notice |
+| 7 | Tax record changes reported in 20 business days; FTA usually takes 20 business days; one amendment per tax type at a time; name change documents; phone 600 599 994 | tax.gov.ae, Tax Records Amendment |
+| 8 | All taxable persons must register for corporate tax | tax.gov.ae, Corporate Tax Registration (Arabic) |
+| 9 | Lifting a ban on an establishment file needs a letter that the violation is corrected | gdrfad.gov.ae node 14052 |
+| 10 | Amer 800 5111, +971 4 313 9999, amer@gdrfad.gov.ae | gdrfad.gov.ae contact and complaint pages |
+| 11 | Dubai Islamic Bank and DEWA also collect company tax details | dib.ae, dewa.gov.ae |
+| 12 | GDRFA does not ask for personal details by phone or email | Gulf News, quoting GDRFA Dubai |
+| 13 | Worked example (Deira trading LLC) and sample TRN are invented | (example, not a rule) |
