@@ -293,6 +293,14 @@ if os.path.exists(up_file):
         if u.get('modified'): q['modified']=u['modified']
 # New articles written for the site (not in the old WordPress database)
 np_file=os.path.join(R,'content/new-posts.json')
+# Owner's rhythm since 28 Dec 2026: a post, then one day of pause. Stop if two posts are closer than that.
+if os.path.exists(np_file):
+    import datetime as _dt
+    ds=sorted(n['date'] for n in json.load(open(np_file,encoding='utf-8')) if n['date']>='2026-12-28')
+    ds=ds[ds.count('2026-12-28')-1:] if '2026-12-28' in ds else ds
+    for a,b in zip(ds,ds[1:]):
+        if (_dt.date.fromisoformat(b)-_dt.date.fromisoformat(a)).days<2:
+            raise SystemExit(f'Posts on {a} and {b} are too close. The owner wants one post every second day (28 Dec 2026): give the new post the date two days after the last scheduled one ({ds[-1]} is the latest date in content/new-posts.json). The empty days are pause days; do not fill them.')
 if os.path.exists(np_file):
     for n in json.load(open(np_file,encoding='utf-8')):
         y,m,dd=n['date'].split('-'); path=f'/{y}/{m}/{dd}/{n["slug"]}/'
