@@ -312,3 +312,29 @@ account or call Amer. If a screenshot of the notice becomes available, update th
 | 11 | Dubai Islamic Bank and DEWA also collect company tax details | dib.ae, dewa.gov.ae |
 | 12 | GDRFA does not ask for personal details by phone or email | Gulf News, quoting GDRFA Dubai |
 | 13 | Worked example (Deira trading LLC) and sample TRN are invented | (example, not a rule) |
+
+
+## 1 Jan 2027: Trade License Name Change in Dubai (scheduled post, written 28 Dec 2026)
+
+Page: /2027/01/01/trade-license-name-change-dubai/. Sources opened on 28 Dec 2026.
+Keyword "trade license name change dubai": Google autocomplete (gl=ae) returns the exact phrase for "change trade
+name dubai"; page one is free zone pages (JAFZA, PCFC, Meydan FZ blog), GDRFA and consultancies. Difficulty
+estimate 10 (no paid tool).
+NOT OPENED (blocked from here): Invest in Dubai / DET (403), GDRFA (503), tax.gov.ae (503 / connection closed).
+The post gives no DET fee, time or document list, no GDRFA fee and no FTA time limit, and says where to check.
+
+| # | Rule stated | Source |
+|---|---|---|
+| 1 | Company has a trade name followed by legal form; no registration of an existing or confusingly similar name; name changed by special decision of the general assembly, approved by the competent authority and acceptable to the Registrar; rights, obligations and proceedings unaffected | CCL (Federal Decree-Law 32/2021) art. 12 |
+| 2 | Documents and contracts show name, legal form, registration number and address | CCL art. 13(2) |
+| 3 | MOA and amendments in Arabic, authenticated, otherwise void | CCL art. 14(1) |
+| 4 | Amendment valid once entered in commercial register; notify competent authority and Registrar within 15 working days of change in registered particulars including name | CCL art. 15(1), 15(3) |
+| 5 | LLC name derived from object or partners' names, followed by "LLC"; sole proprietorship wording; managers personally liable for breach | CCL art. 72 |
+| 6 | MOA amendment in LLC needs three quarters of interests represented at general assembly unless MOA says more | CCL art. 101 |
+| 7 | DDA Change Company Name (FZ-LLC): GM or legal representative; AXS portal or centres at Dubai Studio City and Dubai Knowledge Park; AED 2,000 + AED 500 AoA amendment + AED 10 Knowledge + AED 10 Innovation Dirham; 4 working days; documents members' resolution, undertaking letter, newspaper ads English and Arabic; corporate member resolution notarised and embassy-attested; documents over one page sealed; deliverables amended licence, amended AoA, certificate of name change | dda.gov.ae change-company-name-fz-llc |
+| 8 | DDA Change Branch Company Operating Name: AED 2,000 + AED 20; 2 working days; resolution notarised and embassy-attested; amended licence and certificate | dda.gov.ae change-branch-company-operating-name |
+| 9 | DMCC: name change by Special Resolution (75% of votes cast at a General Meeting after notice); filed within 7 business days; Registrar publishes; new name entered, Certificate of Name Change issued; effective on certificate date; rights and proceedings unaffected; branch notifies parent name change within 14 business days; Registrar may direct a change, comply within 30 business days | DMCC Company Regulations 2024 (updated 2 Jan 2025), arts. 16, 17 and definitions |
+| 10 | DMCC charges: Company Name Change AED 4,515; Apply/Change Operating Name AED 1,515; Suffix change free; variation agreement AED 500 per unit; Arabic letters change company name AED 215; all subject to AED 20 Knowledge and Innovation Dirham | DMCC schedule of charges |
+| 11 | JAFZA: Dubai Trade portal, Registration Amendment – Approval, Change Operating Name for Company, originals by courier; FZE/FZCo and branch documents; fees AED 200 certificate, AED 200 share certificate, AED 1,500 + 5% VAT advertisements, AED 500 nameplate, AED 200 per MOA amendment; courier AED 10/20; 21 working days | jafza.ae change-of-companys-name |
+| 12 | MOHRE Updating the establishment file: valid licence, amendment registered by economic department, establishment card, authorised signatory; documents; free on website and app apart from government fees; 2 working days | mohre.gov.ae updating-the-establishment-file-2022 |
+| 13 | Worked example (Sand Dune Marketing LLC to Northline Media Services LLC) is hypothetical | (example, not a rule) |
