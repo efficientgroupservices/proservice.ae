@@ -71,8 +71,8 @@ No fees or fine amounts are stated in these guides. Where a guide talks about co
 | /2026/12/23/offshore-company-setup-uae/ | Offshore registries JAFZA Offshore and RAK ICC (and Ajman); registration through approved registered agents; JAFZA via Dubai Trade portal; UAE-incorporated companies generally resident for corporate tax | JAFZA guide; Federal Decree-Law 47 of 2022 (corporate tax); registries named by several secondary sources |
 | /2026/12/26/check-dubai-trade-license-online/ | Check Dubai licenses on Invest in Dubai / DET e-services by license no., trade name or DUL; free zones on own register; National Economic Register | u.ae verify business licences; DET; Gulf News for DUL search with UAE Pass |
 | /2026/12/28/trade-license-cost-dubai/ | Cost made of trade name, initial approval, DET fee, Ejari, approvals, MoA, LSA, establishment card, visas; renewal cost depends on license type and activities (no amounts) | Invest in Dubai; DET via Gulf News for renewal |
-| /2026/12/30/business-setup-sharjah/ | SEDD issues mainland licenses; Instant Licence (June 2025): one working day, office activities without outside approvals, max three employees, no lease or MoA for first year; Eitimad licence for home/social media businesses, age 18+ | WAM 29 Jun 2025; u.ae Eitimad page |
-| /2027/01/02/establishment-card-dubai/ | Electronic establishment card holds trade name, license no., partners, activity; ICP amend service covers trade name, ownership, partners; free zone card cancelled electronically 48 hours after accepted request; MOHRE establishment file separate | ICP service pages; MOHRE services directory; GDRFA role from secondary source |
+| /2027/01/01/business-setup-sharjah/ | SEDD issues mainland licenses; Instant Licence (June 2025): one working day, office activities without outside approvals, max three employees, no lease or MoA for first year; Eitimad licence for home/social media businesses, age 18+ | WAM 29 Jun 2025; u.ae Eitimad page |
+| /2027/01/07/establishment-card-dubai/ | Electronic establishment card holds trade name, license no., partners, activity; ICP amend service covers trade name, ownership, partners; free zone card cancelled electronically 48 hours after accepted request; MOHRE establishment file separate | ICP service pages; MOHRE services directory; GDRFA role from secondary source |
 
 No fees or amounts are stated in these updates or guides.
 
@@ -222,7 +222,7 @@ No government fee amounts are stated. Salary and income conditions are stated be
 
 ## 29 Dec 2026 (scheduled post, written 26 Dec 2026): UBO Declaration in the UAE
 
-Page: /2026/12/29/ubo-declaration-uae/. Sources opened on 26 Dec 2026. No government fee is stated: none
+Page: /2026/12/30/ubo-declaration-uae/. Sources opened on 26 Dec 2026. No government fee is stated: none
 of the official pages opened publishes a fee for the UBO filing, and the post says so.
 
 Source C109: Cabinet Decision No. 109 of 2023 (copy on dda.gov.ae) https://dda.gov.ae/-/media/C7E07BE214574CDF87DA256B57575056.pdf
@@ -253,7 +253,7 @@ Source FZ: DHCA UBO guidance (dhcc.ae), AFZ UBO page (afz.gov.ae), SAIF Zone UBO
 
 ## 31 Dec 2026 (scheduled post, written 27 Dec 2026): How to Add a Partner in a Trade License in Dubai
 
-Page: /2026/12/31/add-partner-trade-license-dubai/. Sources opened on 27 Dec 2026. DET's own pages
+Page: /2027/01/03/add-partner-trade-license-dubai/. Sources opened on 27 Dec 2026. DET's own pages
 (investindubai.gov.ae, dubaidet.gov.ae) refused automated access (HTTP 403), and gdrfad.gov.ae and
 tax.gov.ae did not answer, so the post states no DET fee, document list or time, no tax deadline and no
 establishment card detail; it says where to check. Mainland rules come from the federal law and DET's
@@ -316,7 +316,7 @@ account or call Amer. If a screenshot of the notice becomes available, update th
 
 ## 1 Jan 2027: Trade License Name Change in Dubai (scheduled post, written 28 Dec 2026)
 
-Page: /2027/01/01/trade-license-name-change-dubai/. Sources opened on 28 Dec 2026.
+Page: /2027/01/05/trade-license-name-change-dubai/. Sources opened on 28 Dec 2026.
 Keyword "trade license name change dubai": Google autocomplete (gl=ae) returns the exact phrase for "change trade
 name dubai"; page one is free zone pages (JAFZA, PCFC, Meydan FZ blog), GDRFA and consultancies. Difficulty
 estimate 10 (no paid tool).

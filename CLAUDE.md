@@ -11,6 +11,8 @@
 ## Scheduled blog posts
 - A post is one entry in `content/new-posts.json` (slug, date, name, title, description, keyword) plus
   its body in `content/posts/<slug>.html`; run `npm run content` to rebuild `content/site-content.json`.
+- Rhythm (owner, 28 Dec 2026): one post every second day, never two days in a row (30 Dec, 1 Jan, 3 Jan ...).
+  A new post gets the date two days after the last scheduled one.
 - A future `date` goes live by itself: `.github/workflows/publish-scheduled.yml` runs
   `scripts/publish-due.mjs` every night (00:17 Dubai). Never change that workflow or the date of a post
   that is already live, and never change an old URL.
