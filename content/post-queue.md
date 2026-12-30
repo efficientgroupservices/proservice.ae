@@ -12,7 +12,7 @@ publishers on the exact phrase. Easiest first.
 - [x] ubo declaration uae (est. 15; page one: DDA, AFZ, SAIF Zone, consultancies, law firms) (2026-12-30: /2026/12/30/ubo-declaration-uae/)
 - [x] how to add partner in trade license in dubai (est. 10; page one: consultancies, Dubai Pulse data) (2027-01-03: /2027/01/03/add-partner-trade-license-dubai/)
 - [x] trade license name change dubai (est. 10; few results on the exact phrase) (2027-01-05: /2027/01/05/trade-license-name-change-dubai/)
-- [ ] transport company license in dubai (Ahrefs KD 0; owner's keyword sheet; also: transport company license cost in dubai, passenger transport license dubai, school transport license dubai; slug transport-company-license-dubai; RTA NOC and operation card)
+- [x] transport company license in dubai (Ahrefs KD 0; owner's keyword sheet; also: transport company license cost in dubai, passenger transport license dubai, school transport license dubai; slug transport-company-license-dubai; RTA NOC and operation card) (2027-01-09: /2027/01/09/transport-company-license-dubai/)
 - [ ] car rental license dubai (owner's sheet; also: hourly car rental license dubai; slug car-rental-license-dubai; RTA approval)
 - [ ] business setup dubai cost (owner's sheet; also: company registration dubai cost; slug business-setup-cost-dubai; the whole setup: licence, visas, office, bank; must not repeat the trade license cost post)
 - [ ] startup business setup dubai (owner's sheet; also: new business setup dubai; slug startup-business-setup-dubai; angle: a startup's first 90 days)

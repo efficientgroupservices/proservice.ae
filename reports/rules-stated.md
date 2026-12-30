@@ -338,3 +338,32 @@ The post gives no DET fee, time or document list, no GDRFA fee and no FTA time l
 | 11 | JAFZA: Dubai Trade portal, Registration Amendment – Approval, Change Operating Name for Company, originals by courier; FZE/FZCo and branch documents; fees AED 200 certificate, AED 200 share certificate, AED 1,500 + 5% VAT advertisements, AED 500 nameplate, AED 200 per MOA amendment; courier AED 10/20; 21 working days | jafza.ae change-of-companys-name |
 | 12 | MOHRE Updating the establishment file: valid licence, amendment registered by economic department, establishment card, authorised signatory; documents; free on website and app apart from government fees; 2 working days | mohre.gov.ae updating-the-establishment-file-2022 |
 | 13 | Worked example (Sand Dune Marketing LLC to Northline Media Services LLC) is hypothetical | (example, not a rule) |
+
+## 9 Jan 2027: Transport Company License in Dubai (scheduled post, written 30 Dec 2026)
+
+Page: /2027/01/09/transport-company-license-dubai/. Sources opened on 30 Dec 2026.
+Keyword "transport company license in dubai": Ahrefs KD 0 in the owner's sheet. Google autocomplete (gl=ae) returns the
+exact phrase and "transport company license cost in dubai"; "transport license dubai" also suggests "passenger transport
+license dubai". Page one is consultancies, free zone blogs (Meydan FZ) and MOEI service pages. Own estimate 10.
+NOT OPENED (blocked from here): Invest in Dubai / DET (403), Dubai Legislation Portal (503). The post gives no DET fee
+and quotes the resolutions only as RTA's pages cite them. MOEI national transport permit pages showed "temporarily
+suspended"; the post says so and gives no MOEI fee.
+
+| # | Rule stated | Source |
+|---|---|---|
+| 1 | DET licence: CTA activity "Inactive" until RTA Commercial Transport Activity Permit; free zone: RTA NOC needed to issue the licence; output valid 90 days; service for new companies/branches or companies without a Traffic File | RTA service 496 (NOC for a New Trade Licence, updated 14 Oct 2026) |
+| 2 | "Issuing a new Trade Licence with inactive CTA activity exposes your company to violation"; free zone data must match the NOC | RTA service 496 |
+| 3 | Time: instant without other approvals; 3 to 15 days when approvals needed | RTA service 496 |
+| 4 | IID steps (Continue to Comply, Activation of Transport activities, Pending Actions, Pay Now, status Active, Download Service Output); RTA website route with UAE Pass and licence/DUL number; free zone steps; Traffic File number and permit after licence; free zone member documents; credit card payment | RTA service 496 |
+| 5 | Fees by activity: NOC/permit + AED 100 legal authorisation letter + AED 20 Knowledge and Innovation (light trucks, heavy trucks, furniture, parcels, logistic services AED 1,120; fleet management AED 5,120; rented buses and tourist vehicles AED 4,120; luxury AED 1,120; car rental AED 3,220 incl. AED 100 training and AED 2,000 rental system; school transport free) | RTA service 496 fee tables |
+| 6 | Activity definitions (light trucks max 3 t; heavy trucks closed containers, at least 3 t, excluding hazardous etc.); legislation Res. 47/2017; documents (initial approval or licence, other approvals, passports/IDs, residence visa for non-citizen partners, undertaking); permit renewal AED 1,000; office, vehicles and parking; vehicle registered in Dubai; name and weights on vehicle; tracking/speed systems; inspection at licensing/renewal; no passengers except staff; prior approval for location change, stopping, transfer, advertising; MOEI for work outside Dubai | RTA activity cards: Cargo Transport by Light Trucks, by Heavy Trucks, New and Used Furniture Removal (Apr 2024) |
+| 7 | Rented buses: Res. 33/2011 and Admin Res. 25/2021; fees AED 4,000 issue, 2,000 renew, 4,000 waiver, 3,000 bus registration, 200 driver permit, 500 lost permit; 14+ passengers; 15-year bus life; location and bus numbers to RTA; driver age 25, sponsorship, licence, Arabic and English, tests, training, 1-year permit; safety equipment; email channel | RTA activity card: Passengers Transport by Rented Buses |
+| 8 | School transport: Res. 2/2008, Admin Res. 196/2015; bus, driver, supervisor permit fees AED 100-200; driver conditions; 1-year permits, renewal within 30 days from expiry; AED 250 for late driver permit renewal; yellow RAL 1018, "School Bus" wording, stop arm, warning lights | RTA activity card: School Transport |
+| 9 | Luxury: Res. 6/2016, Regs 516/2022; committee study; feasibility study; trade name certificate; fare 30% above taxi; system integration; no operation before agreement; Federal Authority for Land and Maritime Transport for work outside Dubai | RTA activity card: Passenger Transport by Luxury Motor Vehicles; RTA service 496 notes |
+| 10 | Luxury driver NOC AED 1,020; drivers max 2.3 x contracted vehicles | RTA service 436 |
+| 11 | Tourist: Res. 107/2023, Admin Decision 97/2025; AED 4,000 permit, 700 light vehicle, 1,500 heavy vehicle, 200 driver, 1,000 basic training; manager 21+, Tourism Expert certificate, 2 years' management experience | RTA activity card: Passenger Transport by Tourist Vehicles |
+| 12 | Activity groups A-E; grouping decides which activities can be combined and which restricted ones cannot; group membership of named activities | RTA Commercial Transport Activity Groups PDF (Arabic) |
+| 13 | Fines under Res. 47/2017 (AED 5,000 no permit; 1,000/month after expiry; 5,000 advertising; 4,000 unauthorised use; 3,000 different activity; 3,000 technical; 3,000 no inspection; 500/month up to 5,000 stopping/transfer; 500 name and weights) | RTA guidelines for sale of goods and services by vehicle (Commercial Vehicles Digital Brochure) |
+| 14 | Initial approval does not grant authority to practise; some activities need other government approvals | u.ae, steps to start a business on the mainland |
+| 15 | MOEI national transport permit service shown as temporarily suspended; call 800 6634 | moei.gov.ae national transportation vehicle permit and operating licence pages |
+| 16 | Worked example (Omar, four light trucks) is hypothetical | (example, not a rule) |
