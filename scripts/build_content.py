@@ -6,6 +6,8 @@ from bs4 import BeautifulSoup, NavigableString
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
 def L(p): return json.load(open(os.path.join(R,p),encoding='utf-8'))
 COMPANY='ProService.ae'; SUFFIX=' - Pro Services in Dubai'
+# Pages moved to a corrected address. The old address gets a 301 page (data/redirects.json) and every link is updated.
+RENAMES={'/toursit-visa/':'/tourist-visa/'}
 manual=L('content/manual-pages.json'); pages=L('data/wp/pages.json'); posts=L('data/wp/posts.json'); tax=L('data/wp/taxonomies.json')
 seo={s['path']:s for s in L('data/seo-live.json')}; redirects={r['from']:r['to'] for r in L('data/redirects.json')}
 ACR={'UAE','UK','USA','PRO','VAT','NOC','LLC','DED','ICP','GDRFA','MOHRE','RTA','DM','AED','GCC','ID','E-VISA','FAQ','FAQS','CEO','IT','DLD','EJARI'}
@@ -195,7 +197,7 @@ def seo_for(path,wp_title,kind,h1,summary):
     return new_t,nd
 for p in pages:
     path=p['path']
-    if path in redirects or p['slug']=='n-home' and path!='/': continue
+    if (path in redirects and path not in RENAMES) or p['slug']=='n-home' and path!='/': continue
     secs,price,times,allp=parse(p['content_html'],p['slug'])
     kind='home' if path=='/' else 'country' if COUNTRY_RE.search(p['content_html'][:400]) else 'page'
     name=nice_title(p['title']).replace('Pro Services','PRO Services').replace('Pro Package','PRO Package').replace('Who We are','Who We Are')
@@ -342,7 +344,8 @@ if os.path.exists(PU):
             changes.append((q['path'],'summary',q.get('summary') or '',u['summary'],'Intro line rewritten to match the page (23 Dec 2026)')); q['summary']=u['summary']
         if u.get('modified'): q['modified']=u['modified']
 # Titles changed with the owner's approval (25 Dec 2026)
-NEW_TITLES={'/pro-services/':('PRO Services in Dubai for Companies | ProService.ae','Old title repeated the same words (approved 25 Dec 2026)')}
+NEW_TITLES={'/pro-services/':('PRO Services in Dubai for Companies | ProService.ae','Old title repeated the same words (approved 25 Dec 2026)'),
+            '/':('PRO Services in Dubai, Visas and Business Setup | ProService.ae','Homepage title said "Pro Services in Dubai" twice (approved 31 Dec 2026)')}
 for p in out['pages']:
     if p['path'] in NEW_TITLES:
         nt,why=NEW_TITLES[p['path']]; changes.append((p['path'],'title',p['title'],nt,why)); p['title']=nt
@@ -358,6 +361,13 @@ def _sp(x):
     if isinstance(x,dict): return {k:_sp(v) for k,v in x.items()}
     return x
 for _p in out['pages']: _p['sections']=_sp(_p['sections'])
+# Corrected addresses (RENAMES): move the page and point every internal link at the new address.
+for a,b in RENAMES.items():
+    for q in out['pages']:
+        if q['path']==a:
+            q['path']=b; q['slug']=b.strip('/'); changes.append((a,'address',a,b,'Misspelled address corrected; old address 301s to the new one (approved 31 Dec 2026)'))
+for a,b in RENAMES.items():
+    out=json.loads(json.dumps(out,ensure_ascii=False).replace(a,b))
 json.dump(out,open(os.path.join(R,'content/site-content.json'),'w',encoding='utf-8'),ensure_ascii=False,indent=1)
 w=csv.writer(open(os.path.join(R,'reports/seo-changes.csv'),'w',newline='',encoding='utf-8')); w.writerow(['path','field','old_value','new_value','why']); w.writerows(changes)
 w=csv.writer(open(os.path.join(R,'reports/price-notes.csv'),'w',newline='',encoding='utf-8')); w.writerow(['path','price_shown_on_new_page','all_amounts_found_on_old_page']); w.writerows(prices)

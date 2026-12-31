@@ -8,7 +8,7 @@ import { site, addressLine, streetAddress, shareImage } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: "Pro Services in Dubai" + site.titleSuffix,
+  title: "PRO Services in Dubai, Visas and Business Setup | ProService.ae",
   description: site.tagline,
   alternates: { types: { "application/rss+xml": "/feed/" } },
   openGraph: { siteName: site.name, type: "website", locale: "en_AE", images: [shareImage] },

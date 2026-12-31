@@ -43,7 +43,7 @@ No.,Old path,Type,Plan,Redirect to,Content found,Notes,Last modified,WordPress t
 42,/ceo-message/,page,"Keep URL, write real content",,Empty page,Empty; needs real facts from you (cannot be written from official sources),2023-02-20,CEO Message,https://proservice.ae/ceo-message/
 43,/mission-vision/,page,Keep at same URL,,Real content,,2023-02-20,Mission & Vision,https://proservice.ae/mission-vision/
 44,/who-we-are/,page,"Keep URL, write real content",,Empty page,Empty; needs real facts from you (cannot be written from official sources),2023-02-20,Who We are,https://proservice.ae/who-we-are/
-45,/toursit-visa/,page,Keep at same URL,,Real content,,2023-02-20,Toursit Visa,https://proservice.ae/toursit-visa/
+45,/toursit-visa/,page,301 redirect,/tourist-visa/,Real content,Misspelled address; page moved to /tourist-visa/ (Dec 2026),2023-02-20,Toursit Visa,https://proservice.ae/toursit-visa/
 46,/green-visa/,page,Keep at same URL,,Real content,,2023-02-20,GREEN VISA,https://proservice.ae/green-visa/
 47,/saudi-multiple-entry-visa/,page,Keep at same URL,,Real content,,2023-02-20,Saudi Multiple Entry Visa,https://proservice.ae/saudi-multiple-entry-visa/
 48,/job-seeker-visa/,page,Keep at same URL,,Real content,,2023-02-20,Job Seeker Visa,https://proservice.ae/job-seeker-visa/

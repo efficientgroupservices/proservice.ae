@@ -50,7 +50,7 @@ export const label = (path: string) => pageByPath.get(path)?.name ?? path;
 
 export const groups = {
   setup: ["/business-setup/", "/trade-license-issuance/", "/trade-license-renewal/", "/amendment-of-trade-license/", "/instant-license/", "/e-trader-license/", "/freezing-of-license/", "/trade-license-liquidation-cancellation/", "/trade-license-reduction-of-payment-voucher-new/", "/license-work/"],
-  uaeVisas: ["/golden-visa/", "/green-visa/", "/employment-visa/", "/family-dependents-visa/", "/partners-visa-investor-visa/", "/freelance-visa/", "/toursit-visa/", "/multiple-visa-2/", "/housemaid-visa/", "/job-seeker-visa/", "/property-owner-visa/", "/saudi-multiple-entry-visa/", "/uae-visa-service/"],
+  uaeVisas: ["/golden-visa/", "/green-visa/", "/employment-visa/", "/family-dependents-visa/", "/partners-visa-investor-visa/", "/freelance-visa/", "/tourist-visa/", "/multiple-visa-2/", "/housemaid-visa/", "/job-seeker-visa/", "/property-owner-visa/", "/saudi-multiple-entry-visa/", "/uae-visa-service/"],
   support: ["/pro-services/", "/pro-package/", "/biz-solutions/", "/ejari/", "/vat-services/", "/insurance-services/", "/office-for-rent/"],
   company: ["/about-us/", "/who-we-are/", "/mission-vision/", "/ceo-message/", "/our-partners/", "/faqs/", "/jobs/", "/contact/", "/privacy-policy/"],
 };

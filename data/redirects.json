@@ -9,5 +9,6 @@
  {"from":"/wishlist-2/","to":"/","why":"Empty shop wishlist page"},
  {"from":"/my-account/","to":"/","why":"Shop account page (shop is off)"},
  {"from":"/latest-news/","to":"/blog/","why":"Empty page with the same purpose as /blog/"},
- {"from":"/elementor-hf/header/","to":"/","why":"Page-builder template; already redirects on the old site"}
+ {"from":"/elementor-hf/header/","to":"/","why":"Page-builder template; already redirects on the old site"},
+ {"from":"/toursit-visa/","to":"/tourist-visa/","why":"Misspelled address; the tourist visa page now lives at the correct spelling"}
 ]
