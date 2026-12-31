@@ -20,3 +20,12 @@
   common mistakes, 6–8 FAQs, facts only from official UAE pages opened in the same run (listed in
   `reports/rules-stated.md`), title 60 characters or fewer, description 140–158. Follow the
   seo-geo-optimizer skill, Step 4b, if it is listed.
+
+## No approval questions (owner, 31 Dec 2026)
+- The owner is often not available. Never stop to ask for approval or a choice. Decide with your
+  best judgement inside these rules, do the work, and report afterwards what you did and why.
+- Still never do anything these rules forbid, and never take a step that would lose content or
+  break the live site (deleting pages, changing old URLs, force-pushing). If such a step seems
+  needed, leave it undone and explain it in the report instead of asking.
+- Anything that needs the owner's own account (Cloudflare, Search Console, DNS, payments) cannot be
+  done from a session: give the exact steps in the report and carry on with the rest.
