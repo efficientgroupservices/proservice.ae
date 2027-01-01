@@ -13,7 +13,7 @@ publishers on the exact phrase. Easiest first.
 - [x] how to add partner in trade license in dubai (est. 10; page one: consultancies, Dubai Pulse data) (2027-01-03: /2027/01/03/add-partner-trade-license-dubai/)
 - [x] trade license name change dubai (est. 10; few results on the exact phrase) (2027-01-05: /2027/01/05/trade-license-name-change-dubai/)
 - [x] transport company license in dubai (Ahrefs KD 0; owner's keyword sheet; also: transport company license cost in dubai, passenger transport license dubai, school transport license dubai; slug transport-company-license-dubai; RTA NOC and operation card) (2027-01-09: /2027/01/09/transport-company-license-dubai/)
-- [ ] car rental license dubai (owner's sheet; also: hourly car rental license dubai; slug car-rental-license-dubai; RTA approval)
+- [x] car rental license dubai (owner's sheet; also: hourly car rental license dubai; slug car-rental-license-dubai; RTA approval) (2027-01-11: /2027/01/11/car-rental-license-dubai/)
 - [ ] business setup dubai cost (owner's sheet; also: company registration dubai cost; slug business-setup-cost-dubai; the whole setup: licence, visas, office, bank; must not repeat the trade license cost post)
 - [ ] startup business setup dubai (owner's sheet; also: new business setup dubai; slug startup-business-setup-dubai; angle: a startup's first 90 days)
 - [ ] outsource pro services dubai (owner's sheet; also: affordable pro services dubai, pro services dubai cost; slug outsource-pro-services-dubai; in-house PRO vs PRO company; link to /pro-package/; must not compete with /pro-services/)

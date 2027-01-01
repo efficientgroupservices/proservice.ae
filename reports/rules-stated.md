@@ -367,3 +367,34 @@ suspended"; the post says so and gives no MOEI fee.
 | 14 | Initial approval does not grant authority to practise; some activities need other government approvals | u.ae, steps to start a business on the mainland |
 | 15 | MOEI national transport permit service shown as temporarily suspended; call 800 6634 | moei.gov.ae national transportation vehicle permit and operating licence pages |
 | 16 | Worked example (Omar, four light trucks) is hypothetical | (example, not a rule) |
+
+## 11 Jan 2027: Car Rental License in Dubai (scheduled post, written 1 Jan 2027)
+
+Page: /2027/01/11/car-rental-license-dubai/. Sources opened on 1 Jan 2027.
+Keyword "car rental license dubai": owner's keyword sheet. Google autocomplete (gl=ae) returns the exact phrase plus
+"car rental business license dubai" and "car rental trade license dubai"; "rent a car license" suggests "rent a car license
+cost in dubai" and "rent a car license requirements in dubai". Page one mixes consumer results (rental companies, Gulf News
+tourist guides) with Meydan FZ, consultancy blogs and a Khaleej Times news item; no government page on the exact phrase.
+Own difficulty estimate 10 (no paid tool).
+NOT OPENED (blocked from here): Invest in Dubai / DET (403), Dubai Legislation Portal (no connection), tars.rta.ae (no
+connection). The post gives no DET fee, no permit validity for daily car rental and no minimum fleet for daily rental
+(the card states none), and quotes resolutions only as RTA's pages cite them. A "minimum 10 vehicles" figure seen on
+consultancy pages is not used.
+
+| # | Rule stated | Source |
+|---|---|---|
+| 1 | Car Rental activity: DET code 7710001, RTA 5; renting vehicles without drivers for a minimum of one day, incl. self-driving and semi-autonomous; Resolution 47/2017 and amendments; authorities before the permit: licensing authority and Licensing Agency | RTA activity card: Car Rental |
+| 2 | Fees on the card: renewal AED 1,000; training AED 100; annual fee by vehicles licensed for leasing (100 and below AED 2,000; 101-500 AED 4,000; 501-1,000 AED 5,000; 1,001+ AED 6,000) | RTA activity card: Car Rental |
+| 3 | Documents: initial approval or valid licence; other competent authority approval where required; passport/ID of owner and partners, residence for non-citizen partners; undertaking | RTA activity card: Car Rental |
+| 4 | Obligations: office, vehicles and parking; Dubai registration; no advertising without approval; no permit transfer; SIRA-approved tracking and yearly certificate; inspection at licensing/renewal; approval to stop or move; records; staff-only passengers; report system failure within 3 hours; training on rental information system; no hourly renting; no luxury transport or hourly rental with vehicle rental; system rental only for own vehicles or those of a licensed Dubai rental company; TARS; comprehensive insurance | RTA activity card: Car Rental (items 1-30) |
+| 5 | Vehicle age and replacement rules for new, used/imported, elite, luxury and classic vehicles | RTA activity card: Car Rental, special requirements |
+| 6 | Elite brands (all models, e.g. Bentley, Rolls-Royce, Ferrari, Lamborghini) and luxury models (e.g. Audi R8, BMW 7 Series) | RTA car rental sector elite and luxury vehicles list |
+| 7 | RTA fees for a new permit: Car Rental AED 1,000 + AED 100 training + AED 2,000 online rental system + AED 100 letter + AED 20 = AED 3,220; Hourly Car Rental (711118) AED 2,000 + 100 + 20 = AED 2,120; e-rental (100112) and Motorcycles Rental (711101) AED 1,120 | RTA service 496 fee tables (page updated 28 Dec 2026) |
+| 8 | DET permit activates "Inactive" activity; free zone NOC before licence; output valid 90 days; instant or 3-15 days; IID and RTA website steps; credit card; violation warning; NOC data must match; new request to change NOC; Traffic File and permit after licence | RTA service 496 |
+| 9 | TARS activation after Traffic File and permit; tars.support@rta.ae; Takamul Permit AED 2,400, common member, approval within 24 hours, valid 30 days | RTA service 496 FAQs |
+| 10 | Hourly Car Rental: Res. 49/2016 as amended by Res. 13/2018; Public Transport Agency; Supplier Qualification System and auction; documents incl. feasibility study; fees AED 2,000 issue/renew, 1,000 amend/cancel, 150 per vehicle operating licence, 100 cancel vehicle licence, 100 lost permit; minimum 50 vehicles; licence limited to this activity; one traffic file; one-year permit, renewal within 30 days of expiry; vehicle specs (manufactured within one year, max five incl. driver, RTA colours, tracking), four-year replacement; 24/7 call centre; registered users; max 24 consecutive hours; no driver; three months' notice to stop or move | RTA activity card: Hourly Car Rental |
+| 11 | E-rental and Motorcycles Rental activity descriptions and codes | RTA activity cards: Using Electronic Media... of Renting Vehicles; Motorcycles Rental |
+| 12 | Fines under Res. 47/2017 (AED 5,000 no permit; 3,000 motorcycles without permit; 1,000/month after expiry; 5,000 advertising; 4,000 unauthorised use; 3,000 technical; 3,000 different activity; 3,000 no inspection; 2,000 breach of instructions; 500/month up to 5,000 stop/transfer/amend; 500 records; 500 information) | RTA guidelines for sale of goods and services by vehicle (Commercial Vehicles Digital Brochure) |
+| 13 | Additional government approvals step; initial approval does not grant authority to practise; trade name followed by legal form | u.ae, steps to start a business on the mainland |
+| 14 | Administrative Decision 706/2019 implements Res. 47/2017 and regulates rental activities | RTA news, regulating road transport and car rental activities |
+| 15 | Worked example (Sara, 25 cars) is hypothetical | (example, not a rule) |
